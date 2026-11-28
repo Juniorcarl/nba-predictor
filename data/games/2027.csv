@@ -341,12 +341,12 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401909328,2026-11-27,2026-11-28T00:30Z,2027,2,True,post,False,11,IND,Indiana Pacers,87.0,20,PHI,Philadelphia 76ers,111.0
 401909329,2026-11-27,2026-11-28T00:30Z,2027,2,True,post,False,28,TOR,Toronto Raptors,124.0,17,BKN,Brooklyn Nets,100.0
 401909330,2026-11-27,2026-11-28T01:00Z,2027,2,True,post,False,2,BOS,Boston Celtics,86.0,1,ATL,Atlanta Hawks,87.0
-401909331,2026-11-27,2026-11-28T01:30Z,2027,2,False,in,False,16,MIN,Minnesota Timberwolves,,29,MEM,Memphis Grizzlies,
-401909332,2026-11-27,2026-11-28T02:00Z,2027,2,False,in,False,21,PHX,Phoenix Suns,,6,DAL,Dallas Mavericks,
-401909333,2026-11-27,2026-11-28T02:30Z,2027,2,False,in,False,24,SA,San Antonio Spurs,,13,LAL,Los Angeles Lakers,
-401909334,2026-11-27,2026-11-28T02:30Z,2027,2,False,in,False,26,UTAH,Utah Jazz,,7,DEN,Denver Nuggets,
-401909335,2026-11-27,2026-11-28T02:30Z,2027,2,False,in,False,12,LAC,LA Clippers,,3,NO,New Orleans Pelicans,
-401909336,2026-11-27,2026-11-28T02:30Z,2027,2,False,in,False,22,POR,Portland Trail Blazers,,9,GS,Golden State Warriors,
+401909331,2026-11-27,2026-11-28T01:30Z,2027,2,True,post,False,16,MIN,Minnesota Timberwolves,109.0,29,MEM,Memphis Grizzlies,114.0
+401909332,2026-11-27,2026-11-28T02:00Z,2027,2,True,post,False,21,PHX,Phoenix Suns,109.0,6,DAL,Dallas Mavericks,113.0
+401909333,2026-11-27,2026-11-28T02:30Z,2027,2,True,post,False,24,SA,San Antonio Spurs,99.0,13,LAL,Los Angeles Lakers,96.0
+401909334,2026-11-27,2026-11-28T02:30Z,2027,2,True,post,False,26,UTAH,Utah Jazz,107.0,7,DEN,Denver Nuggets,120.0
+401909335,2026-11-27,2026-11-28T02:30Z,2027,2,True,post,False,12,LAC,LA Clippers,104.0,3,NO,New Orleans Pelicans,105.0
+401909336,2026-11-27,2026-11-28T02:30Z,2027,2,True,post,False,22,POR,Portland Trail Blazers,116.0,9,GS,Golden State Warriors,94.0
 401910046,2026-11-28,2026-11-28T22:00Z,2027,2,False,pre,False,27,WSH,Washington Wizards,,19,ORL,Orlando Magic,
 401910047,2026-11-28,2026-11-28T23:00Z,2027,2,False,pre,False,30,CHA,Charlotte Hornets,,17,BKN,Brooklyn Nets,
 401910048,2026-11-28,2026-11-29T01:00Z,2027,2,False,pre,False,4,CHI,Chicago Bulls,,11,IND,Indiana Pacers,
@@ -386,10 +386,12 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910082,2026-12-02,2026-12-03T01:00Z,2027,2,False,pre,False,25,OKC,Oklahoma City Thunder,,17,BKN,Brooklyn Nets,
 401910083,2026-12-02,2026-12-03T02:00Z,2027,2,False,pre,False,21,PHX,Phoenix Suns,,23,SAC,Sacramento Kings,
 401910084,2026-12-02,2026-12-03T03:30Z,2027,2,False,pre,False,12,LAC,LA Clippers,,16,MIN,Minnesota Timberwolves,
-401910085,2026-12-03,2026-12-04T00:00Z,2027,2,False,pre,False,1,ATL,Atlanta Hawks,,11,IND,Indiana Pacers,
+401910085,2026-12-02,2026-12-03T01:00Z,2027,2,False,pre,False,1,ATL,Atlanta Hawks,,11,IND,Indiana Pacers,
+401910088,2026-12-02,2026-12-03T01:00Z,2027,2,False,pre,False,24,SA,San Antonio Spurs,,28,TOR,Toronto Raptors,
 401910086,2026-12-03,2026-12-04T00:30Z,2027,2,False,pre,False,14,MIA,Miami Heat,,27,WSH,Washington Wizards,
 401910087,2026-12-03,2026-12-04T01:00Z,2027,2,False,pre,False,4,CHI,Chicago Bulls,,5,CLE,Cleveland Cavaliers,
-401910088,2026-12-03,2026-12-04T01:00Z,2027,2,False,pre,False,24,SA,San Antonio Spurs,,28,TOR,Toronto Raptors,
 401910089,2026-12-03,2026-12-04T03:00Z,2027,2,False,pre,False,22,POR,Portland Trail Blazers,,26,UTAH,Utah Jazz,
-401909450,2026-12-04,2026-12-04T05:00Z,2027,2,False,pre,False,-1,TBD,TBD,,-2,TBD,TBD,
-401909451,2026-12-04,2026-12-04T05:00Z,2027,2,False,pre,False,-1,TBD,TBD,,-2,TBD,TBD,
+401909450,2026-12-04,2026-12-05T00:00Z,2027,2,False,pre,False,1,ATL,Atlanta Hawks,,20,PHI,Philadelphia 76ers,
+401909451,2026-12-04,2026-12-05T02:30Z,2027,2,False,pre,False,6,DAL,Dallas Mavericks,,24,SA,San Antonio Spurs,
+401909452,2026-12-05,2026-12-06T00:30Z,2027,2,False,pre,False,8,DET,Detroit Pistons,,2,BOS,Boston Celtics,
+401909453,2026-12-05,2026-12-06T03:00Z,2027,2,False,pre,False,22,POR,Portland Trail Blazers,,29,MEM,Memphis Grizzlies,
