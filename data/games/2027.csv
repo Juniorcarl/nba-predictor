@@ -352,16 +352,16 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910048,2026-11-28,2026-11-29T01:00Z,2027,2,True,post,False,4,CHI,Chicago Bulls,108.0,11,IND,Indiana Pacers,107.0
 401910049,2026-11-28,2026-11-29T01:00Z,2027,2,True,post,False,15,MIL,Milwaukee Bucks,119.0,25,OKC,Oklahoma City Thunder,111.0
 401910050,2026-11-28,2026-11-29T01:30Z,2027,2,True,post,False,10,HOU,Houston Rockets,131.0,20,PHI,Philadelphia 76ers,93.0
-401910051,2026-11-29,2026-11-29T21:00Z,2027,2,False,in,False,29,MEM,Memphis Grizzlies,,13,LAL,Los Angeles Lakers,
-401910052,2026-11-29,2026-11-29T21:00Z,2027,2,False,in,False,24,SA,San Antonio Spurs,,2,BOS,Boston Celtics,
-401910053,2026-11-29,2026-11-29T22:00Z,2027,2,False,pre,False,26,UTAH,Utah Jazz,,21,PHX,Phoenix Suns,
-401910054,2026-11-29,2026-11-29T20:30Z,2027,2,False,in,False,5,CLE,Cleveland Cavaliers,,14,MIA,Miami Heat,
-401910055,2026-11-29,2026-11-29T23:00Z,2027,2,False,pre,False,8,DET,Detroit Pistons,,19,ORL,Orlando Magic,
-401910056,2026-11-29,2026-11-29T23:00Z,2027,2,False,pre,False,18,NY,New York Knicks,,1,ATL,Atlanta Hawks,
-401910057,2026-11-29,2026-11-29T23:00Z,2027,2,False,pre,False,28,TOR,Toronto Raptors,,7,DEN,Denver Nuggets,
-401910058,2026-11-29,2026-11-29T23:00Z,2027,2,False,pre,False,22,POR,Portland Trail Blazers,,3,NO,New Orleans Pelicans,
-401910059,2026-11-29,2026-11-30T01:30Z,2027,2,False,pre,False,9,GS,Golden State Warriors,,12,LAC,LA Clippers,
-401910060,2026-11-29,2026-11-30T02:00Z,2027,2,False,pre,False,23,SAC,Sacramento Kings,,16,MIN,Minnesota Timberwolves,
+401910051,2026-11-29,2026-11-29T21:00Z,2027,2,True,post,False,29,MEM,Memphis Grizzlies,95.0,13,LAL,Los Angeles Lakers,103.0
+401910052,2026-11-29,2026-11-29T21:00Z,2027,2,True,post,False,24,SA,San Antonio Spurs,126.0,2,BOS,Boston Celtics,105.0
+401910053,2026-11-29,2026-11-29T22:00Z,2027,2,True,post,False,26,UTAH,Utah Jazz,112.0,21,PHX,Phoenix Suns,105.0
+401910054,2026-11-29,2026-11-29T20:30Z,2027,2,True,post,False,5,CLE,Cleveland Cavaliers,119.0,14,MIA,Miami Heat,124.0
+401910055,2026-11-29,2026-11-29T23:00Z,2027,2,True,post,False,8,DET,Detroit Pistons,101.0,19,ORL,Orlando Magic,108.0
+401910056,2026-11-29,2026-11-29T23:00Z,2027,2,True,post,False,18,NY,New York Knicks,108.0,1,ATL,Atlanta Hawks,132.0
+401910057,2026-11-29,2026-11-29T23:00Z,2027,2,True,post,False,28,TOR,Toronto Raptors,118.0,7,DEN,Denver Nuggets,105.0
+401910058,2026-11-29,2026-11-29T23:00Z,2027,2,True,post,False,22,POR,Portland Trail Blazers,112.0,3,NO,New Orleans Pelicans,109.0
+401910059,2026-11-29,2026-11-30T01:30Z,2027,2,False,in,False,9,GS,Golden State Warriors,,12,LAC,LA Clippers,
+401910060,2026-11-29,2026-11-30T02:00Z,2027,2,False,in,False,23,SAC,Sacramento Kings,,16,MIN,Minnesota Timberwolves,
 401910061,2026-11-30,2026-12-01T00:00Z,2027,2,False,pre,False,30,CHA,Charlotte Hornets,,27,WSH,Washington Wizards,
 401910062,2026-11-30,2026-12-01T00:00Z,2027,2,False,pre,False,8,DET,Detroit Pistons,,7,DEN,Denver Nuggets,
 401910063,2026-11-30,2026-12-01T00:30Z,2027,2,False,pre,False,17,BKN,Brooklyn Nets,,25,OKC,Oklahoma City Thunder,
