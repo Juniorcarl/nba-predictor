@@ -5844,7 +5844,7 @@
   }
  ],
  "patterns": {
-  "updated": "2026-12-01T05:32+00:00",
+  "updated": "2026-12-01T10:13+00:00",
   "items": [
    {
     "segment": "First 3 games back from injury",
@@ -5883,9 +5883,9 @@
     "segment": "First 3 games back from injury",
     "stat": "pts",
     "bias": -0.63,
-    "n": 1823,
+    "n": 1827,
     "t": -5.7,
-    "text": "First 3 games back from injury: the model over-predicts points by 0.6 on average (1,823 cases).",
+    "text": "First 3 games back from injury: the model over-predicts points by 0.6 on average (1,827 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -5893,10 +5893,10 @@
    {
     "segment": "First 3 games back from injury",
     "stat": "min",
-    "bias": -0.62,
-    "n": 1823,
-    "t": -4.4,
-    "text": "First 3 games back from injury: the model over-predicts minutes by 0.6 on average (1,823 cases).",
+    "bias": -0.64,
+    "n": 1827,
+    "t": -4.6,
+    "text": "First 3 games back from injury: the model over-predicts minutes by 0.6 on average (1,827 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -5927,9 +5927,9 @@
     "segment": "Cold shooters (last 3 games)",
     "stat": "reb",
     "bias": -0.22,
-    "n": 1272,
+    "n": 1275,
     "t": -3.4,
-    "text": "Cold shooters (last 3 games): the model over-predicts rebounds by 0.2 on average (1,272 cases).",
+    "text": "Cold shooters (last 3 games): the model over-predicts rebounds by 0.2 on average (1,275 cases).",
     "group": "shooting_luck",
     "fix": "The 'shooting luck' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -5937,10 +5937,10 @@
    {
     "segment": "Cold shooters (last 3 games)",
     "stat": "pts",
-    "bias": -0.43,
-    "n": 1272,
+    "bias": -0.44,
+    "n": 1275,
     "t": -3.3,
-    "text": "Cold shooters (last 3 games): the model over-predicts points by 0.4 on average (1,272 cases).",
+    "text": "Cold shooters (last 3 games): the model over-predicts points by 0.4 on average (1,275 cases).",
     "group": "shooting_luck",
     "fix": "The 'shooting luck' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
