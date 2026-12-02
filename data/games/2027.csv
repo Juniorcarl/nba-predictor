@@ -369,14 +369,14 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910065,2026-11-30,2026-12-01T01:00Z,2027,2,True,post,False,6,DAL,Dallas Mavericks,101.0,2,BOS,Boston Celtics,125.0
 401910066,2026-11-30,2026-12-01T01:00Z,2027,2,True,post,False,15,MIL,Milwaukee Bucks,132.0,24,SA,San Antonio Spurs,125.0
 401910067,2026-11-30,2026-12-01T03:00Z,2027,2,True,post,False,23,SAC,Sacramento Kings,105.0,3,NO,New Orleans Pelicans,113.0
-401910068,2026-12-01,2026-12-02T00:00Z,2027,2,False,pre,False,5,CLE,Cleveland Cavaliers,,11,IND,Indiana Pacers,
-401910069,2026-12-01,2026-12-02T00:00Z,2027,2,False,pre,False,20,PHI,Philadelphia 76ers,,29,MEM,Memphis Grizzlies,
-401910070,2026-12-01,2026-12-02T00:30Z,2027,2,False,pre,False,14,MIA,Miami Heat,,1,ATL,Atlanta Hawks,
-401910071,2026-12-01,2026-12-02T01:00Z,2027,2,False,pre,False,4,CHI,Chicago Bulls,,18,NY,New York Knicks,
-401910072,2026-12-01,2026-12-02T01:30Z,2027,2,False,pre,False,10,HOU,Houston Rockets,,28,TOR,Toronto Raptors,
-401910073,2026-12-01,2026-12-02T02:00Z,2027,2,False,pre,False,21,PHX,Phoenix Suns,,12,LAC,LA Clippers,
-401910074,2026-12-01,2026-12-02T04:00Z,2027,2,False,pre,False,22,POR,Portland Trail Blazers,,16,MIN,Minnesota Timberwolves,
-401910075,2026-12-01,2026-12-02T03:00Z,2027,2,False,pre,False,9,GS,Golden State Warriors,,26,UTAH,Utah Jazz,
+401910068,2026-12-01,2026-12-02T00:00Z,2027,2,True,post,False,5,CLE,Cleveland Cavaliers,107.0,11,IND,Indiana Pacers,124.0
+401910069,2026-12-01,2026-12-02T00:00Z,2027,2,True,post,False,20,PHI,Philadelphia 76ers,103.0,29,MEM,Memphis Grizzlies,97.0
+401910070,2026-12-01,2026-12-02T00:30Z,2027,2,True,post,False,14,MIA,Miami Heat,105.0,1,ATL,Atlanta Hawks,100.0
+401910071,2026-12-01,2026-12-02T01:00Z,2027,2,True,post,False,4,CHI,Chicago Bulls,123.0,18,NY,New York Knicks,117.0
+401910072,2026-12-01,2026-12-02T01:30Z,2027,2,True,post,False,10,HOU,Houston Rockets,119.0,28,TOR,Toronto Raptors,114.0
+401910073,2026-12-01,2026-12-02T02:00Z,2027,2,True,post,False,21,PHX,Phoenix Suns,94.0,12,LAC,LA Clippers,104.0
+401910074,2026-12-01,2026-12-02T04:00Z,2027,2,True,post,False,22,POR,Portland Trail Blazers,104.0,16,MIN,Minnesota Timberwolves,113.0
+401910075,2026-12-01,2026-12-02T03:00Z,2027,2,True,post,False,9,GS,Golden State Warriors,110.0,26,UTAH,Utah Jazz,114.0
 401910076,2026-12-02,2026-12-03T00:00Z,2027,2,False,pre,False,8,DET,Detroit Pistons,,29,MEM,Memphis Grizzlies,
 401910077,2026-12-02,2026-12-03T00:00Z,2027,2,False,pre,False,20,PHI,Philadelphia 76ers,,7,DEN,Denver Nuggets,
 401910078,2026-12-02,2026-12-03T00:30Z,2027,2,False,pre,False,2,BOS,Boston Celtics,,30,CHA,Charlotte Hornets,
