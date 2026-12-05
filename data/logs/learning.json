@@ -6271,7 +6271,7 @@
   }
  ],
  "patterns": {
-  "updated": "2026-12-04T22:21+00:00",
+  "updated": "2026-12-05T03:02+00:00",
   "items": [
    {
     "segment": "Back-to-back games",
@@ -6287,10 +6287,10 @@
    {
     "segment": "First 3 games back from injury",
     "stat": "min",
-    "bias": 1.04,
-    "n": 546,
-    "t": 4.0,
-    "text": "First 3 games back from injury: the model under-predicts minutes by 1.0 on average (546 cases).",
+    "bias": 1.03,
+    "n": 547,
+    "t": 3.9,
+    "text": "First 3 games back from injury: the model under-predicts minutes by 1.0 on average (547 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "this season"
@@ -6298,10 +6298,10 @@
    {
     "segment": "Hot shooters (last 3 games)",
     "stat": "min",
-    "bias": 1.06,
-    "n": 417,
+    "bias": 1.04,
+    "n": 419,
     "t": 3.3,
-    "text": "Hot shooters (last 3 games): the model under-predicts minutes by 1.1 on average (417 cases).",
+    "text": "Hot shooters (last 3 games): the model under-predicts minutes by 1.0 on average (419 cases).",
     "group": "shooting_luck",
     "fix": "The 'shooting luck' factor targets this; experiments test whether adding it helps.",
     "source": "this season"
@@ -6310,9 +6310,9 @@
     "segment": "First 3 games back from injury",
     "stat": "pts",
     "bias": -0.66,
-    "n": 1811,
+    "n": 1812,
     "t": -6.0,
-    "text": "First 3 games back from injury: the model over-predicts points by 0.7 on average (1,811 cases).",
+    "text": "First 3 games back from injury: the model over-predicts points by 0.7 on average (1,812 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -6343,9 +6343,9 @@
     "segment": "Centers",
     "stat": "pts",
     "bias": -0.41,
-    "n": 2503,
+    "n": 2506,
     "t": -3.8,
-    "text": "Centers: the model over-predicts points by 0.4 on average (2,503 cases).",
+    "text": "Centers: the model over-predicts points by 0.4 on average (2,506 cases).",
     "group": "position_defense",
     "fix": "The 'position defense' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -6354,9 +6354,9 @@
     "segment": "Cold shooters (last 3 games)",
     "stat": "reb",
     "bias": -0.22,
-    "n": 1255,
+    "n": 1256,
     "t": -3.4,
-    "text": "Cold shooters (last 3 games): the model over-predicts rebounds by 0.2 on average (1,255 cases).",
+    "text": "Cold shooters (last 3 games): the model over-predicts rebounds by 0.2 on average (1,256 cases).",
     "group": "shooting_luck",
     "fix": "The 'shooting luck' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -6364,10 +6364,10 @@
    {
     "segment": "Cold shooters (last 3 games)",
     "stat": "pts",
-    "bias": -0.42,
-    "n": 1255,
+    "bias": -0.43,
+    "n": 1256,
     "t": -3.2,
-    "text": "Cold shooters (last 3 games): the model over-predicts points by 0.4 on average (1,255 cases).",
+    "text": "Cold shooters (last 3 games): the model over-predicts points by 0.4 on average (1,256 cases).",
     "group": "shooting_luck",
     "fix": "The 'shooting luck' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
