@@ -10917,115 +10917,238 @@ date,kind,game_id,desc,detail,p,fair_odds,result
 2026-12-03,multi,401910089,Scoot Henderson 4+ rebounds + Brice Sensabaugh 15+ points,"[{""text"": ""Scoot Henderson 4+ rebounds"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""4683678"", ""stat"": ""reb"", ""line"": 4}, {""text"": ""Brice Sensabaugh 15+ points"", ""p"": 0.527, ""kind"": ""player"", ""player_id"": ""5105839"", ""stat"": ""pts"", ""line"": 15}]",0.259,3.86,miss
 2026-12-04,call,401909450,Adem Bona 8+ rebounds,"{""player_id"": ""5105637"", ""stat"": ""reb"", ""line"": 8}",0.371,2.7,miss
 2026-12-04,call,401909450,Luguentz Dort 15+ points,"{""player_id"": ""4397020"", ""stat"": ""pts"", ""line"": 15}",0.283,3.54,miss
-2026-12-04,call,401909451,Dylan Harper 25+ points,"{""player_id"": ""5037871"", ""stat"": ""pts"", ""line"": 25}",0.249,4.02,
-2026-12-04,call,401909451,Stephon Castle 10+ assists,"{""player_id"": ""4845367"", ""stat"": ""ast"", ""line"": 10}",0.288,3.48,
+2026-12-04,call,401909451,Dylan Harper 25+ points,"{""player_id"": ""5037871"", ""stat"": ""pts"", ""line"": 25}",0.249,4.02,hit
+2026-12-04,call,401909451,Stephon Castle 10+ assists,"{""player_id"": ""4845367"", ""stat"": ""ast"", ""line"": 10}",0.288,3.48,miss
 2026-12-04,call,401909450,Adem Bona 10+ rebounds,"{""player_id"": ""5105637"", ""stat"": ""reb"", ""line"": 10}",0.176,5.67,miss
-2026-12-04,call,401909451,Stephon Castle 4+ threes,"{""player_id"": ""4845367"", ""stat"": ""fg3m"", ""line"": 4}",0.306,3.26,
-2026-12-04,call,401909451,Dylan Harper 35+ points + rebounds + assists,"{""player_id"": ""5037871"", ""stat"": ""pra"", ""line"": 35}",0.248,4.03,
-2026-12-04,call,401909451,Cooper Flagg 8+ assists,"{""player_id"": ""5041939"", ""stat"": ""ast"", ""line"": 8}",0.439,2.28,
+2026-12-04,call,401909451,Stephon Castle 4+ threes,"{""player_id"": ""4845367"", ""stat"": ""fg3m"", ""line"": 4}",0.306,3.26,miss
+2026-12-04,call,401909451,Dylan Harper 35+ points + rebounds + assists,"{""player_id"": ""5037871"", ""stat"": ""pra"", ""line"": 35}",0.248,4.03,hit
+2026-12-04,call,401909451,Cooper Flagg 8+ assists,"{""player_id"": ""5041939"", ""stat"": ""ast"", ""line"": 8}",0.439,2.28,hit
 2026-12-04,call,401909450,Adem Bona 20+ points + rebounds + assists,"{""player_id"": ""5105637"", ""stat"": ""pra"", ""line"": 20}",0.164,6.1,miss
-2026-12-04,call,401909451,Stephon Castle 40+ points + rebounds + assists,"{""player_id"": ""4845367"", ""stat"": ""pra"", ""line"": 40}",0.208,4.81,
-2026-12-04,call,401909451,Cooper Flagg 10+ assists,"{""player_id"": ""5041939"", ""stat"": ""ast"", ""line"": 10}",0.267,3.75,
-2026-12-04,call,401909451,Victor Wembanyama 2+ steals,"{""player_id"": ""5104157"", ""stat"": ""stl"", ""line"": 2}",0.475,2.11,
+2026-12-04,call,401909451,Stephon Castle 40+ points + rebounds + assists,"{""player_id"": ""4845367"", ""stat"": ""pra"", ""line"": 40}",0.208,4.81,miss
+2026-12-04,call,401909451,Cooper Flagg 10+ assists,"{""player_id"": ""5041939"", ""stat"": ""ast"", ""line"": 10}",0.267,3.75,miss
+2026-12-04,call,401909451,Victor Wembanyama 2+ steals,"{""player_id"": ""5104157"", ""stat"": ""stl"", ""line"": 2}",0.475,2.11,miss
 2026-12-04,call,401909450,Luguentz Dort 2+ steals,"{""player_id"": ""4397020"", ""stat"": ""stl"", ""line"": 2}",0.391,2.56,miss
-2026-12-04,call,401909451,P.J. Washington 3+ threes,"{""player_id"": ""4278078"", ""stat"": ""fg3m"", ""line"": 3}",0.412,2.43,
-2026-12-04,call,401909451,Victor Wembanyama 55+ points + rebounds + assists,"{""player_id"": ""5104157"", ""stat"": ""pra"", ""line"": 55}",0.327,3.06,
-2026-12-04,call,401909451,Victor Wembanyama 14+ rebounds,"{""player_id"": ""5104157"", ""stat"": ""reb"", ""line"": 14}",0.462,2.16,
-2026-12-04,call,401909451,Victor Wembanyama 60+ points + rebounds + assists,"{""player_id"": ""5104157"", ""stat"": ""pra"", ""line"": 60}",0.229,4.36,
-2026-12-04,call,401909451,Dylan Harper 6+ assists,"{""player_id"": ""5037871"", ""stat"": ""ast"", ""line"": 6}",0.285,3.5,
+2026-12-04,call,401909451,P.J. Washington 3+ threes,"{""player_id"": ""4278078"", ""stat"": ""fg3m"", ""line"": 3}",0.412,2.43,hit
+2026-12-04,call,401909451,Victor Wembanyama 55+ points + rebounds + assists,"{""player_id"": ""5104157"", ""stat"": ""pra"", ""line"": 55}",0.327,3.06,miss
+2026-12-04,call,401909451,Victor Wembanyama 14+ rebounds,"{""player_id"": ""5104157"", ""stat"": ""reb"", ""line"": 14}",0.462,2.16,miss
+2026-12-04,call,401909451,Victor Wembanyama 60+ points + rebounds + assists,"{""player_id"": ""5104157"", ""stat"": ""pra"", ""line"": 60}",0.229,4.36,miss
+2026-12-04,call,401909451,Dylan Harper 6+ assists,"{""player_id"": ""5037871"", ""stat"": ""ast"", ""line"": 6}",0.285,3.5,miss
 2026-12-04,call,401909450,Joel Embiid 6+ assists,"{""player_id"": ""3059318"", ""stat"": ""ast"", ""line"": 6}",0.341,2.93,hit
 2026-12-04,call,401909450,Luguentz Dort 20+ points + rebounds + assists,"{""player_id"": ""4397020"", ""stat"": ""pra"", ""line"": 20}",0.248,4.03,miss
-2026-12-04,call,401909451,Victor Wembanyama 40+ points,"{""player_id"": ""5104157"", ""stat"": ""pts"", ""line"": 40}",0.243,4.11,
+2026-12-04,call,401909451,Victor Wembanyama 40+ points,"{""player_id"": ""5104157"", ""stat"": ""pts"", ""line"": 40}",0.243,4.11,hit
 2026-12-04,call,401909450,Aaron Wiggins 4+ threes,"{""player_id"": ""4397183"", ""stat"": ""fg3m"", ""line"": 4}",0.301,3.32,miss
-2026-12-04,call,401909451,Stephon Castle 5+ threes,"{""player_id"": ""4845367"", ""stat"": ""fg3m"", ""line"": 5}",0.166,6.03,
+2026-12-04,call,401909451,Stephon Castle 5+ threes,"{""player_id"": ""4845367"", ""stat"": ""fg3m"", ""line"": 5}",0.166,6.03,miss
 2026-12-04,call,401909450,Luguentz Dort 3+ steals,"{""player_id"": ""4397020"", ""stat"": ""stl"", ""line"": 3}",0.208,4.8,miss
-2026-12-04,call,401909451,Stephon Castle 25+ points,"{""player_id"": ""4845367"", ""stat"": ""pts"", ""line"": 25}",0.208,4.81,
+2026-12-04,call,401909451,Stephon Castle 25+ points,"{""player_id"": ""4845367"", ""stat"": ""pts"", ""line"": 25}",0.208,4.81,miss
 2026-12-04,call,401909450,Dyson Daniels 10+ rebounds,"{""player_id"": ""4869342"", ""stat"": ""reb"", ""line"": 10}",0.385,2.59,hit
-2026-12-04,call,401909451,Kyrie Irving 6+ assists,"{""player_id"": ""6442"", ""stat"": ""ast"", ""line"": 6}",0.375,2.66,
+2026-12-04,call,401909451,Kyrie Irving 6+ assists,"{""player_id"": ""6442"", ""stat"": ""ast"", ""line"": 6}",0.375,2.66,hit
 2026-12-04,call,401909450,VJ Edgecombe 8+ assists,"{""player_id"": ""5124612"", ""stat"": ""ast"", ""line"": 8}",0.23,4.35,miss
 2026-12-04,call,401909450,Aaron Wiggins 20+ points,"{""player_id"": ""4397183"", ""stat"": ""pts"", ""line"": 20}",0.187,5.34,miss
 2026-12-04,call,401909450,Adem Bona 10+ points,"{""player_id"": ""5105637"", ""stat"": ""pts"", ""line"": 10}",0.142,7.05,miss
-2026-12-04,call,401909451,Victor Wembanyama 3+ steals,"{""player_id"": ""5104157"", ""stat"": ""stl"", ""line"": 3}",0.221,4.52,
-2026-12-04,call,401909451,P.J. Washington 4+ threes,"{""player_id"": ""4278078"", ""stat"": ""fg3m"", ""line"": 4}",0.224,4.45,
+2026-12-04,call,401909451,Victor Wembanyama 3+ steals,"{""player_id"": ""5104157"", ""stat"": ""stl"", ""line"": 3}",0.221,4.52,miss
+2026-12-04,call,401909451,P.J. Washington 4+ threes,"{""player_id"": ""4278078"", ""stat"": ""fg3m"", ""line"": 4}",0.224,4.45,hit
 2026-12-04,call,401909450,Aaron Wiggins 5+ threes,"{""player_id"": ""4397183"", ""stat"": ""fg3m"", ""line"": 5}",0.152,6.57,miss
 2026-12-04,call,401909450,Joel Embiid 2+ blocks,"{""player_id"": ""3059318"", ""stat"": ""blk"", ""line"": 2}",0.31,3.23,hit
-2026-12-04,call,401909451,Cooper Flagg 3+ steals,"{""player_id"": ""5041939"", ""stat"": ""stl"", ""line"": 3}",0.299,3.35,
-2026-12-04,call,401909451,Devin Vassell 4+ assists,"{""player_id"": ""4395630"", ""stat"": ""ast"", ""line"": 4}",0.349,2.87,
+2026-12-04,call,401909451,Cooper Flagg 3+ steals,"{""player_id"": ""5041939"", ""stat"": ""stl"", ""line"": 3}",0.299,3.35,miss
+2026-12-04,call,401909451,Devin Vassell 4+ assists,"{""player_id"": ""4395630"", ""stat"": ""ast"", ""line"": 4}",0.349,2.87,miss
 2026-12-04,call,401909450,Dyson Daniels 8+ assists,"{""player_id"": ""4869342"", ""stat"": ""ast"", ""line"": 8}",0.294,3.4,miss
 2026-12-04,call,401909450,Jalen Johnson 10+ rebounds,"{""player_id"": ""4701230"", ""stat"": ""reb"", ""line"": 10}",0.462,2.16,miss
 2026-12-04,call,401909450,Jalen Johnson 12+ rebounds,"{""player_id"": ""4701230"", ""stat"": ""reb"", ""line"": 12}",0.278,3.6,miss
-2026-12-04,call,401909451,Dylan Harper 30+ points,"{""player_id"": ""5037871"", ""stat"": ""pts"", ""line"": 30}",0.097,10.35,
+2026-12-04,call,401909451,Dylan Harper 30+ points,"{""player_id"": ""5037871"", ""stat"": ""pts"", ""line"": 30}",0.097,10.35,hit
 2026-12-04,call,401909450,Luguentz Dort 20+ points,"{""player_id"": ""4397020"", ""stat"": ""pts"", ""line"": 20}",0.097,10.35,miss
 2026-12-04,call,401909450,VJ Edgecombe 6+ assists,"{""player_id"": ""5124612"", ""stat"": ""ast"", ""line"": 6}",0.417,2.4,hit
 2026-12-04,call,401909450,VJ Edgecombe 2+ steals,"{""player_id"": ""5124612"", ""stat"": ""stl"", ""line"": 2}",0.474,2.11,miss
-2026-12-04,call,401909451,Cooper Flagg 45+ points + rebounds + assists,"{""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 45}",0.297,3.37,
+2026-12-04,call,401909451,Cooper Flagg 45+ points + rebounds + assists,"{""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 45}",0.297,3.37,hit
 2026-12-04,call,401909450,Aaron Wiggins 25+ points + rebounds + assists,"{""player_id"": ""4397183"", ""stat"": ""pra"", ""line"": 25}",0.233,4.29,hit
 2026-12-04,call,401909450,Dyson Daniels 12+ rebounds,"{""player_id"": ""4869342"", ""stat"": ""reb"", ""line"": 12}",0.217,4.6,miss
 2026-12-04,call,401909450,Jalen Johnson 45+ points + rebounds + assists,"{""player_id"": ""4701230"", ""stat"": ""pra"", ""line"": 45}",0.23,4.35,miss
-2026-12-04,call,401909451,Zaccharie Risacher 15+ points,"{""player_id"": ""5211175"", ""stat"": ""pts"", ""line"": 15}",0.183,5.48,
-2026-12-04,call,401909451,Naji Marshall 3+ steals,"{""player_id"": ""4278594"", ""stat"": ""stl"", ""line"": 3}",0.201,4.98,
-2026-12-04,call,401909451,Daniel Gafford 2+ steals,"{""player_id"": ""4278049"", ""stat"": ""stl"", ""line"": 2}",0.201,4.99,
-2026-12-04,call,401909451,Victor Wembanyama 18+ rebounds,"{""player_id"": ""5104157"", ""stat"": ""reb"", ""line"": 18}",0.176,5.67,
-2026-12-04,call,401909451,Naji Marshall 2+ steals,"{""player_id"": ""4278594"", ""stat"": ""stl"", ""line"": 2}",0.383,2.61,
+2026-12-04,call,401909451,Zaccharie Risacher 15+ points,"{""player_id"": ""5211175"", ""stat"": ""pts"", ""line"": 15}",0.183,5.48,miss
+2026-12-04,call,401909451,Naji Marshall 3+ steals,"{""player_id"": ""4278594"", ""stat"": ""stl"", ""line"": 3}",0.201,4.98,miss
+2026-12-04,call,401909451,Daniel Gafford 2+ steals,"{""player_id"": ""4278049"", ""stat"": ""stl"", ""line"": 2}",0.201,4.99,hit
+2026-12-04,call,401909451,Victor Wembanyama 18+ rebounds,"{""player_id"": ""5104157"", ""stat"": ""reb"", ""line"": 18}",0.176,5.67,miss
+2026-12-04,call,401909451,Naji Marshall 2+ steals,"{""player_id"": ""4278594"", ""stat"": ""stl"", ""line"": 2}",0.383,2.61,miss
 2026-12-04,call,401909450,Tyrese Maxey 8+ assists,"{""player_id"": ""4431678"", ""stat"": ""ast"", ""line"": 8}",0.306,3.27,miss
-2026-12-04,call,401909451,Zaccharie Risacher 6+ rebounds,"{""player_id"": ""5211175"", ""stat"": ""reb"", ""line"": 6}",0.358,2.79,
+2026-12-04,call,401909451,Zaccharie Risacher 6+ rebounds,"{""player_id"": ""5211175"", ""stat"": ""reb"", ""line"": 6}",0.358,2.79,miss
 2026-12-04,call,401909450,Adem Bona 12+ rebounds,"{""player_id"": ""5105637"", ""stat"": ""reb"", ""line"": 12}",0.06,16.7,miss
 2026-12-04,call,401909450,Joel Embiid 8+ assists,"{""player_id"": ""3059318"", ""stat"": ""ast"", ""line"": 8}",0.139,7.18,hit
 2026-12-04,call,401909450,Joel Embiid 2+ steals,"{""player_id"": ""3059318"", ""stat"": ""stl"", ""line"": 2}",0.285,3.51,hit
 2026-12-04,call,401909450,Jalen Johnson 25+ points,"{""player_id"": ""4701230"", ""stat"": ""pts"", ""line"": 25}",0.327,3.06,miss
 2026-12-04,call,401909450,Luguentz Dort 25+ points + rebounds + assists,"{""player_id"": ""4397020"", ""stat"": ""pra"", ""line"": 25}",0.098,10.19,miss
 2026-12-04,call,401909450,Dyson Daniels 4+ steals,"{""player_id"": ""4869342"", ""stat"": ""stl"", ""line"": 4}",0.296,3.38,miss
-2026-12-04,call,401909451,Stephon Castle 45+ points + rebounds + assists,"{""player_id"": ""4845367"", ""stat"": ""pra"", ""line"": 45}",0.081,12.31,
+2026-12-04,call,401909451,Stephon Castle 45+ points + rebounds + assists,"{""player_id"": ""4845367"", ""stat"": ""pra"", ""line"": 45}",0.081,12.31,miss
 2026-12-04,call,401909450,Joel Embiid 10+ rebounds,"{""player_id"": ""3059318"", ""stat"": ""reb"", ""line"": 10}",0.387,2.58,miss
 2026-12-04,call,401909450,Jalen Johnson 30+ points,"{""player_id"": ""4701230"", ""stat"": ""pts"", ""line"": 30}",0.139,7.19,miss
-2026-12-04,call,401909451,Julian Champagnie 8+ rebounds,"{""player_id"": ""4592479"", ""stat"": ""reb"", ""line"": 8}",0.15,6.67,
+2026-12-04,call,401909451,Julian Champagnie 8+ rebounds,"{""player_id"": ""4592479"", ""stat"": ""reb"", ""line"": 8}",0.15,6.67,miss
 2026-12-04,call,401909450,VJ Edgecombe 3+ steals,"{""player_id"": ""5124612"", ""stat"": ""stl"", ""line"": 3}",0.216,4.64,miss
-2026-12-04,call,401909451,Zaccharie Risacher 8+ rebounds,"{""player_id"": ""5211175"", ""stat"": ""reb"", ""line"": 8}",0.15,6.66,
-2026-12-04,call,401909451,Devin Vassell 3+ steals,"{""player_id"": ""4395630"", ""stat"": ""stl"", ""line"": 3}",0.203,4.92,
-2026-12-04,call,401909451,Stephon Castle 30+ points,"{""player_id"": ""4845367"", ""stat"": ""pts"", ""line"": 30}",0.085,11.76,
-2026-12-04,call,401909451,Julian Champagnie 6+ rebounds,"{""player_id"": ""4592479"", ""stat"": ""reb"", ""line"": 6}",0.367,2.72,
+2026-12-04,call,401909451,Zaccharie Risacher 8+ rebounds,"{""player_id"": ""5211175"", ""stat"": ""reb"", ""line"": 8}",0.15,6.66,miss
+2026-12-04,call,401909451,Devin Vassell 3+ steals,"{""player_id"": ""4395630"", ""stat"": ""stl"", ""line"": 3}",0.203,4.92,miss
+2026-12-04,call,401909451,Stephon Castle 30+ points,"{""player_id"": ""4845367"", ""stat"": ""pts"", ""line"": 30}",0.085,11.76,miss
+2026-12-04,call,401909451,Julian Champagnie 6+ rebounds,"{""player_id"": ""4592479"", ""stat"": ""reb"", ""line"": 6}",0.367,2.72,miss
 2026-12-04,call,401909450,Jabari Walker 6+ rebounds,"{""player_id"": ""4432446"", ""stat"": ""reb"", ""line"": 6}",0.435,2.3,miss
 2026-12-04,call,401909450,Luguentz Dort 4+ steals,"{""player_id"": ""4397020"", ""stat"": ""stl"", ""line"": 4}",0.082,12.16,miss
-2026-12-04,call,401909451,Zaccharie Risacher 20+ points + rebounds + assists,"{""player_id"": ""5211175"", ""stat"": ""pra"", ""line"": 20}",0.248,4.04,
-2026-12-04,call,401909451,Dylan Harper 8+ assists,"{""player_id"": ""5037871"", ""stat"": ""ast"", ""line"": 8}",0.089,11.18,
-2026-12-04,call,401909451,Kyrie Irving 8+ assists,"{""player_id"": ""6442"", ""stat"": ""ast"", ""line"": 8}",0.154,6.49,
+2026-12-04,call,401909451,Zaccharie Risacher 20+ points + rebounds + assists,"{""player_id"": ""5211175"", ""stat"": ""pra"", ""line"": 20}",0.248,4.04,miss
+2026-12-04,call,401909451,Dylan Harper 8+ assists,"{""player_id"": ""5037871"", ""stat"": ""ast"", ""line"": 8}",0.089,11.18,miss
+2026-12-04,call,401909451,Kyrie Irving 8+ assists,"{""player_id"": ""6442"", ""stat"": ""ast"", ""line"": 8}",0.154,6.49,hit
 2026-12-04,call,401909450,Joel Embiid 12+ rebounds,"{""player_id"": ""3059318"", ""stat"": ""reb"", ""line"": 12}",0.217,4.6,miss
-2026-12-04,call,401909451,Cooper Flagg 5+ steals,"{""player_id"": ""5041939"", ""stat"": ""stl"", ""line"": 5}",0.077,12.97,
-2026-12-04,call,401909451,Zaccharie Risacher 2+ blocks,"{""player_id"": ""5211175"", ""stat"": ""blk"", ""line"": 2}",0.191,5.24,
-2026-12-04,call,401909451,Victor Wembanyama 50+ points,"{""player_id"": ""5104157"", ""stat"": ""pts"", ""line"": 50}",0.072,13.85,
-2026-12-04,call,401909451,Devin Vassell 2+ steals,"{""player_id"": ""4395630"", ""stat"": ""stl"", ""line"": 2}",0.393,2.54,
+2026-12-04,call,401909451,Cooper Flagg 5+ steals,"{""player_id"": ""5041939"", ""stat"": ""stl"", ""line"": 5}",0.077,12.97,miss
+2026-12-04,call,401909451,Zaccharie Risacher 2+ blocks,"{""player_id"": ""5211175"", ""stat"": ""blk"", ""line"": 2}",0.191,5.24,miss
+2026-12-04,call,401909451,Victor Wembanyama 50+ points,"{""player_id"": ""5104157"", ""stat"": ""pts"", ""line"": 50}",0.072,13.85,miss
+2026-12-04,call,401909451,Devin Vassell 2+ steals,"{""player_id"": ""4395630"", ""stat"": ""stl"", ""line"": 2}",0.393,2.54,miss
 2026-12-04,call,401909450,Dyson Daniels 30+ points + rebounds + assists,"{""player_id"": ""4869342"", ""stat"": ""pra"", ""line"": 30}",0.235,4.26,hit
 2026-12-04,call,401909450,Aaron Wiggins 4+ rebounds,"{""player_id"": ""4397183"", ""stat"": ""reb"", ""line"": 4}",0.358,2.79,hit
 2026-12-04,call,401909450,Kingston Flemings 4+ rebounds,"{""player_id"": ""5149077"", ""stat"": ""reb"", ""line"": 4}",0.358,2.79,hit
 2026-12-04,call,401909450,Luguentz Dort 4+ rebounds,"{""player_id"": ""4397020"", ""stat"": ""reb"", ""line"": 4}",0.377,2.66,miss
-2026-12-04,call,401909451,Julian Champagnie 4+ assists,"{""player_id"": ""4592479"", ""stat"": ""ast"", ""line"": 4}",0.139,7.18,
-2026-12-04,call,401909451,Devin Vassell 6+ assists,"{""player_id"": ""4395630"", ""stat"": ""ast"", ""line"": 6}",0.082,12.19,
+2026-12-04,call,401909451,Julian Champagnie 4+ assists,"{""player_id"": ""4592479"", ""stat"": ""ast"", ""line"": 4}",0.139,7.18,miss
+2026-12-04,call,401909451,Devin Vassell 6+ assists,"{""player_id"": ""4395630"", ""stat"": ""ast"", ""line"": 6}",0.082,12.19,miss
 2026-12-04,call,401909450,Joel Embiid 3+ blocks,"{""player_id"": ""3059318"", ""stat"": ""blk"", ""line"": 3}",0.132,7.56,miss
 2026-12-04,call,401909450,Adem Bona 3+ blocks,"{""player_id"": ""5105637"", ""stat"": ""blk"", ""line"": 3}",0.086,11.57,hit
 2026-12-04,call,401909450,Onyeka Okongwu 10+ rebounds,"{""player_id"": ""4431680"", ""stat"": ""reb"", ""line"": 10}",0.272,3.68,miss
-2026-12-04,call,401909451,Victor Wembanyama 4+ steals,"{""player_id"": ""5104157"", ""stat"": ""stl"", ""line"": 4}",0.084,11.85,
+2026-12-04,call,401909451,Victor Wembanyama 4+ steals,"{""player_id"": ""5104157"", ""stat"": ""stl"", ""line"": 4}",0.084,11.85,miss
 2026-12-04,call,401909450,Luguentz Dort 6+ rebounds,"{""player_id"": ""4397020"", ""stat"": ""reb"", ""line"": 6}",0.123,8.11,miss
 2026-12-04,call,401909450,Jabari Walker 8+ rebounds,"{""player_id"": ""4432446"", ""stat"": ""reb"", ""line"": 8}",0.218,4.58,miss
-2026-12-04,call,401909451,Cooper Flagg 55+ points + rebounds + assists,"{""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 55}",0.082,12.21,
-2026-12-04,call,401909451,P.J. Washington 2+ steals,"{""player_id"": ""4278078"", ""stat"": ""stl"", ""line"": 2}",0.202,4.95,
-2026-12-04,call,401909451,Daniel Gafford 4+ assists,"{""player_id"": ""4278049"", ""stat"": ""ast"", ""line"": 4}",0.14,7.14,
+2026-12-04,call,401909451,Cooper Flagg 55+ points + rebounds + assists,"{""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 55}",0.082,12.21,miss
+2026-12-04,call,401909451,P.J. Washington 2+ steals,"{""player_id"": ""4278078"", ""stat"": ""stl"", ""line"": 2}",0.202,4.95,miss
+2026-12-04,call,401909451,Daniel Gafford 4+ assists,"{""player_id"": ""4278049"", ""stat"": ""ast"", ""line"": 4}",0.14,7.14,hit
 2026-12-04,call,401909450,Tyrese Maxey 6+ rebounds,"{""player_id"": ""4431678"", ""stat"": ""reb"", ""line"": 6}",0.199,5.01,miss
-2026-12-04,call,401909451,Cooper Flagg 3+ threes,"{""player_id"": ""5041939"", ""stat"": ""fg3m"", ""line"": 3}",0.249,4.01,
-2026-12-04,call,401909451,Victor Wembanyama 5+ threes,"{""player_id"": ""5104157"", ""stat"": ""fg3m"", ""line"": 5}",0.123,8.13,
+2026-12-04,call,401909451,Cooper Flagg 3+ threes,"{""player_id"": ""5041939"", ""stat"": ""fg3m"", ""line"": 3}",0.249,4.01,miss
+2026-12-04,call,401909451,Victor Wembanyama 5+ threes,"{""player_id"": ""5104157"", ""stat"": ""fg3m"", ""line"": 5}",0.123,8.13,miss
 2026-12-04,call,401909450,Adem Bona 2+ blocks,"{""player_id"": ""5105637"", ""stat"": ""blk"", ""line"": 2}",0.23,4.35,hit
-2026-12-04,call,401909451,Naji Marshall 4+ steals,"{""player_id"": ""4278594"", ""stat"": ""stl"", ""line"": 4}",0.081,12.29,
+2026-12-04,call,401909451,Naji Marshall 4+ steals,"{""player_id"": ""4278594"", ""stat"": ""stl"", ""line"": 4}",0.081,12.29,miss
 2026-12-04,call,401909450,Jabari Walker 2+ steals,"{""player_id"": ""4432446"", ""stat"": ""stl"", ""line"": 2}",0.106,9.43,miss
 2026-12-04,upset,401909450,PHI to beat ATL,"{""side"": ""away""}",0.443,2.26,miss
-2026-12-04,upset,401909451,DAL to beat SA,"{""side"": ""home""}",0.34,2.94,
+2026-12-04,upset,401909451,DAL to beat SA,"{""side"": ""home""}",0.34,2.94,miss
 2026-12-04,multi,401909450,Aaron Wiggins 15+ points + Dyson Daniels 6+ assists + Onyeka Okongwu 8+ rebounds,"[{""text"": ""Aaron Wiggins 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4397183"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Dyson Daniels 6+ assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4869342"", ""stat"": ""ast"", ""line"": 6}, {""text"": ""Onyeka Okongwu 8+ rebounds"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4431680"", ""stat"": ""reb"", ""line"": 8}]",0.407,2.46,miss
-2026-12-04,multi,401909451,Dylan Harper 20+ points + Stephon Castle 20+ points + SA to win,"[{""text"": ""Dylan Harper 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""5037871"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""Stephon Castle 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4845367"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""SA to win"", ""p"": 0.66, ""kind"": ""win"", ""team_id"": ""24""}]",0.43,2.33,
-2026-12-04,multi,401909451,Dylan Harper 20+ points + Victor Wembanyama 35+ points + SA to win,"[{""text"": ""Dylan Harper 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""5037871"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""Victor Wembanyama 35+ points"", ""p"": 0.786, ""kind"": ""player"", ""player_id"": ""5104157"", ""stat"": ""pts"", ""line"": 35}, {""text"": ""SA to win"", ""p"": 0.66, ""kind"": ""win"", ""team_id"": ""24""}]",0.423,2.37,
-2026-12-04,multi,401909451,Victor Wembanyama 35+ points + Stephon Castle 20+ points + SA to win,"[{""text"": ""Victor Wembanyama 35+ points"", ""p"": 0.786, ""kind"": ""player"", ""player_id"": ""5104157"", ""stat"": ""pts"", ""line"": 35}, {""text"": ""Stephon Castle 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4845367"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""SA to win"", ""p"": 0.66, ""kind"": ""win"", ""team_id"": ""24""}]",0.423,2.37,
+2026-12-04,multi,401909451,Dylan Harper 20+ points + Stephon Castle 20+ points + SA to win,"[{""text"": ""Dylan Harper 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""5037871"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""Stephon Castle 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4845367"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""SA to win"", ""p"": 0.66, ""kind"": ""win"", ""team_id"": ""24""}]",0.43,2.33,miss
+2026-12-04,multi,401909451,Dylan Harper 20+ points + Victor Wembanyama 35+ points + SA to win,"[{""text"": ""Dylan Harper 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""5037871"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""Victor Wembanyama 35+ points"", ""p"": 0.786, ""kind"": ""player"", ""player_id"": ""5104157"", ""stat"": ""pts"", ""line"": 35}, {""text"": ""SA to win"", ""p"": 0.66, ""kind"": ""win"", ""team_id"": ""24""}]",0.423,2.37,hit
+2026-12-04,multi,401909451,Victor Wembanyama 35+ points + Stephon Castle 20+ points + SA to win,"[{""text"": ""Victor Wembanyama 35+ points"", ""p"": 0.786, ""kind"": ""player"", ""player_id"": ""5104157"", ""stat"": ""pts"", ""line"": 35}, {""text"": ""Stephon Castle 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4845367"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""SA to win"", ""p"": 0.66, ""kind"": ""win"", ""team_id"": ""24""}]",0.423,2.37,miss
 2026-12-04,multi,401909450,Tyrese Maxey 6+ assists + Dyson Daniels 6+ assists + Onyeka Okongwu 8+ rebounds,"[{""text"": ""Tyrese Maxey 6+ assists"", ""p"": 0.814, ""kind"": ""player"", ""player_id"": ""4431678"", ""stat"": ""ast"", ""line"": 6}, {""text"": ""Dyson Daniels 6+ assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4869342"", ""stat"": ""ast"", ""line"": 6}, {""text"": ""Onyeka Okongwu 8+ rebounds"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4431680"", ""stat"": ""reb"", ""line"": 8}]",0.41,2.44,miss
 2026-12-04,multi,401909450,Aaron Wiggins 15+ points + Dyson Daniels 6+ assists + Jalen Johnson 40+ points + rebounds + assists,"[{""text"": ""Aaron Wiggins 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4397183"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Dyson Daniels 6+ assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4869342"", ""stat"": ""ast"", ""line"": 6}, {""text"": ""Jalen Johnson 40+ points + rebounds + assists"", ""p"": 0.567, ""kind"": ""player"", ""player_id"": ""4701230"", ""stat"": ""pra"", ""line"": 40}]",0.343,2.92,miss
 2026-12-04,multi,401909450,Tyrese Maxey 6+ assists + Dyson Daniels 6+ assists + Jalen Johnson 40+ points + rebounds + assists,"[{""text"": ""Tyrese Maxey 6+ assists"", ""p"": 0.814, ""kind"": ""player"", ""player_id"": ""4431678"", ""stat"": ""ast"", ""line"": 6}, {""text"": ""Dyson Daniels 6+ assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4869342"", ""stat"": ""ast"", ""line"": 6}, {""text"": ""Jalen Johnson 40+ points + rebounds + assists"", ""p"": 0.567, ""kind"": ""player"", ""player_id"": ""4701230"", ""stat"": ""pra"", ""line"": 40}]",0.351,2.85,miss
 2026-12-04,multi,401909450,Aaron Wiggins 15+ points + Tyrese Maxey 6+ assists + Onyeka Okongwu 8+ rebounds,"[{""text"": ""Aaron Wiggins 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4397183"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Tyrese Maxey 6+ assists"", ""p"": 0.814, ""kind"": ""player"", ""player_id"": ""4431678"", ""stat"": ""ast"", ""line"": 6}, {""text"": ""Onyeka Okongwu 8+ rebounds"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4431680"", ""stat"": ""reb"", ""line"": 8}]",0.436,2.29,miss
 2026-12-04,multi,401909450,Aaron Wiggins 15+ points + Tyrese Maxey 6+ assists + Jalen Johnson 40+ points + rebounds + assists,"[{""text"": ""Aaron Wiggins 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4397183"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Tyrese Maxey 6+ assists"", ""p"": 0.814, ""kind"": ""player"", ""player_id"": ""4431678"", ""stat"": ""ast"", ""line"": 6}, {""text"": ""Jalen Johnson 40+ points + rebounds + assists"", ""p"": 0.567, ""kind"": ""player"", ""player_id"": ""4701230"", ""stat"": ""pra"", ""line"": 40}]",0.368,2.72,miss
-2026-12-04,multi,401909451,Dylan Harper 20+ points + Zaccharie Risacher 10+ points + SA to win,"[{""text"": ""Dylan Harper 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""5037871"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""Zaccharie Risacher 10+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""5211175"", ""stat"": ""pts"", ""line"": 10}, {""text"": ""SA to win"", ""p"": 0.66, ""kind"": ""win"", ""team_id"": ""24""}]",0.42,2.38,
-2026-12-04,multi,401909451,Victor Wembanyama 35+ points + Zaccharie Risacher 10+ points + SA to win,"[{""text"": ""Victor Wembanyama 35+ points"", ""p"": 0.786, ""kind"": ""player"", ""player_id"": ""5104157"", ""stat"": ""pts"", ""line"": 35}, {""text"": ""Zaccharie Risacher 10+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""5211175"", ""stat"": ""pts"", ""line"": 10}, {""text"": ""SA to win"", ""p"": 0.66, ""kind"": ""win"", ""team_id"": ""24""}]",0.413,2.42,
-2026-12-04,multi,401909451,Stephon Castle 20+ points + Zaccharie Risacher 10+ points + SA to win,"[{""text"": ""Stephon Castle 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4845367"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""Zaccharie Risacher 10+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""5211175"", ""stat"": ""pts"", ""line"": 10}, {""text"": ""SA to win"", ""p"": 0.66, ""kind"": ""win"", ""team_id"": ""24""}]",0.42,2.38,
+2026-12-04,multi,401909451,Dylan Harper 20+ points + Zaccharie Risacher 10+ points + SA to win,"[{""text"": ""Dylan Harper 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""5037871"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""Zaccharie Risacher 10+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""5211175"", ""stat"": ""pts"", ""line"": 10}, {""text"": ""SA to win"", ""p"": 0.66, ""kind"": ""win"", ""team_id"": ""24""}]",0.42,2.38,miss
+2026-12-04,multi,401909451,Victor Wembanyama 35+ points + Zaccharie Risacher 10+ points + SA to win,"[{""text"": ""Victor Wembanyama 35+ points"", ""p"": 0.786, ""kind"": ""player"", ""player_id"": ""5104157"", ""stat"": ""pts"", ""line"": 35}, {""text"": ""Zaccharie Risacher 10+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""5211175"", ""stat"": ""pts"", ""line"": 10}, {""text"": ""SA to win"", ""p"": 0.66, ""kind"": ""win"", ""team_id"": ""24""}]",0.413,2.42,miss
+2026-12-04,multi,401909451,Stephon Castle 20+ points + Zaccharie Risacher 10+ points + SA to win,"[{""text"": ""Stephon Castle 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4845367"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""Zaccharie Risacher 10+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""5211175"", ""stat"": ""pts"", ""line"": 10}, {""text"": ""SA to win"", ""p"": 0.66, ""kind"": ""win"", ""team_id"": ""24""}]",0.42,2.38,miss
+2026-12-05,call,401909453,Scoot Henderson 25+ points + rebounds + assists,"{""player_id"": ""4683678"", ""stat"": ""pra"", ""line"": 25}",0.346,2.89,
+2026-12-05,call,401909453,Scoot Henderson 4+ rebounds,"{""player_id"": ""4683678"", ""stat"": ""reb"", ""line"": 4}",0.46,2.18,
+2026-12-05,call,401909453,Kris Murray 6+ rebounds,"{""player_id"": ""4594326"", ""stat"": ""reb"", ""line"": 6}",0.299,3.35,
+2026-12-05,call,401909453,Scoot Henderson 20+ points,"{""player_id"": ""4683678"", ""stat"": ""pts"", ""line"": 20}",0.283,3.54,
+2026-12-05,call,401909452,Isaiah Joe 30+ points + rebounds + assists,"{""player_id"": ""4395702"", ""stat"": ""pra"", ""line"": 30}",0.22,4.54,
+2026-12-05,call,401909453,Deni Avdija 10+ rebounds,"{""player_id"": ""4683021"", ""stat"": ""reb"", ""line"": 10}",0.334,3.0,
+2026-12-05,call,401909453,Toumani Camara 6+ rebounds,"{""player_id"": ""4431736"", ""stat"": ""reb"", ""line"": 6}",0.46,2.18,
+2026-12-05,call,401909452,Isaiah Joe 4+ threes,"{""player_id"": ""4395702"", ""stat"": ""fg3m"", ""line"": 4}",0.415,2.41,
+2026-12-05,call,401909453,Toumani Camara 25+ points + rebounds + assists,"{""player_id"": ""4431736"", ""stat"": ""pra"", ""line"": 25}",0.345,2.9,
+2026-12-05,call,401909452,Isaiah Joe 2+ steals,"{""player_id"": ""4395702"", ""stat"": ""stl"", ""line"": 2}",0.394,2.54,
+2026-12-05,call,401909452,Isaiah Joe 4+ assists,"{""player_id"": ""4395702"", ""stat"": ""ast"", ""line"": 4}",0.269,3.71,
+2026-12-05,call,401909452,Isaiah Joe 5+ threes,"{""player_id"": ""4395702"", ""stat"": ""fg3m"", ""line"": 5}",0.27,3.71,
+2026-12-05,call,401909453,Scoot Henderson 30+ points + rebounds + assists,"{""player_id"": ""4683678"", ""stat"": ""pra"", ""line"": 30}",0.167,6.0,
+2026-12-05,call,401909453,Donovan Clingan 14+ rebounds,"{""player_id"": ""5105565"", ""stat"": ""reb"", ""line"": 14}",0.357,2.8,
+2026-12-05,call,401909453,Kris Murray 2+ steals,"{""player_id"": ""4594326"", ""stat"": ""stl"", ""line"": 2}",0.397,2.52,
+2026-12-05,call,401909453,Toumani Camara 8+ rebounds,"{""player_id"": ""4431736"", ""stat"": ""reb"", ""line"": 8}",0.218,4.6,
+2026-12-05,call,401909453,Deni Avdija 12+ rebounds,"{""player_id"": ""4683021"", ""stat"": ""reb"", ""line"": 12}",0.168,5.97,
+2026-12-05,call,401909453,Scoot Henderson 6+ rebounds,"{""player_id"": ""4683678"", ""stat"": ""reb"", ""line"": 6}",0.167,5.98,
+2026-12-05,call,401909453,Donovan Clingan 35+ points + rebounds + assists,"{""player_id"": ""5105565"", ""stat"": ""pra"", ""line"": 35}",0.223,4.49,
+2026-12-05,call,401909453,Isaiah Stewart 6+ rebounds,"{""player_id"": ""4432810"", ""stat"": ""reb"", ""line"": 6}",0.293,3.41,
+2026-12-05,call,401909453,Toumani Camara 30+ points + rebounds + assists,"{""player_id"": ""4431736"", ""stat"": ""pra"", ""line"": 30}",0.169,5.92,
+2026-12-05,call,401909453,Donovan Clingan 16+ rebounds,"{""player_id"": ""5105565"", ""stat"": ""reb"", ""line"": 16}",0.195,5.12,
+2026-12-05,call,401909453,Sidy Cissoko 20+ points + rebounds + assists,"{""player_id"": ""5081727"", ""stat"": ""pra"", ""line"": 20}",0.277,3.61,
+2026-12-05,call,401909453,Scoot Henderson 4+ assists,"{""player_id"": ""4683678"", ""stat"": ""ast"", ""line"": 4}",0.244,4.1,
+2026-12-05,call,401909453,Cam Spencer 20+ points,"{""player_id"": ""4433083"", ""stat"": ""pts"", ""line"": 20}",0.204,4.9,
+2026-12-05,call,401909452,Isaiah Joe 3+ steals,"{""player_id"": ""4395702"", ""stat"": ""stl"", ""line"": 3}",0.185,5.4,
+2026-12-05,call,401909452,Paul Reed 2+ steals,"{""player_id"": ""4278562"", ""stat"": ""stl"", ""line"": 2}",0.407,2.46,
+2026-12-05,call,401909453,Toumani Camara 20+ points,"{""player_id"": ""4431736"", ""stat"": ""pts"", ""line"": 20}",0.215,4.65,
+2026-12-05,call,401909453,Cam Spencer 4+ rebounds,"{""player_id"": ""4433083"", ""stat"": ""reb"", ""line"": 4}",0.457,2.19,
+2026-12-05,call,401909453,Sidy Cissoko 6+ rebounds,"{""player_id"": ""5081727"", ""stat"": ""reb"", ""line"": 6}",0.255,3.93,
+2026-12-05,call,401909452,Isaiah Joe 35+ points + rebounds + assists,"{""player_id"": ""4395702"", ""stat"": ""pra"", ""line"": 35}",0.087,11.56,
+2026-12-05,call,401909453,Kris Murray 3+ steals,"{""player_id"": ""4594326"", ""stat"": ""stl"", ""line"": 3}",0.197,5.07,
+2026-12-05,call,401909453,Cam Spencer 30+ points + rebounds + assists,"{""player_id"": ""4433083"", ""stat"": ""pra"", ""line"": 30}",0.212,4.72,
+2026-12-05,call,401909452,Ronald Holland II 4+ assists,"{""player_id"": ""4683771"", ""stat"": ""ast"", ""line"": 4}",0.14,7.17,
+2026-12-05,call,401909452,Paul Reed 3+ steals,"{""player_id"": ""4278562"", ""stat"": ""stl"", ""line"": 3}",0.199,5.03,
+2026-12-05,call,401909453,Deni Avdija 45+ points + rebounds + assists,"{""player_id"": ""4683021"", ""stat"": ""pra"", ""line"": 45}",0.247,4.04,
+2026-12-05,call,401909453,Donovan Clingan 15+ points,"{""player_id"": ""5105565"", ""stat"": ""pts"", ""line"": 15}",0.346,2.89,
+2026-12-05,call,401909453,Isaiah Stewart 20+ points + rebounds + assists,"{""player_id"": ""4432810"", ""stat"": ""pra"", ""line"": 20}",0.248,4.03,
+2026-12-05,call,401909452,Ronald Holland II 10+ points,"{""player_id"": ""4683771"", ""stat"": ""pts"", ""line"": 10}",0.33,3.03,
+2026-12-05,call,401909453,Taylor Hendricks 2+ threes,"{""player_id"": ""4684806"", ""stat"": ""fg3m"", ""line"": 2}",0.344,2.91,
+2026-12-05,call,401909453,Sidy Cissoko 15+ points,"{""player_id"": ""5081727"", ""stat"": ""pts"", ""line"": 15}",0.189,5.3,
+2026-12-05,call,401909453,Jaylen Wells 4+ rebounds,"{""player_id"": ""5112087"", ""stat"": ""reb"", ""line"": 4}",0.46,2.18,
+2026-12-05,call,401909453,Toumani Camara 2+ blocks,"{""player_id"": ""4431736"", ""stat"": ""blk"", ""line"": 2}",0.194,5.16,
+2026-12-05,call,401909452,Kevin Huerter 4+ rebounds,"{""player_id"": ""4066372"", ""stat"": ""reb"", ""line"": 4}",0.46,2.18,
+2026-12-05,call,401909452,Neemias Queta 15+ points,"{""player_id"": ""4397424"", ""stat"": ""pts"", ""line"": 15}",0.271,3.7,
+2026-12-05,call,401909453,Cedric Coward 8+ rebounds,"{""player_id"": ""4903027"", ""stat"": ""reb"", ""line"": 8}",0.46,2.18,
+2026-12-05,call,401909453,Ty Jerome 4+ rebounds,"{""player_id"": ""4065733"", ""stat"": ""reb"", ""line"": 4}",0.46,2.18,
+2026-12-05,call,401909453,Donovan Clingan 4+ assists,"{""player_id"": ""5105565"", ""stat"": ""ast"", ""line"": 4}",0.22,4.54,
+2026-12-05,call,401909453,Isaiah Stewart 2+ blocks,"{""player_id"": ""4432810"", ""stat"": ""blk"", ""line"": 2}",0.274,3.65,
+2026-12-05,call,401909453,Cedric Coward 35+ points + rebounds + assists,"{""player_id"": ""4903027"", ""stat"": ""pra"", ""line"": 35}",0.284,3.52,
+2026-12-05,call,401909453,Cedric Coward 4+ threes,"{""player_id"": ""4903027"", ""stat"": ""fg3m"", ""line"": 4}",0.23,4.34,
+2026-12-05,call,401909453,Sidy Cissoko 2+ blocks,"{""player_id"": ""5081727"", ""stat"": ""blk"", ""line"": 2}",0.124,8.04,
+2026-12-05,call,401909453,Cedric Coward 3+ threes,"{""player_id"": ""4903027"", ""stat"": ""fg3m"", ""line"": 3}",0.413,2.42,
+2026-12-05,call,401909453,Toumani Camara 25+ points,"{""player_id"": ""4431736"", ""stat"": ""pts"", ""line"": 25}",0.096,10.37,
+2026-12-05,call,401909453,Kris Murray 2+ blocks,"{""player_id"": ""4594326"", ""stat"": ""blk"", ""line"": 2}",0.139,7.18,
+2026-12-05,call,401909453,Donovan Clingan 3+ blocks,"{""player_id"": ""5105565"", ""stat"": ""blk"", ""line"": 3}",0.383,2.61,
+2026-12-05,call,401909453,Scoot Henderson 35+ points + rebounds + assists,"{""player_id"": ""4683678"", ""stat"": ""pra"", ""line"": 35}",0.059,16.82,
+2026-12-05,call,401909453,Deni Avdija 2+ blocks,"{""player_id"": ""4683021"", ""stat"": ""blk"", ""line"": 2}",0.188,5.33,
+2026-12-05,call,401909453,Kris Murray 10+ points,"{""player_id"": ""4594326"", ""stat"": ""pts"", ""line"": 10}",0.186,5.37,
+2026-12-05,call,401909452,Ausar Thompson 8+ assists,"{""player_id"": ""4684742"", ""stat"": ""ast"", ""line"": 8}",0.242,4.14,
+2026-12-05,call,401909452,Isaiah Joe 6+ assists,"{""player_id"": ""4395702"", ""stat"": ""ast"", ""line"": 6}",0.061,16.29,
+2026-12-05,call,401909453,Taylor Hendricks 15+ points,"{""player_id"": ""4684806"", ""stat"": ""pts"", ""line"": 15}",0.215,4.65,
+2026-12-05,call,401909452,Ausar Thompson 2+ blocks,"{""player_id"": ""4684742"", ""stat"": ""blk"", ""line"": 2}",0.334,2.99,
+2026-12-05,call,401909453,Kris Murray 4+ steals,"{""player_id"": ""4594326"", ""stat"": ""stl"", ""line"": 4}",0.077,12.92,
+2026-12-05,call,401909452,Isaiah Joe 4+ steals,"{""player_id"": ""4395702"", ""stat"": ""stl"", ""line"": 4}",0.076,13.18,
+2026-12-05,call,401909453,Cam Spencer 25+ points,"{""player_id"": ""4433083"", ""stat"": ""pts"", ""line"": 25}",0.08,12.46,
+2026-12-05,call,401909452,Daniss Jenkins 20+ points,"{""player_id"": ""5107199"", ""stat"": ""pts"", ""line"": 20}",0.313,3.2,
+2026-12-05,call,401909453,Donovan Clingan 20+ points,"{""player_id"": ""5105565"", ""stat"": ""pts"", ""line"": 20}",0.139,7.2,
+2026-12-05,call,401909453,Toumani Camara 2+ steals,"{""player_id"": ""4431736"", ""stat"": ""stl"", ""line"": 2}",0.296,3.37,
+2026-12-05,call,401909453,Cam Spencer 6+ rebounds,"{""player_id"": ""4433083"", ""stat"": ""reb"", ""line"": 6}",0.161,6.22,
+2026-12-05,call,401909453,Cedric Coward 2+ blocks,"{""player_id"": ""4903027"", ""stat"": ""blk"", ""line"": 2}",0.196,5.1,
+2026-12-05,call,401909453,Taylor Hendricks 20+ points + rebounds + assists,"{""player_id"": ""4684806"", ""stat"": ""pra"", ""line"": 20}",0.282,3.55,
+2026-12-05,call,401909452,Ronald Holland II 15+ points,"{""player_id"": ""4683771"", ""stat"": ""pts"", ""line"": 15}",0.122,8.19,
+2026-12-05,call,401909452,Daniss Jenkins 30+ points + rebounds + assists,"{""player_id"": ""5107199"", ""stat"": ""pra"", ""line"": 30}",0.291,3.43,
+2026-12-05,call,401909452,Daniss Jenkins 25+ points,"{""player_id"": ""5107199"", ""stat"": ""pts"", ""line"": 25}",0.139,7.19,
+2026-12-05,call,401909453,Sidy Cissoko 2+ steals,"{""player_id"": ""5081727"", ""stat"": ""stl"", ""line"": 2}",0.244,4.09,
+2026-12-05,call,401909452,Ronald Holland II 6+ rebounds,"{""player_id"": ""4683771"", ""stat"": ""reb"", ""line"": 6}",0.266,3.76,
+2026-12-05,call,401909452,Kevin Huerter 4+ assists,"{""player_id"": ""4066372"", ""stat"": ""ast"", ""line"": 4}",0.394,2.54,
+2026-12-05,call,401909452,Paul Reed 4+ steals,"{""player_id"": ""4278562"", ""stat"": ""stl"", ""line"": 4}",0.078,12.88,
+2026-12-05,call,401909453,Deni Avdija 14+ rebounds,"{""player_id"": ""4683021"", ""stat"": ""reb"", ""line"": 14}",0.052,19.05,
+2026-12-05,call,401909453,Donovan Clingan 18+ rebounds,"{""player_id"": ""5105565"", ""stat"": ""reb"", ""line"": 18}",0.086,11.69,
+2026-12-05,call,401909453,Ja Morant 2+ threes,"{""player_id"": ""4279888"", ""stat"": ""fg3m"", ""line"": 2}",0.46,2.17,
+2026-12-05,call,401909453,Sidy Cissoko 2+ threes,"{""player_id"": ""5081727"", ""stat"": ""fg3m"", ""line"": 2}",0.46,2.17,
+2026-12-05,call,401909452,Ausar Thompson 6+ assists,"{""player_id"": ""4684742"", ""stat"": ""ast"", ""line"": 6}",0.433,2.31,
+2026-12-05,call,401909452,Kevin Huerter 6+ assists,"{""player_id"": ""4066372"", ""stat"": ""ast"", ""line"": 6}",0.144,6.96,
+2026-12-05,call,401909453,Scoot Henderson 2+ blocks,"{""player_id"": ""4683678"", ""stat"": ""blk"", ""line"": 2}",0.087,11.55,
+2026-12-05,call,401909453,Isaiah Stewart 3+ blocks,"{""player_id"": ""4432810"", ""stat"": ""blk"", ""line"": 3}",0.087,11.55,
+2026-12-05,call,401909453,Cedric Coward 10+ rebounds,"{""player_id"": ""4903027"", ""stat"": ""reb"", ""line"": 10}",0.294,3.4,
+2026-12-05,call,401909453,Jaylen Wells 6+ rebounds,"{""player_id"": ""5112087"", ""stat"": ""reb"", ""line"": 6}",0.186,5.36,
+2026-12-05,call,401909453,Scoot Henderson 2+ steals,"{""player_id"": ""4683678"", ""stat"": ""stl"", ""line"": 2}",0.19,5.27,
+2026-12-05,call,401909453,Taylor Hendricks 3+ threes,"{""player_id"": ""4684806"", ""stat"": ""fg3m"", ""line"": 3}",0.166,6.02,
+2026-12-05,call,401909453,Deni Avdija 8+ assists,"{""player_id"": ""4683021"", ""stat"": ""ast"", ""line"": 8}",0.284,3.52,
+2026-12-05,call,401909452,Ronald Holland II 3+ threes,"{""player_id"": ""4683771"", ""stat"": ""fg3m"", ""line"": 3}",0.108,9.26,
+2026-12-05,call,401909453,Taylor Hendricks 20+ points,"{""player_id"": ""4684806"", ""stat"": ""pts"", ""line"": 20}",0.076,13.09,
+2026-12-05,call,401909452,Paul Reed 2+ threes,"{""player_id"": ""4278562"", ""stat"": ""fg3m"", ""line"": 2}",0.062,16.21,
+2026-12-05,call,401909452,Paul George 2+ steals,"{""player_id"": ""4251"", ""stat"": ""stl"", ""line"": 2}",0.447,2.24,
+2026-12-05,call,401909452,Kevin Huerter 6+ rebounds,"{""player_id"": ""4066372"", ""stat"": ""reb"", ""line"": 6}",0.179,5.59,
+2026-12-05,call,401909453,Donovan Clingan 5+ blocks,"{""player_id"": ""5105565"", ""stat"": ""blk"", ""line"": 5}",0.13,7.68,
+2026-12-05,call,401909453,Ty Jerome 6+ rebounds,"{""player_id"": ""4065733"", ""stat"": ""reb"", ""line"": 6}",0.209,4.78,
+2026-12-05,call,401909453,Toumani Camara 5+ threes,"{""player_id"": ""4431736"", ""stat"": ""fg3m"", ""line"": 5}",0.161,6.23,
+2026-12-05,call,401909452,Kevin Huerter 2+ blocks,"{""player_id"": ""4066372"", ""stat"": ""blk"", ""line"": 2}",0.169,5.93,
+2026-12-05,call,401909453,Ty Jerome 2+ steals,"{""player_id"": ""4065733"", ""stat"": ""stl"", ""line"": 2}",0.296,3.37,
+2026-12-05,call,401909453,Ja Morant 3+ threes,"{""player_id"": ""4279888"", ""stat"": ""fg3m"", ""line"": 3}",0.227,4.4,
+2026-12-05,call,401909452,John Collins 4+ threes,"{""player_id"": ""3908845"", ""stat"": ""fg3m"", ""line"": 4}",0.092,10.83,
+2026-12-05,call,401909453,Toumani Camara 4+ steals,"{""player_id"": ""4431736"", ""stat"": ""stl"", ""line"": 4}",0.078,12.9,
+2026-12-05,call,401909453,Ty Jerome 4+ steals,"{""player_id"": ""4065733"", ""stat"": ""stl"", ""line"": 4}",0.05,19.91,
+2026-12-05,call,401909453,Deni Avdija 2+ steals,"{""player_id"": ""4683021"", ""stat"": ""stl"", ""line"": 2}",0.296,3.37,
+2026-12-05,call,401909453,Isaiah Stewart 2+ threes,"{""player_id"": ""4432810"", ""stat"": ""fg3m"", ""line"": 2}",0.222,4.51,
+2026-12-05,call,401909453,Sidy Cissoko 3+ steals,"{""player_id"": ""5081727"", ""stat"": ""stl"", ""line"": 3}",0.078,12.81,
+2026-12-05,upset,401909453,MEM to beat POR,"{""side"": ""away""}",0.458,2.19,
+2026-12-05,upset,401909452,DET to beat BOS,"{""side"": ""home""}",0.398,2.51,
+2026-12-05,multi,401909452,Isaiah Joe 15+ points + Ausar Thompson 6+ assists,"[{""text"": ""Isaiah Joe 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4395702"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Ausar Thompson 6+ assists"", ""p"": 0.433, ""kind"": ""player"", ""player_id"": ""4684742"", ""stat"": ""ast"", ""line"": 6}]",0.353,2.83,
+2026-12-05,multi,401909452,Isaiah Joe 15+ points + Daniss Jenkins 4+ rebounds,"[{""text"": ""Isaiah Joe 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4395702"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Daniss Jenkins 4+ rebounds"", ""p"": 0.53, ""kind"": ""player"", ""player_id"": ""5107199"", ""stat"": ""reb"", ""line"": 4}]",0.427,2.34,
+2026-12-05,multi,401909452,Isaiah Joe 15+ points + Kevin Huerter 4+ rebounds,"[{""text"": ""Isaiah Joe 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4395702"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Kevin Huerter 4+ rebounds"", ""p"": 0.46, ""kind"": ""player"", ""player_id"": ""4066372"", ""stat"": ""reb"", ""line"": 4}]",0.373,2.68,
+2026-12-05,multi,401909452,Isaiah Joe 15+ points + Paul Reed 2+ steals,"[{""text"": ""Isaiah Joe 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4395702"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Paul Reed 2+ steals"", ""p"": 0.407, ""kind"": ""player"", ""player_id"": ""4278562"", ""stat"": ""stl"", ""line"": 2}]",0.328,3.05,
+2026-12-05,multi,401909453,Scoot Henderson 15+ points + Cedric Coward 20+ points + Kris Murray 4+ rebounds,"[{""text"": ""Scoot Henderson 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4683678"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Cedric Coward 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4903027"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""Kris Murray 4+ rebounds"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4594326"", ""stat"": ""reb"", ""line"": 4}]",0.431,2.32,
+2026-12-05,multi,401909453,Scoot Henderson 15+ points + Cam Spencer 15+ points + Kris Murray 4+ rebounds,"[{""text"": ""Scoot Henderson 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4683678"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Cam Spencer 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4433083"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Kris Murray 4+ rebounds"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4594326"", ""stat"": ""reb"", ""line"": 4}]",0.431,2.32,
+2026-12-05,multi,401909453,Toumani Camara 15+ points + Cedric Coward 20+ points + Kris Murray 4+ rebounds,"[{""text"": ""Toumani Camara 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4431736"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Cedric Coward 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4903027"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""Kris Murray 4+ rebounds"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4594326"", ""stat"": ""reb"", ""line"": 4}]",0.431,2.32,
+2026-12-05,multi,401909453,Toumani Camara 15+ points + Cam Spencer 15+ points + Kris Murray 4+ rebounds,"[{""text"": ""Toumani Camara 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4431736"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Cam Spencer 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4433083"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Kris Murray 4+ rebounds"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4594326"", ""stat"": ""reb"", ""line"": 4}]",0.431,2.32,
+2026-12-05,multi,401909453,Scoot Henderson 15+ points + Toumani Camara 15+ points + Kris Murray 4+ rebounds,"[{""text"": ""Scoot Henderson 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4683678"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Toumani Camara 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4431736"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Kris Murray 4+ rebounds"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4594326"", ""stat"": ""reb"", ""line"": 4}]",0.425,2.35,
+2026-12-05,multi,401909452,Isaiah Joe 15+ points + Duncan Robinson 2+ threes,"[{""text"": ""Isaiah Joe 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4395702"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Duncan Robinson 2+ threes"", ""p"": 0.562, ""kind"": ""player"", ""player_id"": ""3157465"", ""stat"": ""fg3m"", ""line"": 2}]",0.446,2.24,
+2026-12-05,multi,401909452,Isaiah Joe 15+ points + Paul George 2+ steals,"[{""text"": ""Isaiah Joe 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4395702"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Paul George 2+ steals"", ""p"": 0.447, ""kind"": ""player"", ""player_id"": ""4251"", ""stat"": ""stl"", ""line"": 2}]",0.353,2.83,
+2026-12-05,multi,401909453,Cedric Coward 20+ points + Cam Spencer 15+ points + Kris Murray 4+ rebounds,"[{""text"": ""Cedric Coward 20+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4903027"", ""stat"": ""pts"", ""line"": 20}, {""text"": ""Cam Spencer 15+ points"", ""p"": 0.8, ""kind"": ""player"", ""player_id"": ""4433083"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Kris Murray 4+ rebounds"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4594326"", ""stat"": ""reb"", ""line"": 4}]",0.421,2.37,

@@ -1,19 +1,19 @@
-03:00:20 INFO box scores to fetch: 1
-03:00:21 INFO graded 0 picks, 56 bold calls
-03:00:21 INFO injury report: 100 entries
-03:00:29 INFO current rosters for 31 teams, bio for 544 players
-/home/runner/work/nba-predictor/nba-predictor/nbapred/features.py:270: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
-  df["miss_fga_share"] = df["miss_fga"] * df["fga_pm"]
-03:01:12 INFO pts  MAE 4.50 (baseline 4.72), trees 236
-03:01:32 INFO reb  MAE 1.83 (baseline 1.90), trees 897
-03:01:44 INFO ast  MAE 1.33 (baseline 1.37), trees 533
-03:02:01 INFO fg3m MAE 0.88 (baseline 0.89), trees 784
-03:02:12 INFO stl  MAE 0.71 (baseline 0.72), trees 477
-03:02:26 INFO blk  MAE 0.52 (baseline 0.51), trees 608
-03:02:38 INFO min  MAE 4.63 (baseline 5.47), trees 547
-03:02:59 INFO game margin MAE 11.54 sd 14.64
-03:02:59 INFO game total  MAE 15.04 sd 19.05
-03:02:59 INFO news: 50 new articles, 1668 stored
-03:03:00 INFO learning: 419 player corrections, 8 news tags measured, 30 team corrections, 14 players in the news
-03:03:01 INFO bold: 0 calls, 0 upsets, 0 multis
-03:03:01 INFO slate 2026-12-04: 0 games, 0 player projections, 0 flagged picks
+22:08:23 INFO box scores to fetch: 1
+22:08:23 INFO graded 0 picks, 58 bold calls
+22:08:23 INFO post-mortem written for 2026-12-04
+22:08:23 INFO injury report: 97 entries
+22:08:32 INFO current rosters for 31 teams, bio for 544 players
+22:09:26 INFO pts  MAE 4.50 (baseline 4.73), trees 236
+22:09:52 INFO reb  MAE 1.83 (baseline 1.90), trees 897
+22:10:09 INFO ast  MAE 1.33 (baseline 1.37), trees 533
+22:10:31 INFO fg3m MAE 0.88 (baseline 0.89), trees 784
+22:10:46 INFO stl  MAE 0.71 (baseline 0.72), trees 477
+22:11:04 INFO blk  MAE 0.52 (baseline 0.51), trees 608
+22:11:20 INFO min  MAE 4.64 (baseline 5.47), trees 547
+22:11:55 INFO game margin MAE 11.53 sd 14.63
+22:11:56 INFO game total  MAE 15.06 sd 19.07
+22:11:56 INFO news: 50 new articles, 1682 stored
+22:11:57 INFO learning: 419 player corrections, 8 news tags measured, 30 team corrections, 13 players in the news
+22:11:57 INFO No ODDS_API_KEY set - skipping sportsbook lines
+22:11:59 INFO bold: 109 calls, 2 upsets, 12 multis
+22:11:59 INFO slate 2026-12-05: 2 games, 49 player projections, 0 flagged picks
