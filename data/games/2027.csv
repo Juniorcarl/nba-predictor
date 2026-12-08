@@ -447,3 +447,5 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910112,2026-12-14,2026-12-15T02:00Z,2027,2,False,pre,False,21,PHX,Phoenix Suns,,1,ATL,Atlanta Hawks,
 401910113,2026-12-14,2026-12-15T02:00Z,2027,2,False,pre,False,26,UTAH,Utah Jazz,,16,MIN,Minnesota Timberwolves,
 401910114,2026-12-14,2026-12-15T03:00Z,2027,2,False,pre,False,13,LAL,Los Angeles Lakers,,3,NO,New Orleans Pelicans,
+401910115,2026-12-15,2026-12-16T01:00Z,2027,2,False,pre,False,5,CLE,Cleveland Cavaliers,,24,SA,San Antonio Spurs,
+401910116,2026-12-15,2026-12-16T04:00Z,2027,2,False,pre,False,22,POR,Portland Trail Blazers,,7,DEN,Denver Nuggets,
