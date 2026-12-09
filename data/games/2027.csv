@@ -406,8 +406,8 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401937104,2026-12-07,2026-12-08T00:30Z,2027,2,True,post,False,28,TOR,Toronto Raptors,117.0,30,CHA,Charlotte Hornets,111.0
 401937105,2026-12-07,2026-12-08T01:00Z,2027,2,True,post,False,4,CHI,Chicago Bulls,91.0,17,BKN,Brooklyn Nets,118.0
 401937106,2026-12-07,2026-12-08T01:00Z,2027,2,True,post,False,3,NO,New Orleans Pelicans,119.0,9,GS,Golden State Warriors,120.0
-401937079,2026-12-08,2026-12-09T00:00Z,2027,2,False,in,False,1,ATL,Atlanta Hawks,,2,BOS,Boston Celtics,
-401937080,2026-12-08,2026-12-09T02:30Z,2027,2,False,pre,False,29,MEM,Memphis Grizzlies,,24,SA,San Antonio Spurs,
+401937079,2026-12-08,2026-12-09T00:00Z,2027,2,True,post,False,1,ATL,Atlanta Hawks,97.0,2,BOS,Boston Celtics,111.0
+401937080,2026-12-08,2026-12-09T02:30Z,2027,2,True,post,False,29,MEM,Memphis Grizzlies,91.0,24,SA,San Antonio Spurs,109.0
 401937107,2026-12-10,2026-12-11T00:00Z,2027,2,False,pre,False,30,CHA,Charlotte Hornets,,18,NY,New York Knicks,
 401937108,2026-12-10,2026-12-11T00:00Z,2027,2,False,pre,False,19,ORL,Orlando Magic,,4,CHI,Chicago Bulls,
 401937109,2026-12-10,2026-12-11T00:00Z,2027,2,False,pre,False,27,WSH,Washington Wizards,,11,IND,Indiana Pacers,
@@ -421,7 +421,7 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401937117,2026-12-10,2026-12-11T03:30Z,2027,2,False,pre,False,12,LAC,LA Clippers,,10,HOU,Houston Rockets,
 401938680,2026-12-10,2026-12-11T00:00Z,2027,2,False,pre,False,20,PHI,Philadelphia 76ers,,8,DET,Detroit Pistons,
 401938765,2026-12-10,2026-12-11T01:00Z,2027,2,False,pre,False,6,DAL,Dallas Mavericks,,22,POR,Portland Trail Blazers,
-401909456,2026-12-11,2026-12-12T01:00Z,2027,2,False,pre,True,-1,TBD,TBD,,-2,TBD,TBD,
+401909456,2026-12-11,2026-12-12T01:00Z,2027,2,False,pre,True,2,BOS,Boston Celtics,,24,SA,San Antonio Spurs,
 401910090,2026-12-12,2026-12-12T22:00Z,2027,2,False,pre,False,29,MEM,Memphis Grizzlies,,15,MIL,Milwaukee Bucks,
 401910091,2026-12-12,2026-12-13T00:00Z,2027,2,False,pre,False,27,WSH,Washington Wizards,,30,CHA,Charlotte Hornets,
 401910092,2026-12-12,2026-12-13T00:30Z,2027,2,False,pre,False,20,PHI,Philadelphia 76ers,,19,ORL,Orlando Magic,
@@ -449,3 +449,16 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910114,2026-12-14,2026-12-15T03:00Z,2027,2,False,pre,False,13,LAL,Los Angeles Lakers,,3,NO,New Orleans Pelicans,
 401910115,2026-12-15,2026-12-16T01:00Z,2027,2,False,pre,False,5,CLE,Cleveland Cavaliers,,24,SA,San Antonio Spurs,
 401910116,2026-12-15,2026-12-16T04:00Z,2027,2,False,pre,False,22,POR,Portland Trail Blazers,,7,DEN,Denver Nuggets,
+401910117,2026-12-16,2026-12-17T00:00Z,2027,2,False,pre,False,2,BOS,Boston Celtics,,27,WSH,Washington Wizards,
+401910118,2026-12-16,2026-12-17T00:00Z,2027,2,False,pre,False,30,CHA,Charlotte Hornets,,12,LAC,LA Clippers,
+401910119,2026-12-16,2026-12-17T00:00Z,2027,2,False,pre,False,8,DET,Detroit Pistons,,21,PHX,Phoenix Suns,
+401910120,2026-12-16,2026-12-17T00:00Z,2027,2,False,pre,False,11,IND,Indiana Pacers,,9,GS,Golden State Warriors,
+401910121,2026-12-16,2026-12-17T00:00Z,2027,2,False,pre,False,19,ORL,Orlando Magic,,5,CLE,Cleveland Cavaliers,
+401910122,2026-12-16,2026-12-17T00:30Z,2027,2,False,pre,False,17,BKN,Brooklyn Nets,,6,DAL,Dallas Mavericks,
+401910123,2026-12-16,2026-12-17T00:30Z,2027,2,False,pre,False,28,TOR,Toronto Raptors,,24,SA,San Antonio Spurs,
+401910124,2026-12-16,2026-12-17T01:00Z,2027,2,False,pre,False,4,CHI,Chicago Bulls,,26,UTAH,Utah Jazz,
+401910125,2026-12-16,2026-12-17T01:00Z,2027,2,False,pre,False,29,MEM,Memphis Grizzlies,,14,MIA,Miami Heat,
+401910126,2026-12-16,2026-12-17T01:00Z,2027,2,False,pre,False,3,NO,New Orleans Pelicans,,18,NY,New York Knicks,
+401910127,2026-12-16,2026-12-17T01:00Z,2027,2,False,pre,False,25,OKC,Oklahoma City Thunder,,23,SAC,Sacramento Kings,
+401910128,2026-12-16,2026-12-17T01:30Z,2027,2,False,pre,False,10,HOU,Houston Rockets,,15,MIL,Milwaukee Bucks,
+401910129,2026-12-16,2026-12-17T02:30Z,2027,2,False,pre,False,16,MIN,Minnesota Timberwolves,,13,LAL,Los Angeles Lakers,
