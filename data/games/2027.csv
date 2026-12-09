@@ -406,7 +406,7 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401937104,2026-12-07,2026-12-08T00:30Z,2027,2,True,post,False,28,TOR,Toronto Raptors,117.0,30,CHA,Charlotte Hornets,111.0
 401937105,2026-12-07,2026-12-08T01:00Z,2027,2,True,post,False,4,CHI,Chicago Bulls,91.0,17,BKN,Brooklyn Nets,118.0
 401937106,2026-12-07,2026-12-08T01:00Z,2027,2,True,post,False,3,NO,New Orleans Pelicans,119.0,9,GS,Golden State Warriors,120.0
-401937079,2026-12-08,2026-12-09T00:00Z,2027,2,False,pre,False,1,ATL,Atlanta Hawks,,2,BOS,Boston Celtics,
+401937079,2026-12-08,2026-12-09T00:00Z,2027,2,False,in,False,1,ATL,Atlanta Hawks,,2,BOS,Boston Celtics,
 401937080,2026-12-08,2026-12-09T02:30Z,2027,2,False,pre,False,29,MEM,Memphis Grizzlies,,24,SA,San Antonio Spurs,
 401937107,2026-12-10,2026-12-11T00:00Z,2027,2,False,pre,False,30,CHA,Charlotte Hornets,,18,NY,New York Knicks,
 401937108,2026-12-10,2026-12-11T00:00Z,2027,2,False,pre,False,19,ORL,Orlando Magic,,4,CHI,Chicago Bulls,
