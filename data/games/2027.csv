@@ -462,3 +462,6 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910127,2026-12-16,2026-12-17T01:00Z,2027,2,False,pre,False,25,OKC,Oklahoma City Thunder,,23,SAC,Sacramento Kings,
 401910128,2026-12-16,2026-12-17T01:30Z,2027,2,False,pre,False,10,HOU,Houston Rockets,,15,MIL,Milwaukee Bucks,
 401910129,2026-12-16,2026-12-17T02:30Z,2027,2,False,pre,False,16,MIN,Minnesota Timberwolves,,13,LAL,Los Angeles Lakers,
+401910130,2026-12-17,2026-12-18T00:00Z,2027,2,False,pre,False,11,IND,Indiana Pacers,,22,POR,Portland Trail Blazers,
+401910131,2026-12-17,2026-12-18T00:00Z,2027,2,False,pre,False,20,PHI,Philadelphia 76ers,,6,DAL,Dallas Mavericks,
+401910132,2026-12-17,2026-12-18T02:00Z,2027,2,False,pre,False,7,DEN,Denver Nuggets,,1,ATL,Atlanta Hawks,
