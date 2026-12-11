@@ -6803,10 +6803,153 @@
      "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
     }
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "n": 261,
+   "dnp": 75,
+   "mae": {
+    "min": 3.97,
+    "pts": 4.43,
+    "reb": 1.72,
+    "ast": 1.37
+   },
+   "share_minutes": 0.369,
+   "reasons": {
+    "Normal variation": 38,
+    "Bigger role": 12,
+    "Did not play": 10,
+    "Hot shooting": 8,
+    "Cold shooting": 8,
+    "Blowout": 3,
+    "Fewer minutes": 2
+   },
+   "biggest": [
+    {
+     "player": "Dillon Brooks",
+     "played": true,
+     "p_pts": 16.2,
+     "a_pts": 33.0,
+     "p_min": 30.0,
+     "a_min": 36.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 11/17: well above normal"
+    },
+    {
+     "player": "Kevin Porter Jr.",
+     "played": true,
+     "p_pts": 7.7,
+     "a_pts": 24.0,
+     "p_min": 17.1,
+     "a_min": 22.0,
+     "reason": "Bigger role",
+     "detail": "22 min vs 17 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Nate Ament",
+     "played": true,
+     "p_pts": 3.2,
+     "a_pts": 19.0,
+     "p_min": 14.1,
+     "a_min": 25.0,
+     "reason": "Bigger role",
+     "detail": "25 min vs 14 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Mikel Brown Jr.",
+     "played": true,
+     "p_pts": 14.5,
+     "a_pts": 29.0,
+     "p_min": 28.9,
+     "a_min": 34.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Kevin Durant",
+     "played": true,
+     "p_pts": 18.8,
+     "a_pts": 33.0,
+     "p_min": 33.8,
+     "a_min": 34.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Jamison Battle",
+     "played": true,
+     "p_pts": 8.9,
+     "a_pts": 23.0,
+     "p_min": 24.1,
+     "a_min": 22.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Baba Miller",
+     "played": true,
+     "p_pts": 2.0,
+     "a_pts": 16.0,
+     "p_min": 7.0,
+     "a_min": 14.0,
+     "reason": "Bigger role",
+     "detail": "14 min vs 7 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "OG Anunoby",
+     "played": false,
+     "p_pts": 13.8,
+     "a_pts": 0.0,
+     "p_min": 33.2,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Darryn Peterson",
+     "played": true,
+     "p_pts": 18.8,
+     "a_pts": 6.0,
+     "p_min": 33.8,
+     "a_min": 34.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 2/8: well below normal"
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "played": true,
+     "p_pts": 20.5,
+     "a_pts": 33.0,
+     "p_min": 32.9,
+     "a_min": 38.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Bennett Stirtz",
+     "played": true,
+     "p_pts": 7.6,
+     "a_pts": 20.0,
+     "p_min": 17.2,
+     "a_min": 23.0,
+     "reason": "Bigger role",
+     "detail": "23 min vs 17 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Trevon Brazile",
+     "played": true,
+     "p_pts": 2.8,
+     "a_pts": 15.0,
+     "p_min": 11.1,
+     "a_min": 20.0,
+     "reason": "Bigger role",
+     "detail": "20 min vs 11 expected: rotation change or teammate missing"
+    }
+   ]
   }
  ],
  "patterns": {
-  "updated": "2026-12-10T09:59+00:00",
+  "updated": "2026-12-11T07:31+00:00",
   "items": [
    {
     "segment": "Back-to-back games",
@@ -6822,10 +6965,10 @@
    {
     "segment": "First 3 games back from injury",
     "stat": "min",
-    "bias": 0.96,
-    "n": 559,
-    "t": 3.7,
-    "text": "First 3 games back from injury: the model under-predicts minutes by 1.0 on average (559 cases).",
+    "bias": 0.87,
+    "n": 579,
+    "t": 3.5,
+    "text": "First 3 games back from injury: the model under-predicts minutes by 0.9 on average (579 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "this season"
@@ -6833,10 +6976,10 @@
    {
     "segment": "First 3 games back from injury",
     "stat": "pts",
-    "bias": -0.6,
-    "n": 1798,
-    "t": -5.4,
-    "text": "First 3 games back from injury: the model over-predicts points by 0.6 on average (1,798 cases).",
+    "bias": -0.62,
+    "n": 1834,
+    "t": -5.5,
+    "text": "First 3 games back from injury: the model over-predicts points by 0.6 on average (1,834 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -6866,10 +7009,10 @@
    {
     "segment": "Centers",
     "stat": "pts",
-    "bias": -0.44,
-    "n": 2478,
-    "t": -4.1,
-    "text": "Centers: the model over-predicts points by 0.4 on average (2,478 cases).",
+    "bias": -0.43,
+    "n": 2523,
+    "t": -4.0,
+    "text": "Centers: the model over-predicts points by 0.4 on average (2,523 cases).",
     "group": "position_defense",
     "fix": "The 'position defense' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -6877,32 +7020,10 @@
    {
     "segment": "Cold shooters (last 3 games)",
     "stat": "reb",
-    "bias": -0.22,
-    "n": 1241,
-    "t": -3.4,
-    "text": "Cold shooters (last 3 games): the model over-predicts rebounds by 0.2 on average (1,241 cases).",
-    "group": "shooting_luck",
-    "fix": "The 'shooting luck' factor targets this; experiments test whether adding it helps.",
-    "source": "test games"
-   },
-   {
-    "segment": "Cold shooters (last 3 games)",
-    "stat": "pts",
-    "bias": -0.42,
-    "n": 1241,
+    "bias": -0.21,
+    "n": 1256,
     "t": -3.2,
-    "text": "Cold shooters (last 3 games): the model over-predicts points by 0.4 on average (1,241 cases).",
-    "group": "shooting_luck",
-    "fix": "The 'shooting luck' factor targets this; experiments test whether adding it helps.",
-    "source": "test games"
-   },
-   {
-    "segment": "Hot shooters (last 3 games)",
-    "stat": "pts",
-    "bias": -0.41,
-    "n": 1352,
-    "t": -3.0,
-    "text": "Hot shooters (last 3 games): the model over-predicts points by 0.4 on average (1,352 cases).",
+    "text": "Cold shooters (last 3 games): the model over-predicts rebounds by 0.2 on average (1,256 cases).",
     "group": "shooting_luck",
     "fix": "The 'shooting luck' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -14503,6 +14624,11 @@
    "at": "2026-12-09T06:02+00:00",
    "kind": "postmortem",
    "text": "Reviewed 39 player projections from 2026-12-08: average miss 4.01 pts, 2.21 reb, 1.25 ast."
+  },
+  {
+   "at": "2026-12-11T07:26+00:00",
+   "kind": "postmortem",
+   "text": "Reviewed 261 player projections from 2026-12-10: average miss 4.43 pts, 1.72 reb, 1.37 ast."
   }
  ]
 }
