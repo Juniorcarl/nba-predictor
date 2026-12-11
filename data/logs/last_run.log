@@ -1,19 +1,17 @@
-07:26:54 INFO box scores to fetch: 13
-07:26:58 INFO graded 0 picks, 246 bold calls
-07:26:58 INFO post-mortem written for 2026-12-10
-07:26:59 INFO injury report: 87 entries
-07:27:08 INFO current rosters for 31 teams, bio for 542 players
-07:28:35 INFO pts  MAE 4.49 (baseline 4.72), trees 321
-07:29:08 INFO reb  MAE 1.83 (baseline 1.90), trees 867
-07:29:33 INFO ast  MAE 1.33 (baseline 1.36), trees 609
-07:30:04 INFO fg3m MAE 0.88 (baseline 0.89), trees 847
-07:30:23 INFO stl  MAE 0.71 (baseline 0.72), trees 432
-07:30:46 INFO blk  MAE 0.51 (baseline 0.51), trees 577
-07:31:07 INFO min  MAE 4.63 (baseline 5.44), trees 561
-07:31:56 INFO game margin MAE 11.71 sd 14.82
-07:31:56 INFO game total  MAE 15.02 sd 18.94
-07:31:57 INFO news: 50 new articles, 1829 stored
-07:31:57 INFO learning: 426 player corrections, 8 news tags measured, 30 team corrections, 31 players in the news
-07:31:57 INFO No ODDS_API_KEY set - skipping sportsbook lines
-07:32:00 INFO bold: 34 calls, 1 upsets, 6 multis
-07:32:00 INFO slate 2026-12-11: 1 games, 22 player projections, 0 flagged picks
+11:04:56 INFO box scores to fetch: 0
+11:04:56 INFO graded 0 picks, 0 bold calls
+11:04:56 INFO injury report: 87 entries
+11:05:04 INFO current rosters for 31 teams, bio for 542 players
+11:06:02 INFO pts  MAE 4.49 (baseline 4.72), trees 321
+11:06:27 INFO reb  MAE 1.83 (baseline 1.90), trees 867
+11:06:47 INFO ast  MAE 1.33 (baseline 1.36), trees 609
+11:07:11 INFO fg3m MAE 0.88 (baseline 0.89), trees 847
+11:07:25 INFO stl  MAE 0.71 (baseline 0.72), trees 432
+11:07:43 INFO blk  MAE 0.51 (baseline 0.51), trees 577
+11:08:00 INFO min  MAE 4.63 (baseline 5.44), trees 561
+11:08:36 INFO game margin MAE 11.71 sd 14.82
+11:08:37 INFO game total  MAE 15.02 sd 18.94
+11:08:37 INFO news: 50 new articles, 1830 stored
+11:08:38 INFO learning: 426 player corrections, 8 news tags measured, 30 team corrections, 31 players in the news
+11:08:40 INFO bold: 34 calls, 1 upsets, 6 multis
+11:08:40 INFO slate 2026-12-11: 1 games, 22 player projections, 0 flagged picks
