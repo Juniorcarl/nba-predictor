@@ -6946,10 +6946,100 @@
      "detail": "20 min vs 11 expected: rotation change or teammate missing"
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "n": 18,
+   "dnp": 4,
+   "mae": {
+    "min": 4.75,
+    "pts": 4.83,
+    "reb": 1.9,
+    "ast": 1.24
+   },
+   "share_minutes": 0.43,
+   "reasons": {
+    "Normal variation": 2,
+    "Cold shooting": 2,
+    "Fewer minutes": 1,
+    "Bigger role": 1
+   },
+   "biggest": [
+    {
+     "player": "Jayson Tatum",
+     "played": true,
+     "p_pts": 25.2,
+     "a_pts": 14,
+     "p_min": 36.2,
+     "a_min": 41.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 5/21: well below normal"
+    },
+    {
+     "player": "De'Aaron Fox",
+     "played": true,
+     "p_pts": 12.9,
+     "a_pts": 3,
+     "p_min": 31.7,
+     "a_min": 20.0,
+     "reason": "Fewer minutes",
+     "detail": "20 min vs 32 expected"
+    },
+    {
+     "player": "Baylor Scheierman",
+     "played": true,
+     "p_pts": 4.1,
+     "a_pts": 14,
+     "p_min": 15.7,
+     "a_min": 28.0,
+     "reason": "Bigger role",
+     "detail": "28 min vs 16 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Mike Conley",
+     "played": false,
+     "p_pts": 4.0,
+     "a_pts": 0,
+     "p_min": 7.2,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Hugo Gonzalez",
+     "played": false,
+     "p_pts": 3.8,
+     "a_pts": 0,
+     "p_min": 10.9,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Devin Carter",
+     "played": false,
+     "p_pts": 3.1,
+     "a_pts": 0,
+     "p_min": 7.1,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Luka Garza",
+     "played": false,
+     "p_pts": 2.2,
+     "a_pts": 0,
+     "p_min": 6.0,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    }
+   ]
   }
  ],
  "patterns": {
-  "updated": "2026-12-11T11:08+00:00",
+  "updated": "2026-12-12T07:26+00:00",
   "items": [
    {
     "segment": "Back-to-back games",
@@ -6976,10 +7066,10 @@
    {
     "segment": "First 3 games back from injury",
     "stat": "pts",
-    "bias": -0.62,
-    "n": 1834,
-    "t": -5.5,
-    "text": "First 3 games back from injury: the model over-predicts points by 0.6 on average (1,834 cases).",
+    "bias": -0.57,
+    "n": 1807,
+    "t": -5.1,
+    "text": "First 3 games back from injury: the model over-predicts points by 0.6 on average (1,807 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -6987,9 +7077,9 @@
    {
     "segment": "Playoffs",
     "stat": "ast",
-    "bias": -0.16,
+    "bias": -0.17,
     "n": 1897,
-    "t": -4.5,
+    "t": -4.7,
     "text": "Playoffs: the model over-predicts assists by 0.2 on average (1,897 cases).",
     "group": "motivation",
     "fix": "The 'motivation' factor targets this; experiments test whether adding it helps.",
@@ -6998,9 +7088,9 @@
    {
     "segment": "Playoffs",
     "stat": "pts",
-    "bias": -0.54,
+    "bias": -0.52,
     "n": 1897,
-    "t": -4.3,
+    "t": -4.2,
     "text": "Playoffs: the model over-predicts points by 0.5 on average (1,897 cases).",
     "group": "motivation",
     "fix": "The 'motivation' factor targets this; experiments test whether adding it helps.",
@@ -7009,10 +7099,10 @@
    {
     "segment": "Centers",
     "stat": "pts",
-    "bias": -0.43,
-    "n": 2523,
-    "t": -4.0,
-    "text": "Centers: the model over-predicts points by 0.4 on average (2,523 cases).",
+    "bias": -0.42,
+    "n": 2487,
+    "t": -3.9,
+    "text": "Centers: the model over-predicts points by 0.4 on average (2,487 cases).",
     "group": "position_defense",
     "fix": "The 'position defense' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -7020,12 +7110,23 @@
    {
     "segment": "Cold shooters (last 3 games)",
     "stat": "reb",
-    "bias": -0.21,
-    "n": 1256,
-    "t": -3.2,
-    "text": "Cold shooters (last 3 games): the model over-predicts rebounds by 0.2 on average (1,256 cases).",
+    "bias": -0.22,
+    "n": 1240,
+    "t": -3.3,
+    "text": "Cold shooters (last 3 games): the model over-predicts rebounds by 0.2 on average (1,240 cases).",
     "group": "shooting_luck",
     "fix": "The 'shooting luck' factor targets this; experiments test whether adding it helps.",
+    "source": "test games"
+   },
+   {
+    "segment": "Late season, team out of contention",
+    "stat": "pts",
+    "bias": 0.55,
+    "n": 1313,
+    "t": 3.1,
+    "text": "Late season, team out of contention: the model under-predicts points by 0.6 on average (1,313 cases).",
+    "group": "motivation",
+    "fix": "The 'motivation' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
    }
   ]
@@ -14629,6 +14730,11 @@
    "at": "2026-12-11T07:26+00:00",
    "kind": "postmortem",
    "text": "Reviewed 261 player projections from 2026-12-10: average miss 4.43 pts, 1.72 reb, 1.37 ast."
+  },
+  {
+   "at": "2026-12-12T07:22+00:00",
+   "kind": "postmortem",
+   "text": "Reviewed 18 player projections from 2026-12-11: average miss 4.83 pts, 1.9 reb, 1.24 ast."
   }
  ]
 }
