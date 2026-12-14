@@ -430,12 +430,12 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910095,2026-12-12,2026-12-13T02:00Z,2027,2,True,post,False,21,PHX,Phoenix Suns,119.0,16,MIN,Minnesota Timberwolves,131.0
 401910096,2026-12-12,2026-12-13T02:30Z,2027,2,True,post,False,26,UTAH,Utah Jazz,123.0,7,DEN,Denver Nuggets,137.0
 401910097,2026-12-12,2026-12-13T03:00Z,2027,2,True,post,False,22,POR,Portland Trail Blazers,114.0,1,ATL,Atlanta Hawks,121.0
-401910098,2026-12-13,2026-12-13T20:00Z,2027,2,False,pre,False,17,BKN,Brooklyn Nets,,2,BOS,Boston Celtics,
-401910099,2026-12-13,2026-12-13T20:30Z,2027,2,False,pre,False,25,OKC,Oklahoma City Thunder,,28,TOR,Toronto Raptors,
-401910100,2026-12-13,2026-12-13T22:00Z,2027,2,False,pre,False,11,IND,Indiana Pacers,,8,DET,Detroit Pistons,
-401910101,2026-12-13,2026-12-13T23:00Z,2027,2,False,pre,False,4,CHI,Chicago Bulls,,10,HOU,Houston Rockets,
-401910102,2026-12-13,2026-12-14T00:00Z,2027,2,False,pre,False,24,SA,San Antonio Spurs,,12,LAC,LA Clippers,
-401910103,2026-12-13,2026-12-14T02:00Z,2027,2,False,pre,False,23,SAC,Sacramento Kings,,3,NO,New Orleans Pelicans,
+401910098,2026-12-13,2026-12-13T20:00Z,2027,2,True,post,False,17,BKN,Brooklyn Nets,105.0,2,BOS,Boston Celtics,115.0
+401910099,2026-12-13,2026-12-13T20:30Z,2027,2,True,post,False,25,OKC,Oklahoma City Thunder,116.0,28,TOR,Toronto Raptors,110.0
+401910100,2026-12-13,2026-12-13T22:00Z,2027,2,True,post,False,11,IND,Indiana Pacers,122.0,8,DET,Detroit Pistons,108.0
+401910101,2026-12-13,2026-12-13T23:00Z,2027,2,True,post,False,4,CHI,Chicago Bulls,115.0,10,HOU,Houston Rockets,107.0
+401910102,2026-12-13,2026-12-14T00:00Z,2027,2,True,post,False,24,SA,San Antonio Spurs,111.0,12,LAC,LA Clippers,106.0
+401910103,2026-12-13,2026-12-14T02:00Z,2027,2,True,post,False,23,SAC,Sacramento Kings,110.0,3,NO,New Orleans Pelicans,122.0
 401910104,2026-12-14,2026-12-15T00:00Z,2027,2,False,pre,False,30,CHA,Charlotte Hornets,,28,TOR,Toronto Raptors,
 401910105,2026-12-14,2026-12-15T00:00Z,2027,2,False,pre,False,8,DET,Detroit Pistons,,17,BKN,Brooklyn Nets,
 401910106,2026-12-14,2026-12-15T00:00Z,2027,2,False,pre,False,19,ORL,Orlando Magic,,20,PHI,Philadelphia 76ers,
@@ -491,3 +491,13 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910156,2026-12-20,2026-12-21T01:00Z,2027,2,False,pre,False,2,BOS,Boston Celtics,,8,DET,Detroit Pistons,
 401910157,2026-12-20,2026-12-21T01:00Z,2027,2,False,pre,False,15,MIL,Milwaukee Bucks,,9,GS,Golden State Warriors,
 401910158,2026-12-20,2026-12-21T03:00Z,2027,2,False,pre,False,12,LAC,LA Clippers,,11,IND,Indiana Pacers,
+401910159,2026-12-21,2026-12-22T00:00Z,2027,2,False,pre,False,30,CHA,Charlotte Hornets,,20,PHI,Philadelphia 76ers,
+401910160,2026-12-21,2026-12-22T00:00Z,2027,2,False,pre,False,5,CLE,Cleveland Cavaliers,,18,NY,New York Knicks,
+401910161,2026-12-21,2026-12-22T00:00Z,2027,2,False,pre,False,19,ORL,Orlando Magic,,23,SAC,Sacramento Kings,
+401910162,2026-12-21,2026-12-22T00:30Z,2027,2,False,pre,False,17,BKN,Brooklyn Nets,,22,POR,Portland Trail Blazers,
+401910163,2026-12-21,2026-12-22T00:30Z,2027,2,False,pre,False,14,MIA,Miami Heat,,4,CHI,Chicago Bulls,
+401910164,2026-12-21,2026-12-22T01:00Z,2027,2,False,pre,False,16,MIN,Minnesota Timberwolves,,21,PHX,Phoenix Suns,
+401910165,2026-12-21,2026-12-22T01:00Z,2027,2,False,pre,False,3,NO,New Orleans Pelicans,,29,MEM,Memphis Grizzlies,
+401910166,2026-12-21,2026-12-22T01:00Z,2027,2,False,pre,False,24,SA,San Antonio Spurs,,15,MIL,Milwaukee Bucks,
+401910167,2026-12-21,2026-12-22T03:00Z,2027,2,False,pre,False,13,LAL,Los Angeles Lakers,,11,IND,Indiana Pacers,
+401910168,2026-12-21,2026-12-22T03:30Z,2027,2,False,pre,False,12,LAC,LA Clippers,,7,DEN,Denver Nuggets,
