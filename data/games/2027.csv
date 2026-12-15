@@ -436,17 +436,17 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910101,2026-12-13,2026-12-13T23:00Z,2027,2,True,post,False,4,CHI,Chicago Bulls,115.0,10,HOU,Houston Rockets,107.0
 401910102,2026-12-13,2026-12-14T00:00Z,2027,2,True,post,False,24,SA,San Antonio Spurs,111.0,12,LAC,LA Clippers,106.0
 401910103,2026-12-13,2026-12-14T02:00Z,2027,2,True,post,False,23,SAC,Sacramento Kings,110.0,3,NO,New Orleans Pelicans,122.0
-401910104,2026-12-14,2026-12-15T00:00Z,2027,2,False,pre,False,30,CHA,Charlotte Hornets,,28,TOR,Toronto Raptors,
-401910105,2026-12-14,2026-12-15T00:00Z,2027,2,False,pre,False,8,DET,Detroit Pistons,,17,BKN,Brooklyn Nets,
-401910106,2026-12-14,2026-12-15T00:00Z,2027,2,False,pre,False,19,ORL,Orlando Magic,,20,PHI,Philadelphia 76ers,
-401910107,2026-12-14,2026-12-15T00:30Z,2027,2,False,pre,False,2,BOS,Boston Celtics,,27,WSH,Washington Wizards,
-401910108,2026-12-14,2026-12-15T01:00Z,2027,2,False,pre,False,4,CHI,Chicago Bulls,,14,MIA,Miami Heat,
-401910109,2026-12-14,2026-12-15T01:00Z,2027,2,False,pre,False,6,DAL,Dallas Mavericks,,15,MIL,Milwaukee Bucks,
-401910110,2026-12-14,2026-12-15T01:00Z,2027,2,False,pre,False,29,MEM,Memphis Grizzlies,,9,GS,Golden State Warriors,
-401910111,2026-12-14,2026-12-15T01:30Z,2027,2,False,pre,False,10,HOU,Houston Rockets,,18,NY,New York Knicks,
-401910112,2026-12-14,2026-12-15T02:00Z,2027,2,False,pre,False,21,PHX,Phoenix Suns,,1,ATL,Atlanta Hawks,
-401910113,2026-12-14,2026-12-15T02:00Z,2027,2,False,pre,False,26,UTAH,Utah Jazz,,16,MIN,Minnesota Timberwolves,
-401910114,2026-12-14,2026-12-15T03:00Z,2027,2,False,pre,False,13,LAL,Los Angeles Lakers,,3,NO,New Orleans Pelicans,
+401910104,2026-12-14,2026-12-15T00:00Z,2027,2,True,post,False,30,CHA,Charlotte Hornets,110.0,28,TOR,Toronto Raptors,99.0
+401910105,2026-12-14,2026-12-15T00:00Z,2027,2,True,post,False,8,DET,Detroit Pistons,106.0,17,BKN,Brooklyn Nets,108.0
+401910106,2026-12-14,2026-12-15T00:00Z,2027,2,True,post,False,19,ORL,Orlando Magic,133.0,20,PHI,Philadelphia 76ers,101.0
+401910107,2026-12-14,2026-12-15T00:30Z,2027,2,True,post,False,2,BOS,Boston Celtics,134.0,27,WSH,Washington Wizards,103.0
+401910108,2026-12-14,2026-12-15T01:00Z,2027,2,True,post,False,4,CHI,Chicago Bulls,120.0,14,MIA,Miami Heat,125.0
+401910109,2026-12-14,2026-12-15T01:00Z,2027,2,True,post,False,6,DAL,Dallas Mavericks,119.0,15,MIL,Milwaukee Bucks,104.0
+401910110,2026-12-14,2026-12-15T01:00Z,2027,2,True,post,False,29,MEM,Memphis Grizzlies,135.0,9,GS,Golden State Warriors,129.0
+401910111,2026-12-14,2026-12-15T01:30Z,2027,2,True,post,False,10,HOU,Houston Rockets,107.0,18,NY,New York Knicks,113.0
+401910112,2026-12-14,2026-12-15T02:00Z,2027,2,True,post,False,21,PHX,Phoenix Suns,124.0,1,ATL,Atlanta Hawks,106.0
+401910113,2026-12-14,2026-12-15T02:00Z,2027,2,True,post,False,26,UTAH,Utah Jazz,115.0,16,MIN,Minnesota Timberwolves,119.0
+401910114,2026-12-14,2026-12-15T03:00Z,2027,2,True,post,False,13,LAL,Los Angeles Lakers,111.0,3,NO,New Orleans Pelicans,103.0
 401910115,2026-12-15,2026-12-16T01:00Z,2027,2,False,pre,False,5,CLE,Cleveland Cavaliers,,24,SA,San Antonio Spurs,
 401910116,2026-12-15,2026-12-16T04:00Z,2027,2,False,pre,False,22,POR,Portland Trail Blazers,,7,DEN,Denver Nuggets,
 401910117,2026-12-16,2026-12-17T00:00Z,2027,2,False,pre,False,2,BOS,Boston Celtics,,27,WSH,Washington Wizards,
@@ -501,3 +501,6 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910166,2026-12-21,2026-12-22T01:00Z,2027,2,False,pre,False,24,SA,San Antonio Spurs,,15,MIL,Milwaukee Bucks,
 401910167,2026-12-21,2026-12-22T03:00Z,2027,2,False,pre,False,13,LAL,Los Angeles Lakers,,11,IND,Indiana Pacers,
 401910168,2026-12-21,2026-12-22T03:30Z,2027,2,False,pre,False,12,LAC,LA Clippers,,7,DEN,Denver Nuggets,
+401910169,2026-12-22,2026-12-23T00:00Z,2027,2,False,pre,False,27,WSH,Washington Wizards,,28,TOR,Toronto Raptors,
+401910170,2026-12-22,2026-12-23T01:00Z,2027,2,False,pre,False,25,OKC,Oklahoma City Thunder,,8,DET,Detroit Pistons,
+401910171,2026-12-22,2026-12-23T03:30Z,2027,2,False,pre,False,9,GS,Golden State Warriors,,6,DAL,Dallas Mavericks,
