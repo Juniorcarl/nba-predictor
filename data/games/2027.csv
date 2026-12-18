@@ -462,8 +462,8 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910127,2026-12-16,2026-12-17T01:00Z,2027,2,True,post,False,25,OKC,Oklahoma City Thunder,113.0,23,SAC,Sacramento Kings,102.0
 401910128,2026-12-16,2026-12-17T01:30Z,2027,2,True,post,False,10,HOU,Houston Rockets,122.0,15,MIL,Milwaukee Bucks,111.0
 401910129,2026-12-16,2026-12-17T02:47Z,2027,2,True,post,False,16,MIN,Minnesota Timberwolves,118.0,13,LAL,Los Angeles Lakers,121.0
-401910130,2026-12-17,2026-12-18T00:00Z,2027,2,False,pre,False,11,IND,Indiana Pacers,,22,POR,Portland Trail Blazers,
-401910131,2026-12-17,2026-12-18T00:00Z,2027,2,False,pre,False,20,PHI,Philadelphia 76ers,,6,DAL,Dallas Mavericks,
+401910130,2026-12-17,2026-12-18T00:00Z,2027,2,False,in,False,11,IND,Indiana Pacers,,22,POR,Portland Trail Blazers,
+401910131,2026-12-17,2026-12-18T00:00Z,2027,2,False,in,False,20,PHI,Philadelphia 76ers,,6,DAL,Dallas Mavericks,
 401910132,2026-12-17,2026-12-18T02:00Z,2027,2,False,pre,False,7,DEN,Denver Nuggets,,1,ATL,Atlanta Hawks,
 401910133,2026-12-18,2026-12-19T00:00Z,2027,2,False,pre,False,30,CHA,Charlotte Hornets,,25,OKC,Oklahoma City Thunder,
 401910134,2026-12-18,2026-12-19T01:00Z,2027,2,False,pre,False,14,MIA,Miami Heat,,12,LAC,LA Clippers,
