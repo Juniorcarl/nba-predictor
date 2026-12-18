@@ -1,18 +1,18 @@
-07:03:20 INFO box scores to fetch: 3
-07:03:21 INFO graded 0 picks, 219 bold calls
-07:03:21 INFO post-mortem written for 2026-12-17
-07:03:21 INFO injury report: 110 entries
-07:03:29 INFO current rosters for 31 teams, bio for 543 players
-07:04:14 INFO pts  MAE 4.48 (baseline 4.73), trees 427
-07:04:32 INFO reb  MAE 1.83 (baseline 1.90), trees 782
-07:04:51 INFO ast  MAE 1.32 (baseline 1.37), trees 847
-07:05:05 INFO fg3m MAE 0.88 (baseline 0.89), trees 673
-07:05:15 INFO stl  MAE 0.71 (baseline 0.71), trees 414
-07:05:29 INFO blk  MAE 0.51 (baseline 0.51), trees 583
-07:05:42 INFO min  MAE 4.61 (baseline 5.43), trees 628
-07:06:04 INFO game margin MAE 11.61 sd 14.69
-07:06:05 INFO game total  MAE 14.89 sd 18.86
-07:06:05 INFO news: 50 new articles, 2062 stored
-07:06:06 INFO learning: 432 player corrections, 8 news tags measured, 30 team corrections, 16 players in the news
-07:06:10 INFO bold: 200 calls, 6 upsets, 40 multis
-07:06:10 INFO slate 2026-12-18: 12 games, 305 player projections, 0 flagged picks
+19:28:19 INFO box scores to fetch: 0
+19:28:20 INFO graded 0 picks, 0 bold calls
+19:28:20 INFO injury report: 112 entries
+19:28:28 INFO current rosters for 31 teams, bio for 543 players
+19:29:34 INFO pts  MAE 4.48 (baseline 4.73), trees 427
+19:30:02 INFO reb  MAE 1.83 (baseline 1.90), trees 782
+19:30:31 INFO ast  MAE 1.32 (baseline 1.37), trees 847
+19:30:55 INFO fg3m MAE 0.88 (baseline 0.89), trees 673
+19:31:10 INFO stl  MAE 0.71 (baseline 0.71), trees 414
+19:31:31 INFO blk  MAE 0.51 (baseline 0.51), trees 583
+19:31:52 INFO min  MAE 4.61 (baseline 5.43), trees 628
+19:32:35 INFO game margin MAE 11.61 sd 14.69
+19:32:35 INFO game total  MAE 14.89 sd 18.86
+19:32:36 INFO news: 50 new articles, 2066 stored
+19:32:37 INFO learning: 432 player corrections, 8 news tags measured, 30 team corrections, 17 players in the news
+19:32:37 INFO No ODDS_API_KEY set - skipping sportsbook lines
+19:32:44 INFO bold: 200 calls, 6 upsets, 40 multis
+19:32:44 INFO slate 2026-12-18: 12 games, 302 player projections, 0 flagged picks
