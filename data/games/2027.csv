@@ -477,7 +477,7 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910142,2026-12-18,2026-12-19T01:00Z,2027,2,True,post,False,16,MIN,Minnesota Timberwolves,116.0,13,LAL,Los Angeles Lakers,131.0
 401910143,2026-12-18,2026-12-19T01:00Z,2027,2,True,post,False,3,NO,New Orleans Pelicans,112.0,23,SAC,Sacramento Kings,123.0
 401910144,2026-12-18,2026-12-19T01:00Z,2027,2,True,post,False,24,SA,San Antonio Spurs,107.0,4,CHI,Chicago Bulls,111.0
-401910145,2026-12-19,2026-12-19T23:00Z,2027,2,False,pre,False,30,CHA,Charlotte Hornets,,22,POR,Portland Trail Blazers,
+401910145,2026-12-19,2026-12-19T23:00Z,2027,2,False,in,False,30,CHA,Charlotte Hornets,,22,POR,Portland Trail Blazers,
 401910146,2026-12-19,2026-12-20T00:00Z,2027,2,False,pre,False,1,ATL,Atlanta Hawks,,19,ORL,Orlando Magic,
 401910147,2026-12-19,2026-12-20T01:00Z,2027,2,False,pre,False,6,DAL,Dallas Mavericks,,4,CHI,Chicago Bulls,
 401910148,2026-12-19,2026-12-20T02:00Z,2027,2,False,pre,False,7,DEN,Denver Nuggets,,13,LAL,Los Angeles Lakers,
