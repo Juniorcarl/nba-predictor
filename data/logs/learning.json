@@ -8295,7 +8295,7 @@
   }
  ],
  "patterns": {
-  "updated": "2026-12-21T07:49+00:00",
+  "updated": "2026-12-21T22:24+00:00",
   "items": [
    {
     "segment": "Back-to-back games",
@@ -8322,9 +8322,9 @@
    {
     "segment": "First 3 games back from injury",
     "stat": "pts",
-    "bias": -0.48,
+    "bias": -0.49,
     "n": 1863,
-    "t": -4.3,
+    "t": -4.4,
     "text": "First 3 games back from injury: the model over-predicts points by 0.5 on average (1,863 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
@@ -8332,41 +8332,19 @@
    },
    {
     "segment": "Playoffs",
-    "stat": "ast",
-    "bias": -0.15,
-    "n": 1897,
-    "t": -4.2,
-    "text": "Playoffs: the model over-predicts assists by 0.2 on average (1,897 cases).",
-    "group": "motivation",
-    "fix": "The 'motivation' factor targets this; experiments test whether adding it helps.",
-    "source": "test games"
-   },
-   {
-    "segment": "Playoffs",
     "stat": "pts",
-    "bias": -0.48,
+    "bias": -0.44,
     "n": 1897,
-    "t": -3.8,
-    "text": "Playoffs: the model over-predicts points by 0.5 on average (1,897 cases).",
+    "t": -3.5,
+    "text": "Playoffs: the model over-predicts points by 0.4 on average (1,897 cases).",
     "group": "motivation",
     "fix": "The 'motivation' factor targets this; experiments test whether adding it helps.",
-    "source": "test games"
-   },
-   {
-    "segment": "Cold shooters (last 3 games)",
-    "stat": "reb",
-    "bias": -0.21,
-    "n": 1235,
-    "t": -3.3,
-    "text": "Cold shooters (last 3 games): the model over-predicts rebounds by 0.2 on average (1,235 cases).",
-    "group": "shooting_luck",
-    "fix": "The 'shooting luck' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
    },
    {
     "segment": "Late season, team out of contention",
     "stat": "pts",
-    "bias": 0.58,
+    "bias": 0.6,
     "n": 1313,
     "t": 3.3,
     "text": "Late season, team out of contention: the model under-predicts points by 0.6 on average (1,313 cases).",
@@ -16980,6 +16958,1313 @@
      "passed": false
     }
    ]
+  },
+  {
+   "at": "2026-12-21T22:30+00:00",
+   "champion": {
+    "pts": 4.488,
+    "reb": 1.827,
+    "ast": 1.318,
+    "fg3m": 0.88,
+    "stl": 0.709,
+    "blk": 0.509,
+    "min": 4.61,
+    "margin": 11.506,
+    "total": 14.902
+   },
+   "groups": [
+    "fatigue_travel"
+   ],
+   "params": {
+    "max_depth": 5,
+    "min_child_weight": 20,
+    "learning_rate": 0.03,
+    "recency_halflife": 0
+   },
+   "tested": [
+    {
+     "kind": "add_group",
+     "target": "position_defense",
+     "value": null,
+     "gain": -0.0003,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.491,
+       "change": 0.0008
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.828,
+       "change": 0.0001
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.317,
+       "change": -0.0002
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.879,
+       "change": -0.0015
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.709,
+       "change": 0.0001
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.511,
+       "change": 0.0027
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.611,
+       "change": 0.0002
+      }
+     },
+     "halves": [
+      -0.0001,
+      -0.0005
+     ],
+     "segment": null,
+     "passed": false
+    },
+    {
+     "kind": "add_group",
+     "target": "size",
+     "value": null,
+     "gain": -0.0014,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.496,
+       "change": 0.0018
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.828,
+       "change": 0.0006
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.319,
+       "change": 0.0013
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.881,
+       "change": 0.0006
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.711,
+       "change": 0.0024
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.51,
+       "change": 0.0017
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.618,
+       "change": 0.0017
+      }
+     },
+     "halves": [
+      -0.0003,
+      -0.0025
+     ],
+     "segment": {
+      "label": "centers and players with a big height gap",
+      "n": 13310,
+      "gain": -0.0023,
+      "halves": [
+       -0.0021,
+       -0.0024
+      ],
+      "per": {
+       "pts": {
+        "before": 4.493,
+        "after": 4.503
+       },
+       "reb": {
+        "before": 1.796,
+        "after": 1.797
+       },
+       "ast": {
+        "before": 1.343,
+        "after": 1.345
+       },
+       "fg3m": {
+        "before": 0.888,
+        "after": 0.889
+       },
+       "stl": {
+        "before": 0.71,
+        "after": 0.713
+       },
+       "blk": {
+        "before": 0.498,
+        "after": 0.497
+       },
+       "min": {
+        "before": 4.562,
+        "after": 4.572
+       }
+      }
+     },
+     "passed": false
+    },
+    {
+     "kind": "add_group",
+     "target": "opposing_defenders",
+     "value": null,
+     "gain": -0.0009,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.488,
+       "change": 0.0001
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.829,
+       "change": 0.001
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.317,
+       "change": -0.0005
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.879,
+       "change": -0.0011
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.709,
+       "change": 0.0002
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.509,
+       "change": -0.0
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.612,
+       "change": 0.0003
+      },
+      "margin": {
+       "before": 11.506,
+       "after": 11.545,
+       "change": 0.0034
+      },
+      "total": {
+       "before": 14.902,
+       "after": 14.977,
+       "change": 0.005
+      }
+     },
+     "halves": [
+      -0.001,
+      -0.0008
+     ],
+     "segment": {
+      "label": "games against an elite shot-blocker",
+      "n": 1139,
+      "gain": -0.0007,
+      "halves": [
+       0.0019,
+       -0.0036
+      ],
+      "per": {
+       "pts": {
+        "before": 4.481,
+        "after": 4.472
+       },
+       "reb": {
+        "before": 1.815,
+        "after": 1.818
+       },
+       "ast": {
+        "before": 1.347,
+        "after": 1.344
+       },
+       "fg3m": {
+        "before": 0.883,
+        "after": 0.884
+       },
+       "stl": {
+        "before": 0.717,
+        "after": 0.716
+       },
+       "blk": {
+        "before": 0.477,
+        "after": 0.473
+       },
+       "min": {
+        "before": 5.152,
+        "after": 5.17
+       }
+      }
+     },
+     "passed": false
+    },
+    {
+     "kind": "add_group",
+     "target": "blowout_risk",
+     "value": null,
+     "gain": -0.0006,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.489,
+       "change": 0.0004
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.829,
+       "change": 0.0011
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.317,
+       "change": -0.0002
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.879,
+       "change": -0.001
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.709,
+       "change": 0.0006
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.512,
+       "change": 0.0042
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.607,
+       "change": -0.0008
+      }
+     },
+     "halves": [
+      -0.0007,
+      -0.0006
+     ],
+     "segment": {
+      "label": "expected blowouts (10+ points)",
+      "n": 5583,
+      "gain": -0.0017,
+      "halves": [
+       -0.0019,
+       -0.0014
+      ],
+      "per": {
+       "pts": {
+        "before": 4.524,
+        "after": 4.531
+       },
+       "reb": {
+        "before": 1.819,
+        "after": 1.821
+       },
+       "ast": {
+        "before": 1.321,
+        "after": 1.32
+       },
+       "fg3m": {
+        "before": 0.881,
+        "after": 0.881
+       },
+       "stl": {
+        "before": 0.707,
+        "after": 0.708
+       },
+       "blk": {
+        "before": 0.497,
+        "after": 0.499
+       },
+       "min": {
+        "before": 4.659,
+        "after": 4.667
+       }
+      }
+     },
+     "passed": false
+    },
+    {
+     "kind": "remove_group",
+     "target": "fatigue_travel",
+     "value": null,
+     "gain": -0.0015,
+     "basis": "overall",
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.492,
+       "change": 0.0008
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.829,
+       "change": 0.0009
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.32,
+       "change": 0.002
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.881,
+       "change": 0.0015
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.71,
+       "change": 0.0015
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.51,
+       "change": 0.0014
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.629,
+       "change": 0.004
+      },
+      "margin": {
+       "before": 11.506,
+       "after": 11.476,
+       "change": -0.0026
+      },
+      "total": {
+       "before": 14.902,
+       "after": 14.967,
+       "change": 0.0044
+      }
+     },
+     "halves": [
+      -0.0015,
+      -0.0017
+     ],
+     "segment": null,
+     "passed": false
+    },
+    {
+     "kind": "add_group",
+     "target": "injury_return",
+     "value": null,
+     "gain": -0.0001,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.482,
+       "change": -0.0013
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.829,
+       "change": 0.0009
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.318,
+       "change": -0.0
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.878,
+       "change": -0.0021
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.709,
+       "change": -0.0
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.511,
+       "change": 0.0028
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.612,
+       "change": 0.0004
+      }
+     },
+     "halves": [
+      -0.0,
+      -0.0002
+     ],
+     "segment": {
+      "label": "first 3 games back from injury",
+      "n": 1863,
+      "gain": 0.0038,
+      "halves": [
+       0.0034,
+       0.0043
+      ],
+      "per": {
+       "pts": {
+        "before": 3.63,
+        "after": 3.608
+       },
+       "reb": {
+        "before": 1.54,
+        "after": 1.531
+       },
+       "ast": {
+        "before": 1.071,
+        "after": 1.075
+       },
+       "fg3m": {
+        "before": 0.69,
+        "after": 0.687
+       },
+       "stl": {
+        "before": 0.583,
+        "after": 0.58
+       },
+       "blk": {
+        "before": 0.397,
+        "after": 0.4
+       },
+       "min": {
+        "before": 4.654,
+        "after": 4.647
+       }
+      }
+     },
+     "passed": false
+    },
+    {
+     "kind": "add_group",
+     "target": "revenge_game",
+     "value": null,
+     "gain": -0.0002,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.487,
+       "change": -0.0003
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.829,
+       "change": 0.0007
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.316,
+       "change": -0.0013
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.881,
+       "change": 0.0006
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.709,
+       "change": -0.0001
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.51,
+       "change": 0.0007
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.614,
+       "change": 0.0009
+      }
+     },
+     "halves": [
+      -0.0003,
+      -0.0001
+     ],
+     "segment": {
+      "label": "games against a former team",
+      "n": 433,
+      "gain": -0.0016,
+      "halves": [
+       0.0029,
+       -0.0046
+      ],
+      "per": {
+       "pts": {
+        "before": 3.921,
+        "after": 3.926
+       },
+       "reb": {
+        "before": 1.534,
+        "after": 1.541
+       },
+       "ast": {
+        "before": 1.248,
+        "after": 1.252
+       },
+       "fg3m": {
+        "before": 0.781,
+        "after": 0.78
+       },
+       "stl": {
+        "before": 0.664,
+        "after": 0.661
+       },
+       "blk": {
+        "before": 0.456,
+        "after": 0.459
+       },
+       "min": {
+        "before": 4.262,
+        "after": 4.27
+       }
+      }
+     },
+     "passed": false
+    },
+    {
+     "kind": "add_group",
+     "target": "vs_opponent_history",
+     "value": null,
+     "gain": -0.0001,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.484,
+       "change": -0.0008
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.824,
+       "change": -0.0017
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.319,
+       "change": 0.0014
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.879,
+       "change": -0.0016
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.71,
+       "change": 0.0018
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.511,
+       "change": 0.0032
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.603,
+       "change": -0.0016
+      }
+     },
+     "halves": [
+      -0.0003,
+      0.0001
+     ],
+     "segment": {
+      "label": "opponents the player has faced 3+ times",
+      "n": 13091,
+      "gain": 0.0017,
+      "halves": [
+       0.0008,
+       0.0025
+      ],
+      "per": {
+       "pts": {
+        "before": 4.603,
+        "after": 4.599
+       },
+       "reb": {
+        "before": 1.861,
+        "after": 1.859
+       },
+       "ast": {
+        "before": 1.358,
+        "after": 1.359
+       },
+       "fg3m": {
+        "before": 0.915,
+        "after": 0.913
+       },
+       "stl": {
+        "before": 0.727,
+        "after": 0.728
+       },
+       "blk": {
+        "before": 0.525,
+        "after": 0.527
+       },
+       "min": {
+        "before": 4.473,
+        "after": 4.462
+       }
+      }
+     },
+     "passed": false
+    },
+    {
+     "kind": "add_group",
+     "target": "motivation",
+     "value": null,
+     "gain": 0.0002,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.479,
+       "change": -0.002
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.825,
+       "change": -0.0015
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.316,
+       "change": -0.0012
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.878,
+       "change": -0.002
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.709,
+       "change": 0.0004
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.512,
+       "change": 0.0043
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.582,
+       "change": -0.0062
+      },
+      "margin": {
+       "before": 11.506,
+       "after": 11.535,
+       "change": 0.0026
+      },
+      "total": {
+       "before": 14.902,
+       "after": 14.956,
+       "change": 0.0036
+      }
+     },
+     "halves": [
+      0.002,
+      -0.0016
+     ],
+     "segment": {
+      "label": "playoffs and the last 15 games of the season",
+      "n": 6700,
+      "gain": 0.0096,
+      "halves": [
+       0.0096,
+       0.0
+      ],
+      "per": {
+       "pts": {
+        "before": 4.464,
+        "after": 4.448
+       },
+       "reb": {
+        "before": 1.829,
+        "after": 1.824
+       },
+       "ast": {
+        "before": 1.32,
+        "after": 1.318
+       },
+       "fg3m": {
+        "before": 0.866,
+        "after": 0.862
+       },
+       "stl": {
+        "before": 0.715,
+        "after": 0.714
+       },
+       "blk": {
+        "before": 0.506,
+        "after": 0.507
+       },
+       "min": {
+        "before": 4.77,
+        "after": 4.696
+       }
+      }
+     },
+     "passed": false
+    },
+    {
+     "kind": "add_group",
+     "target": "shooting_luck",
+     "value": null,
+     "gain": -0.0006,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.491,
+       "change": 0.0007
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.829,
+       "change": 0.0009
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.318,
+       "change": 0.0004
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.879,
+       "change": -0.0009
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.709,
+       "change": 0.0002
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.51,
+       "change": 0.0017
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.618,
+       "change": 0.0016
+      }
+     },
+     "halves": [
+      -0.0009,
+      -0.0004
+     ],
+     "segment": {
+      "label": "players on hot or cold shooting streaks",
+      "n": 2583,
+      "gain": -0.0002,
+      "halves": [
+       -0.0021,
+       0.0026
+      ],
+      "per": {
+       "pts": {
+        "before": 3.708,
+        "after": 3.702
+       },
+       "reb": {
+        "before": 1.751,
+        "after": 1.761
+       },
+       "ast": {
+        "before": 1.102,
+        "after": 1.106
+       },
+       "fg3m": {
+        "before": 0.668,
+        "after": 0.668
+       },
+       "stl": {
+        "before": 0.642,
+        "after": 0.643
+       },
+       "blk": {
+        "before": 0.466,
+        "after": 0.467
+       },
+       "min": {
+        "before": 4.822,
+        "after": 4.832
+       }
+      }
+     },
+     "passed": false
+    },
+    {
+     "kind": "add_group",
+     "target": "age_experience",
+     "value": null,
+     "gain": -0.0017,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.497,
+       "change": 0.002
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.83,
+       "change": 0.0017
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.319,
+       "change": 0.0009
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.881,
+       "change": 0.0009
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.71,
+       "change": 0.0012
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.511,
+       "change": 0.0034
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.619,
+       "change": 0.0019
+      }
+     },
+     "halves": [
+      -0.0013,
+      -0.0021
+     ],
+     "segment": {
+      "label": "players aged 32+",
+      "n": 1874,
+      "gain": 0.0039,
+      "halves": [
+       0.0071,
+       0.0006
+      ],
+      "per": {
+       "pts": {
+        "before": 4.421,
+        "after": 4.408
+       },
+       "reb": {
+        "before": 1.775,
+        "after": 1.779
+       },
+       "ast": {
+        "before": 1.429,
+        "after": 1.426
+       },
+       "fg3m": {
+        "before": 0.944,
+        "after": 0.948
+       },
+       "stl": {
+        "before": 0.708,
+        "after": 0.707
+       },
+       "blk": {
+        "before": 0.51,
+        "after": 0.509
+       },
+       "min": {
+        "before": 4.352,
+        "after": 4.33
+       }
+      }
+     },
+     "passed": false
+    },
+    {
+     "kind": "set_param",
+     "target": "max_depth",
+     "value": 4,
+     "gain": -0.0001,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.489,
+       "change": 0.0003
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.827,
+       "change": -0.0
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.317,
+       "change": -0.0005
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.878,
+       "change": -0.0024
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.71,
+       "change": 0.0018
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.512,
+       "change": 0.0043
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.615,
+       "change": 0.0011
+      },
+      "margin": {
+       "before": 11.506,
+       "after": 11.447,
+       "change": -0.0051
+      },
+      "total": {
+       "before": 14.902,
+       "after": 14.921,
+       "change": 0.0013
+      }
+     },
+     "halves": [
+      0.0001,
+      -0.0004
+     ],
+     "segment": null,
+     "passed": false
+    },
+    {
+     "kind": "set_param",
+     "target": "max_depth",
+     "value": 6,
+     "gain": -0.0017,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.485,
+       "change": -0.0007
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.832,
+       "change": 0.0024
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.32,
+       "change": 0.0016
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.881,
+       "change": 0.0006
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.709,
+       "change": -0.0001
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.51,
+       "change": 0.0009
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.614,
+       "change": 0.0008
+      },
+      "margin": {
+       "before": 11.506,
+       "after": 11.586,
+       "change": 0.0069
+      },
+      "total": {
+       "before": 14.902,
+       "after": 14.951,
+       "change": 0.0033
+      }
+     },
+     "halves": [
+      -0.0004,
+      -0.0031
+     ],
+     "segment": null,
+     "passed": false
+    },
+    {
+     "kind": "set_param",
+     "target": "min_child_weight",
+     "value": 40,
+     "gain": 0.0003,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.487,
+       "change": -0.0002
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.829,
+       "change": 0.0011
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.317,
+       "change": -0.0006
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.879,
+       "change": -0.0008
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.709,
+       "change": -0.0005
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.51,
+       "change": 0.0016
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.608,
+       "change": -0.0006
+      },
+      "margin": {
+       "before": 11.506,
+       "after": 11.433,
+       "change": -0.0063
+      },
+      "total": {
+       "before": 14.902,
+       "after": 14.958,
+       "change": 0.0038
+      }
+     },
+     "halves": [
+      0.0007,
+      -0.0003
+     ],
+     "segment": null,
+     "passed": false
+    },
+    {
+     "kind": "set_param",
+     "target": "min_child_weight",
+     "value": 10,
+     "gain": -0.0015,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.489,
+       "change": 0.0004
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.829,
+       "change": 0.0012
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.318,
+       "change": 0.0001
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.88,
+       "change": -0.0004
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.709,
+       "change": 0.0001
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.511,
+       "change": 0.0022
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.618,
+       "change": 0.0016
+      },
+      "margin": {
+       "before": 11.506,
+       "after": 11.549,
+       "change": 0.0037
+      },
+      "total": {
+       "before": 14.902,
+       "after": 14.97,
+       "change": 0.0046
+      }
+     },
+     "halves": [
+      -0.002,
+      -0.001
+     ],
+     "segment": null,
+     "passed": false
+    },
+    {
+     "kind": "set_param",
+     "target": "recency_halflife",
+     "value": 365,
+     "gain": -0.001,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.489,
+       "change": 0.0002
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.827,
+       "change": -0.0003
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.317,
+       "change": -0.0008
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.881,
+       "change": 0.0006
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.709,
+       "change": 0.0006
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.511,
+       "change": 0.0031
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.625,
+       "change": 0.0031
+      },
+      "margin": {
+       "before": 11.506,
+       "after": 11.486,
+       "change": -0.0018
+      },
+      "total": {
+       "before": 14.902,
+       "after": 14.967,
+       "change": 0.0043
+      }
+     },
+     "halves": [
+      -0.0024,
+      0.0004
+     ],
+     "segment": null,
+     "passed": false
+    },
+    {
+     "kind": "set_param",
+     "target": "recency_halflife",
+     "value": 180,
+     "gain": -0.0026,
+     "basis": null,
+     "per": {
+      "pts": {
+       "before": 4.488,
+       "after": 4.495,
+       "change": 0.0016
+      },
+      "reb": {
+       "before": 1.827,
+       "after": 1.83,
+       "change": 0.0013
+      },
+      "ast": {
+       "before": 1.318,
+       "after": 1.32,
+       "change": 0.0016
+      },
+      "fg3m": {
+       "before": 0.88,
+       "after": 0.88,
+       "change": 0.0
+      },
+      "stl": {
+       "before": 0.709,
+       "after": 0.712,
+       "change": 0.0042
+      },
+      "blk": {
+       "before": 0.509,
+       "after": 0.511,
+       "change": 0.0023
+      },
+      "min": {
+       "before": 4.61,
+       "after": 4.642,
+       "change": 0.0068
+      },
+      "margin": {
+       "before": 11.506,
+       "after": 11.487,
+       "change": -0.0016
+      },
+      "total": {
+       "before": 14.902,
+       "after": 15.008,
+       "change": 0.0071
+      }
+     },
+     "halves": [
+      -0.0024,
+      -0.0029
+     ],
+     "segment": null,
+     "passed": false
+    }
+   ]
   }
  ],
  "events": [
@@ -17337,6 +18622,11 @@
    "at": "2026-12-21T07:45+00:00",
    "kind": "postmortem",
    "text": "Reviewed 197 player projections from 2026-12-20: average miss 4.49 pts, 1.93 reb, 1.33 ast."
+  },
+  {
+   "at": "2026-12-21T22:30+00:00",
+   "kind": "experiment",
+   "text": "Tested 17 possible changes against the current model. 0 improved accuracy on games the model hadn't seen."
   }
  ]
 }

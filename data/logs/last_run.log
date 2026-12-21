@@ -1,18 +1,36 @@
-07:45:41 INFO box scores to fetch: 7
-07:45:43 INFO graded 0 picks, 328 bold calls
-07:45:44 INFO post-mortem written for 2026-12-20
-07:45:44 INFO injury report: 109 entries
-07:45:52 INFO current rosters for 31 teams, bio for 543 players
-07:46:46 INFO pts  MAE 4.48 (baseline 4.73), trees 312
-07:47:09 INFO reb  MAE 1.83 (baseline 1.90), trees 743
-07:47:30 INFO ast  MAE 1.32 (baseline 1.36), trees 670
-07:47:49 INFO fg3m MAE 0.88 (baseline 0.89), trees 643
-07:48:07 INFO stl  MAE 0.71 (baseline 0.72), trees 583
-07:48:24 INFO blk  MAE 0.51 (baseline 0.51), trees 552
-07:48:41 INFO min  MAE 4.60 (baseline 5.42), trees 564
-07:49:17 INFO game margin MAE 11.53 sd 14.60
-07:49:17 INFO game total  MAE 14.96 sd 18.96
-07:49:18 INFO news: 50 new articles, 2173 stored
-07:49:19 INFO learning: 433 player corrections, 8 news tags measured, 30 team corrections, 14 players in the news
-07:49:24 INFO bold: 200 calls, 6 upsets, 40 multis
-07:49:24 INFO slate 2026-12-21: 10 games, 254 player projections, 0 flagged picks
+22:21:44 INFO box scores to fetch: 0
+22:21:45 INFO graded 0 picks, 0 bold calls
+22:21:45 INFO injury report: 119 entries
+22:21:52 INFO current rosters for 31 teams, bio for 543 players
+22:22:47 INFO pts  MAE 4.48 (baseline 4.73), trees 322
+22:22:56 INFO reb  MAE 1.83 (baseline 1.90), trees 407
+22:23:06 INFO ast  MAE 1.32 (baseline 1.36), trees 435
+22:23:13 INFO fg3m MAE 0.88 (baseline 0.89), trees 325
+22:23:18 INFO stl  MAE 0.71 (baseline 0.72), trees 184
+22:23:26 INFO blk  MAE 0.51 (baseline 0.51), trees 343
+22:23:37 INFO min  MAE 4.61 (baseline 5.42), trees 519
+22:24:14 INFO game margin MAE 11.53 sd 14.60
+22:24:14 INFO game total  MAE 14.96 sd 18.96
+22:24:14 INFO experiments: champion has groups ['fatigue_travel']
+22:24:54 INFO   add_group    position_defense     overall -0.03% halves ['-0.01%', '-0.05%'] | targeted - -> no
+22:25:14 INFO   add_group    size                 overall -0.14% halves ['-0.03%', '-0.25%'] | targeted -0.2% over 13310 -> no
+22:25:35 INFO   add_group    opposing_defenders   overall -0.09% halves ['-0.10%', '-0.08%'] | targeted -0.1% over 1139 -> no
+22:25:56 INFO   add_group    blowout_risk         overall -0.06% halves ['-0.07%', '-0.06%'] | targeted -0.2% over 5583 -> no
+22:26:14 INFO   remove_group fatigue_travel       overall -0.15% halves ['-0.15%', '-0.17%'] | targeted - -> no
+22:26:35 INFO   add_group    injury_return        overall -0.01% halves ['-0.00%', '-0.02%'] | targeted +0.4% over 1863 -> no
+22:26:54 INFO   add_group    revenge_game         overall -0.02% halves ['-0.03%', '-0.01%'] | targeted -0.2% over 433 -> no
+22:27:14 INFO   add_group    vs_opponent_history  overall -0.01% halves ['-0.03%', '+0.01%'] | targeted +0.2% over 13091 -> no
+22:27:35 INFO   add_group    motivation           overall +0.02% halves ['+0.20%', '-0.16%'] | targeted +1.0% over 6700 -> no
+22:27:55 INFO   add_group    shooting_luck        overall -0.06% halves ['-0.09%', '-0.04%'] | targeted -0.0% over 2583 -> no
+22:28:15 INFO   add_group    age_experience       overall -0.17% halves ['-0.13%', '-0.21%'] | targeted +0.4% over 1874 -> no
+22:28:35 INFO   set_param    max_depth            overall -0.01% halves ['+0.01%', '-0.04%'] | targeted - -> no
+22:28:55 INFO   set_param    max_depth            overall -0.17% halves ['-0.04%', '-0.31%'] | targeted - -> no
+22:29:15 INFO   set_param    min_child_weight     overall +0.03% halves ['+0.07%', '-0.03%'] | targeted - -> no
+22:29:34 INFO   set_param    min_child_weight     overall -0.15% halves ['-0.20%', '-0.10%'] | targeted - -> no
+22:29:50 INFO   set_param    recency_halflife     overall -0.10% halves ['-0.24%', '+0.04%'] | targeted - -> no
+22:30:07 INFO   set_param    recency_halflife     overall -0.26% halves ['-0.24%', '-0.29%'] | targeted - -> no
+22:30:07 INFO news: 50 new articles, 2181 stored
+22:30:08 INFO learning: 433 player corrections, 8 news tags measured, 30 team corrections, 15 players in the news
+22:30:08 INFO No ODDS_API_KEY set - skipping sportsbook lines
+22:30:13 INFO bold: 200 calls, 6 upsets, 40 multis
+22:30:13 INFO slate 2026-12-21: 10 games, 248 player projections, 0 flagged picks
