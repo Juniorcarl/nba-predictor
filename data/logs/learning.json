@@ -8149,18 +8149,161 @@
      "detail": "Minutes and shooting close to expected"
     }
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "n": 197,
+   "dnp": 50,
+   "mae": {
+    "min": 3.8,
+    "pts": 4.49,
+    "reb": 1.93,
+    "ast": 1.33
+   },
+   "share_minutes": 0.365,
+   "reasons": {
+    "Normal variation": 23,
+    "Bigger role": 8,
+    "Did not play": 6,
+    "Hot shooting": 6,
+    "Cold shooting": 5,
+    "Fewer minutes": 4,
+    "Left early or benched": 3
+   },
+   "biggest": [
+    {
+     "player": "Max Strus",
+     "played": true,
+     "p_pts": 6.4,
+     "a_pts": 25.0,
+     "p_min": 23.5,
+     "a_min": 36.0,
+     "reason": "Bigger role",
+     "detail": "36 min vs 23 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Dillon Brooks",
+     "played": false,
+     "p_pts": 17.1,
+     "a_pts": 0.0,
+     "p_min": 26.6,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Gary Trent Jr.",
+     "played": true,
+     "p_pts": 9.7,
+     "a_pts": 26.0,
+     "p_min": 21.4,
+     "a_min": 28.0,
+     "reason": "Bigger role",
+     "detail": "28 min vs 21 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Julian Champagnie",
+     "played": true,
+     "p_pts": 9.6,
+     "a_pts": 24.0,
+     "p_min": 31.7,
+     "a_min": 33.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Brayden Burries",
+     "played": true,
+     "p_pts": 18.2,
+     "a_pts": 4.0,
+     "p_min": 32.0,
+     "a_min": 33.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 1/8: well below normal"
+    },
+    {
+     "player": "Amen Thompson",
+     "played": true,
+     "p_pts": 17.4,
+     "a_pts": 4.0,
+     "p_min": 32.0,
+     "a_min": 31.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Paul George",
+     "played": true,
+     "p_pts": 17.2,
+     "a_pts": 30.0,
+     "p_min": 30.9,
+     "a_min": 32.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 12/18: well above normal"
+    },
+    {
+     "player": "Jakob Poeltl",
+     "played": false,
+     "p_pts": 12.4,
+     "a_pts": 0.0,
+     "p_min": 26.3,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Fred VanVleet",
+     "played": true,
+     "p_pts": 10.8,
+     "a_pts": 22.0,
+     "p_min": 28.1,
+     "a_min": 34.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Onyeka Okongwu",
+     "played": true,
+     "p_pts": 16.9,
+     "a_pts": 28.0,
+     "p_min": 29.9,
+     "a_min": 36.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Brook Lopez",
+     "played": true,
+     "p_pts": 10.3,
+     "a_pts": 21.0,
+     "p_min": 23.2,
+     "a_min": 28.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 7/11: well above normal"
+    },
+    {
+     "player": "Andrew Nembhard",
+     "played": true,
+     "p_pts": 10.4,
+     "a_pts": 21.0,
+     "p_min": 33.5,
+     "a_min": 33.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    }
+   ]
   }
  ],
  "patterns": {
-  "updated": "2026-12-21T00:43+00:00",
+  "updated": "2026-12-21T07:49+00:00",
   "items": [
    {
     "segment": "Back-to-back games",
     "stat": "min",
-    "bias": 0.74,
-    "n": 1140,
-    "t": 3.7,
-    "text": "Back-to-back games: the model under-predicts minutes by 0.7 on average (1,140 cases).",
+    "bias": 0.73,
+    "n": 1150,
+    "t": 3.6,
+    "text": "Back-to-back games: the model under-predicts minutes by 0.7 on average (1,150 cases).",
     "group": "fatigue_travel",
     "fix": "The 'fatigue travel' factor is already on; the gap may shrink as it learns.",
     "source": "this season"
@@ -8168,10 +8311,10 @@
    {
     "segment": "First 3 games back from injury",
     "stat": "min",
-    "bias": 0.8,
-    "n": 689,
-    "t": 3.4,
-    "text": "First 3 games back from injury: the model under-predicts minutes by 0.8 on average (689 cases).",
+    "bias": 0.81,
+    "n": 704,
+    "t": 3.5,
+    "text": "First 3 games back from injury: the model under-predicts minutes by 0.8 on average (704 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "this season"
@@ -8180,9 +8323,9 @@
     "segment": "First 3 games back from injury",
     "stat": "pts",
     "bias": -0.48,
-    "n": 1846,
+    "n": 1863,
     "t": -4.3,
-    "text": "First 3 games back from injury: the model over-predicts points by 0.5 on average (1,846 cases).",
+    "text": "First 3 games back from injury: the model over-predicts points by 0.5 on average (1,863 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -8212,10 +8355,10 @@
    {
     "segment": "Cold shooters (last 3 games)",
     "stat": "reb",
-    "bias": -0.22,
-    "n": 1231,
-    "t": -3.4,
-    "text": "Cold shooters (last 3 games): the model over-predicts rebounds by 0.2 on average (1,231 cases).",
+    "bias": -0.21,
+    "n": 1235,
+    "t": -3.3,
+    "text": "Cold shooters (last 3 games): the model over-predicts rebounds by 0.2 on average (1,235 cases).",
     "group": "shooting_luck",
     "fix": "The 'shooting luck' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -17189,6 +17332,11 @@
    "at": "2026-12-20T05:31+00:00",
    "kind": "postmortem",
    "text": "Reviewed 76 player projections from 2026-12-19: average miss 4.69 pts, 1.58 reb, 1.45 ast."
+  },
+  {
+   "at": "2026-12-21T07:45+00:00",
+   "kind": "postmortem",
+   "text": "Reviewed 197 player projections from 2026-12-20: average miss 4.49 pts, 1.93 reb, 1.33 ast."
   }
  ]
 }
