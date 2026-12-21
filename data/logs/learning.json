@@ -8152,7 +8152,7 @@
   }
  ],
  "patterns": {
-  "updated": "2026-12-20T19:04+00:00",
+  "updated": "2026-12-21T00:43+00:00",
   "items": [
    {
     "segment": "Back-to-back games",
@@ -8168,10 +8168,10 @@
    {
     "segment": "First 3 games back from injury",
     "stat": "min",
-    "bias": 0.79,
-    "n": 687,
+    "bias": 0.8,
+    "n": 689,
     "t": 3.4,
-    "text": "First 3 games back from injury: the model under-predicts minutes by 0.8 on average (687 cases).",
+    "text": "First 3 games back from injury: the model under-predicts minutes by 0.8 on average (689 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "this season"
@@ -8180,9 +8180,9 @@
     "segment": "First 3 games back from injury",
     "stat": "pts",
     "bias": -0.48,
-    "n": 1842,
+    "n": 1846,
     "t": -4.3,
-    "text": "First 3 games back from injury: the model over-predicts points by 0.5 on average (1,842 cases).",
+    "text": "First 3 games back from injury: the model over-predicts points by 0.5 on average (1,846 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -8212,10 +8212,10 @@
    {
     "segment": "Cold shooters (last 3 games)",
     "stat": "reb",
-    "bias": -0.23,
-    "n": 1227,
-    "t": -3.5,
-    "text": "Cold shooters (last 3 games): the model over-predicts rebounds by 0.2 on average (1,227 cases).",
+    "bias": -0.22,
+    "n": 1231,
+    "t": -3.4,
+    "text": "Cold shooters (last 3 games): the model over-predicts rebounds by 0.2 on average (1,231 cases).",
     "group": "shooting_luck",
     "fix": "The 'shooting luck' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
