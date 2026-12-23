@@ -14543,248 +14543,494 @@ date,kind,game_id,desc,detail,p,fair_odds,result
 2026-12-21,multi,401910167,Quentin Grimes 25+ points + rebounds + assists + Austin Reaves 40+ points + rebounds + assists,"[{""text"": ""Quentin Grimes 25+ points + rebounds + assists"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4397014"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Austin Reaves 40+ points + rebounds + assists"", ""p"": 0.468, ""kind"": ""player"", ""player_id"": ""4066457"", ""stat"": ""pra"", ""line"": 40}]",0.309,3.24,miss
 2026-12-21,multi,401910168,Keaton Wagler 20+ points + rebounds + assists + Brandon Ingram 30+ points + rebounds + assists + Jamal Murray 2+ steals,"[{""text"": ""Keaton Wagler 20+ points + rebounds + assists"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""5254165"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Brandon Ingram 30+ points + rebounds + assists"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""3913176"", ""stat"": ""pra"", ""line"": 30}, {""text"": ""Jamal Murray 2+ steals"", ""p"": 0.48, ""kind"": ""player"", ""player_id"": ""3936299"", ""stat"": ""stl"", ""line"": 2}]",0.212,4.72,miss
 2026-12-21,multi,401910168,Keaton Wagler 20+ points + rebounds + assists + Jamal Murray 2+ steals,"[{""text"": ""Keaton Wagler 20+ points + rebounds + assists"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""5254165"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Jamal Murray 2+ steals"", ""p"": 0.48, ""kind"": ""player"", ""player_id"": ""3936299"", ""stat"": ""stl"", ""line"": 2}]",0.317,3.15,miss
-2026-12-22,call,401910169,Collin Murray-Boyles 15+ points,"{""player_id"": ""5093267"", ""stat"": ""pts"", ""line"": 15}",0.429,2.33,
-2026-12-22,call,401910170,Aday Mara 15+ points,"{""player_id"": ""5174983"", ""stat"": ""pts"", ""line"": 15}",0.429,2.33,
-2026-12-22,call,401910169,Jamison Battle 6+ rebounds,"{""player_id"": ""4431893"", ""stat"": ""reb"", ""line"": 6}",0.361,2.77,
-2026-12-22,call,401910170,Bennett Stirtz 15+ points,"{""player_id"": ""5241364"", ""stat"": ""pts"", ""line"": 15}",0.314,3.18,
-2026-12-22,call,401910170,Jared McCain 20+ points,"{""player_id"": ""4683778"", ""stat"": ""pts"", ""line"": 20}",0.403,2.48,
-2026-12-22,call,401910169,Collin Murray-Boyles 4+ assists,"{""player_id"": ""5093267"", ""stat"": ""ast"", ""line"": 4}",0.351,2.85,
-2026-12-22,call,401910170,Bennett Stirtz 20+ points + rebounds + assists,"{""player_id"": ""5241364"", ""stat"": ""pra"", ""line"": 20}",0.32,3.12,
-2026-12-22,call,401910169,Collin Murray-Boyles 30+ points + rebounds + assists,"{""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 30}",0.248,4.03,
-2026-12-22,call,401910169,RJ Barrett 6+ assists,"{""player_id"": ""4395625"", ""stat"": ""ast"", ""line"": 6}",0.415,2.41,
-2026-12-22,call,401910169,Allen Graves 8+ rebounds,"{""player_id"": ""5149115"", ""stat"": ""reb"", ""line"": 8}",0.31,3.22,
-2026-12-22,call,401910170,Kenrich Williams 15+ points,"{""player_id"": ""3133626"", ""stat"": ""pts"", ""line"": 15}",0.288,3.47,
-2026-12-22,call,401910169,Jamison Battle 20+ points + rebounds + assists,"{""player_id"": ""4431893"", ""stat"": ""pra"", ""line"": 20}",0.3,3.34,
-2026-12-22,call,401910170,Aday Mara 30+ points + rebounds + assists,"{""player_id"": ""5174983"", ""stat"": ""pra"", ""line"": 30}",0.288,3.47,
-2026-12-22,call,401910170,Kevin Huerter 6+ assists,"{""player_id"": ""4066372"", ""stat"": ""ast"", ""line"": 6}",0.306,3.27,
-2026-12-22,call,401910169,Will Riley 10+ points,"{""player_id"": ""5144126"", ""stat"": ""pts"", ""line"": 10}",0.28,3.57,
-2026-12-22,call,401910169,Anthony Davis 14+ rebounds,"{""player_id"": ""6583"", ""stat"": ""reb"", ""line"": 14}",0.378,2.65,
-2026-12-22,call,401910170,John Collins 8+ rebounds,"{""player_id"": ""3908845"", ""stat"": ""reb"", ""line"": 8}",0.376,2.66,
-2026-12-22,call,401910169,Collin Murray-Boyles 20+ points,"{""player_id"": ""5093267"", ""stat"": ""pts"", ""line"": 20}",0.216,4.64,
-2026-12-22,call,401910169,Allen Graves 20+ points + rebounds + assists,"{""player_id"": ""5149115"", ""stat"": ""pra"", ""line"": 20}",0.309,3.23,
-2026-12-22,call,401910169,Collin Murray-Boyles 3+ blocks,"{""player_id"": ""5093267"", ""stat"": ""blk"", ""line"": 3}",0.336,2.98,
-2026-12-22,call,401910169,Jamison Battle 15+ points,"{""player_id"": ""4431893"", ""stat"": ""pts"", ""line"": 15}",0.277,3.61,
-2026-12-22,call,401910170,Duncan Robinson 4+ assists,"{""player_id"": ""3157465"", ""stat"": ""ast"", ""line"": 4}",0.355,2.82,
-2026-12-22,call,401910169,Allen Graves 10+ points,"{""player_id"": ""5149115"", ""stat"": ""pts"", ""line"": 10}",0.429,2.33,
-2026-12-22,call,401910169,Immanuel Quickley 35+ points + rebounds + assists,"{""player_id"": ""4395724"", ""stat"": ""pra"", ""line"": 35}",0.365,2.74,
-2026-12-22,call,401910170,Aday Mara 10+ rebounds,"{""player_id"": ""5174983"", ""stat"": ""reb"", ""line"": 10}",0.404,2.48,
-2026-12-22,call,401910169,Collin Murray-Boyles 8+ rebounds,"{""player_id"": ""5093267"", ""stat"": ""reb"", ""line"": 8}",0.318,3.15,
-2026-12-22,call,401910170,Isaiah Joe 4+ assists,"{""player_id"": ""4395702"", ""stat"": ""ast"", ""line"": 4}",0.449,2.23,
-2026-12-22,call,401910170,Daniss Jenkins 4+ threes,"{""player_id"": ""5107199"", ""stat"": ""fg3m"", ""line"": 4}",0.39,2.56,
-2026-12-22,call,401910170,Aday Mara 20+ points,"{""player_id"": ""5174983"", ""stat"": ""pts"", ""line"": 20}",0.199,5.02,
-2026-12-22,call,401910169,Anthony Davis 45+ points + rebounds + assists,"{""player_id"": ""6583"", ""stat"": ""pra"", ""line"": 45}",0.312,3.2,
-2026-12-22,call,401910169,Immanuel Quickley 25+ points,"{""player_id"": ""4395724"", ""stat"": ""pts"", ""line"": 25}",0.277,3.61,
-2026-12-22,call,401910170,Jared McCain 25+ points,"{""player_id"": ""4683778"", ""stat"": ""pts"", ""line"": 25}",0.21,4.77,
-2026-12-22,call,401910169,Jamison Battle 8+ rebounds,"{""player_id"": ""4431893"", ""stat"": ""reb"", ""line"": 8}",0.171,5.85,
-2026-12-22,call,401910169,Jakob Poeltl 15+ points,"{""player_id"": ""3134908"", ""stat"": ""pts"", ""line"": 15}",0.365,2.74,
-2026-12-22,call,401910170,Daniss Jenkins 20+ points,"{""player_id"": ""5107199"", ""stat"": ""pts"", ""line"": 20}",0.429,2.33,
-2026-12-22,call,401910169,Collin Murray-Boyles 3+ steals,"{""player_id"": ""5093267"", ""stat"": ""stl"", ""line"": 3}",0.28,3.57,
-2026-12-22,call,401910170,Bennett Stirtz 25+ points + rebounds + assists,"{""player_id"": ""5241364"", ""stat"": ""pra"", ""line"": 25}",0.158,6.34,
-2026-12-22,call,401910170,Daniss Jenkins 5+ threes,"{""player_id"": ""5107199"", ""stat"": ""fg3m"", ""line"": 5}",0.251,3.98,
-2026-12-22,call,401910169,Anthony Davis 3+ blocks,"{""player_id"": ""6583"", ""stat"": ""blk"", ""line"": 3}",0.343,2.91,
-2026-12-22,call,401910170,Aday Mara 12+ rebounds,"{""player_id"": ""5174983"", ""stat"": ""reb"", ""line"": 12}",0.248,4.04,
-2026-12-22,call,401910170,Bennett Stirtz 3+ threes,"{""player_id"": ""5241364"", ""stat"": ""fg3m"", ""line"": 3}",0.418,2.39,
-2026-12-22,call,401910169,Kyshawn George 2+ blocks,"{""player_id"": ""5174563"", ""stat"": ""blk"", ""line"": 2}",0.392,2.55,
-2026-12-22,call,401910170,Kenrich Williams 25+ points + rebounds + assists,"{""player_id"": ""3133626"", ""stat"": ""pra"", ""line"": 25}",0.183,5.47,
-2026-12-22,call,401910169,RJ Barrett 8+ rebounds,"{""player_id"": ""4395625"", ""stat"": ""reb"", ""line"": 8}",0.358,2.8,
-2026-12-22,call,401910170,Ausar Thompson 10+ rebounds,"{""player_id"": ""4684742"", ""stat"": ""reb"", ""line"": 10}",0.426,2.34,
-2026-12-22,call,401910170,Bennett Stirtz 4+ threes,"{""player_id"": ""5241364"", ""stat"": ""fg3m"", ""line"": 4}",0.249,4.01,
-2026-12-22,call,401910169,Anthony Davis 16+ rebounds,"{""player_id"": ""6583"", ""stat"": ""reb"", ""line"": 16}",0.211,4.73,
-2026-12-22,call,401910169,Collin Murray-Boyles 4+ blocks,"{""player_id"": ""5093267"", ""stat"": ""blk"", ""line"": 4}",0.167,5.98,
-2026-12-22,call,401910170,Bennett Stirtz 4+ assists,"{""player_id"": ""5241364"", ""stat"": ""ast"", ""line"": 4}",0.199,5.02,
-2026-12-22,call,401910169,Anthony Davis 30+ points,"{""player_id"": ""6583"", ""stat"": ""pts"", ""line"": 30}",0.287,3.49,
-2026-12-22,call,401910170,Bennett Stirtz 20+ points,"{""player_id"": ""5241364"", ""stat"": ""pts"", ""line"": 20}",0.115,8.7,
-2026-12-22,call,401910170,John Collins 10+ rebounds,"{""player_id"": ""3908845"", ""stat"": ""reb"", ""line"": 10}",0.175,5.72,
-2026-12-22,call,401910169,Jamal Shead 8+ assists,"{""player_id"": ""4432241"", ""stat"": ""ast"", ""line"": 8}",0.316,3.16,
-2026-12-22,call,401910169,Immanuel Quickley 10+ assists,"{""player_id"": ""4395724"", ""stat"": ""ast"", ""line"": 10}",0.306,3.27,
-2026-12-22,call,401910170,Isaiah Hartenstein 12+ rebounds,"{""player_id"": ""4222252"", ""stat"": ""reb"", ""line"": 12}",0.426,2.34,
-2026-12-22,call,401910170,Isaiah Hartenstein 10+ points,"{""player_id"": ""4222252"", ""stat"": ""pts"", ""line"": 10}",0.429,2.33,
-2026-12-22,call,401910170,Isaiah Joe 6+ assists,"{""player_id"": ""4395702"", ""stat"": ""ast"", ""line"": 6}",0.174,5.76,
-2026-12-22,call,401910169,Anthony Davis 2+ steals,"{""player_id"": ""6583"", ""stat"": ""stl"", ""line"": 2}",0.401,2.49,
-2026-12-22,call,401910169,Allen Graves 25+ points + rebounds + assists,"{""player_id"": ""5149115"", ""stat"": ""pra"", ""line"": 25}",0.145,6.89,
-2026-12-22,call,401910169,Collin Murray-Boyles 6+ assists,"{""player_id"": ""5093267"", ""stat"": ""ast"", ""line"": 6}",0.116,8.59,
-2026-12-22,call,401910170,Paul Reed 2+ steals,"{""player_id"": ""4278562"", ""stat"": ""stl"", ""line"": 2}",0.408,2.45,
-2026-12-22,call,401910170,Isaiah Hartenstein 30+ points + rebounds + assists,"{""player_id"": ""4222252"", ""stat"": ""pra"", ""line"": 30}",0.251,3.99,
-2026-12-22,call,401910169,Ja'Kobe Walter 15+ points,"{""player_id"": ""4684272"", ""stat"": ""pts"", ""line"": 15}",0.369,2.71,
-2026-12-22,call,401910170,Ausar Thompson 12+ rebounds,"{""player_id"": ""4684742"", ""stat"": ""reb"", ""line"": 12}",0.248,4.04,
-2026-12-22,call,401910170,Shai Gilgeous-Alexander 6+ rebounds,"{""player_id"": ""4278073"", ""stat"": ""reb"", ""line"": 6}",0.339,2.95,
-2026-12-22,call,401910169,Immanuel Quickley 40+ points + rebounds + assists,"{""player_id"": ""4395724"", ""stat"": ""pra"", ""line"": 40}",0.184,5.44,
-2026-12-22,call,401910170,Jared McCain 4+ assists,"{""player_id"": ""4683778"", ""stat"": ""ast"", ""line"": 4}",0.199,5.03,
-2026-12-22,call,401910170,Isaiah Hartenstein 14+ rebounds,"{""player_id"": ""4222252"", ""stat"": ""reb"", ""line"": 14}",0.29,3.45,
-2026-12-22,call,401910169,Ja'Kobe Walter 25+ points + rebounds + assists,"{""player_id"": ""4684272"", ""stat"": ""pra"", ""line"": 25}",0.252,3.97,
-2026-12-22,call,401910169,Allen Graves 15+ points,"{""player_id"": ""5149115"", ""stat"": ""pts"", ""line"": 15}",0.168,5.94,
-2026-12-22,call,401910169,Jamison Battle 3+ threes,"{""player_id"": ""4431893"", ""stat"": ""fg3m"", ""line"": 3}",0.375,2.67,
-2026-12-22,call,401910170,Kevin Huerter 15+ points,"{""player_id"": ""4066372"", ""stat"": ""pts"", ""line"": 15}",0.287,3.48,
-2026-12-22,call,401910170,Paul Reed 3+ steals,"{""player_id"": ""4278562"", ""stat"": ""stl"", ""line"": 3}",0.199,5.02,
-2026-12-22,call,401910169,Jamal Shead 25+ points + rebounds + assists,"{""player_id"": ""4432241"", ""stat"": ""pra"", ""line"": 25}",0.182,5.48,
-2026-12-22,call,401910169,Anthony Davis 50+ points + rebounds + assists,"{""player_id"": ""6583"", ""stat"": ""pra"", ""line"": 50}",0.179,5.6,
-2026-12-22,call,401910169,Jamal Shead 15+ points,"{""player_id"": ""4432241"", ""stat"": ""pts"", ""line"": 15}",0.207,4.83,
-2026-12-22,call,401910170,Kenrich Williams 3+ threes,"{""player_id"": ""3133626"", ""stat"": ""fg3m"", ""line"": 3}",0.272,3.68,
-2026-12-22,call,401910170,Shai Gilgeous-Alexander 35+ points,"{""player_id"": ""4278073"", ""stat"": ""pts"", ""line"": 35}",0.355,2.82,
-2026-12-22,call,401910170,Kenrich Williams 20+ points,"{""player_id"": ""3133626"", ""stat"": ""pts"", ""line"": 20}",0.098,10.22,
-2026-12-22,call,401910169,Alex Sarr 3+ blocks,"{""player_id"": ""5160992"", ""stat"": ""blk"", ""line"": 3}",0.256,3.9,
-2026-12-22,call,401910169,Immanuel Quickley 20+ points,"{""player_id"": ""4395724"", ""stat"": ""pts"", ""line"": 20}",0.429,2.33,
-2026-12-22,call,401910169,Ja'Kobe Walter 4+ assists,"{""player_id"": ""4684272"", ""stat"": ""ast"", ""line"": 4}",0.214,4.67,
-2026-12-22,call,401910169,Ja'Kobe Walter 20+ points,"{""player_id"": ""4684272"", ""stat"": ""pts"", ""line"": 20}",0.199,5.02,
-2026-12-22,call,401910170,John Collins 4+ assists,"{""player_id"": ""3908845"", ""stat"": ""ast"", ""line"": 4}",0.137,7.28,
-2026-12-22,call,401910169,Alex Sarr 15+ points,"{""player_id"": ""5160992"", ""stat"": ""pts"", ""line"": 15}",0.263,3.81,
-2026-12-22,call,401910170,Isaiah Joe 2+ steals,"{""player_id"": ""4395702"", ""stat"": ""stl"", ""line"": 2}",0.391,2.56,
-2026-12-22,call,401910170,Aday Mara 4+ assists,"{""player_id"": ""5174983"", ""stat"": ""ast"", ""line"": 4}",0.21,4.75,
-2026-12-22,call,401910170,Duncan Robinson 25+ points + rebounds + assists,"{""player_id"": ""3157465"", ""stat"": ""pra"", ""line"": 25}",0.277,3.62,
-2026-12-22,call,401910170,Ausar Thompson 15+ points,"{""player_id"": ""4684742"", ""stat"": ""pts"", ""line"": 15}",0.365,2.74,
-2026-12-22,call,401910169,AJ Dybantsa 10+ rebounds,"{""player_id"": ""5142718"", ""stat"": ""reb"", ""line"": 10}",0.318,3.15,
-2026-12-22,call,401910169,Collin Murray-Boyles 10+ rebounds,"{""player_id"": ""5093267"", ""stat"": ""reb"", ""line"": 10}",0.135,7.43,
-2026-12-22,call,401910169,Kyshawn George 3+ blocks,"{""player_id"": ""5174563"", ""stat"": ""blk"", ""line"": 3}",0.202,4.96,
-2026-12-22,call,401910169,AJ Dybantsa 6+ assists,"{""player_id"": ""5142718"", ""stat"": ""ast"", ""line"": 6}",0.206,4.85,
-2026-12-22,call,401910169,Jamison Battle 10+ rebounds,"{""player_id"": ""4431893"", ""stat"": ""reb"", ""line"": 10}",0.068,14.77,
-2026-12-22,call,401910169,Will Riley 15+ points,"{""player_id"": ""5144126"", ""stat"": ""pts"", ""line"": 15}",0.093,10.8,
-2026-12-22,call,401910170,Duncan Robinson 6+ assists,"{""player_id"": ""3157465"", ""stat"": ""ast"", ""line"": 6}",0.092,10.88,
-2026-12-22,call,401910169,Jakob Poeltl 20+ points,"{""player_id"": ""3134908"", ""stat"": ""pts"", ""line"": 20}",0.146,6.85,
-2026-12-22,call,401910169,Anthony Davis 5+ blocks,"{""player_id"": ""6583"", ""stat"": ""blk"", ""line"": 5}",0.091,10.97,
-2026-12-22,call,401910169,RJ Barrett 10+ rebounds,"{""player_id"": ""4395625"", ""stat"": ""reb"", ""line"": 10}",0.161,6.19,
-2026-12-22,call,401910170,Ausar Thompson 35+ points + rebounds + assists,"{""player_id"": ""4684742"", ""stat"": ""pra"", ""line"": 35}",0.183,5.46,
-2026-12-22,call,401910170,Jared McCain 3+ threes,"{""player_id"": ""4683778"", ""stat"": ""fg3m"", ""line"": 3}",0.454,2.2,
-2026-12-22,call,401910169,Anthony Davis 3+ steals,"{""player_id"": ""6583"", ""stat"": ""stl"", ""line"": 3}",0.167,5.97,
-2026-12-22,call,401910169,Anthony Davis 4+ blocks,"{""player_id"": ""6583"", ""stat"": ""blk"", ""line"": 4}",0.167,5.98,
-2026-12-22,call,401910169,Collin Murray-Boyles 5+ blocks,"{""player_id"": ""5093267"", ""stat"": ""blk"", ""line"": 5}",0.089,11.2,
-2026-12-22,call,401910169,Immanuel Quickley 12+ assists,"{""player_id"": ""4395724"", ""stat"": ""ast"", ""line"": 12}",0.135,7.42,
-2026-12-22,call,401910170,Kenrich Williams 30+ points + rebounds + assists,"{""player_id"": ""3133626"", ""stat"": ""pra"", ""line"": 30}",0.084,11.88,
-2026-12-22,call,401910170,Daniss Jenkins 30+ points + rebounds + assists,"{""player_id"": ""5107199"", ""stat"": ""pra"", ""line"": 30}",0.338,2.96,
-2026-12-22,call,401910170,Isaiah Hartenstein 15+ points,"{""player_id"": ""4222252"", ""stat"": ""pts"", ""line"": 15}",0.147,6.82,
-2026-12-22,call,401910169,Alex Sarr 2+ threes,"{""player_id"": ""5160992"", ""stat"": ""fg3m"", ""line"": 2}",0.411,2.44,
-2026-12-22,call,401910170,Shai Gilgeous-Alexander 40+ points,"{""player_id"": ""4278073"", ""stat"": ""pts"", ""line"": 40}",0.186,5.36,
-2026-12-22,call,401910170,John Collins 25+ points + rebounds + assists,"{""player_id"": ""3908845"", ""stat"": ""pra"", ""line"": 25}",0.328,3.05,
-2026-12-22,call,401910170,Shai Gilgeous-Alexander 45+ points + rebounds + assists,"{""player_id"": ""4278073"", ""stat"": ""pra"", ""line"": 45}",0.344,2.91,
-2026-12-22,call,401910169,Jamison Battle 4+ threes,"{""player_id"": ""4431893"", ""stat"": ""fg3m"", ""line"": 4}",0.222,4.5,
-2026-12-22,call,401910169,Anthony Davis 25+ points,"{""player_id"": ""6583"", ""stat"": ""pts"", ""line"": 25}",0.429,2.33,
-2026-12-22,call,401910169,RJ Barrett 35+ points + rebounds + assists,"{""player_id"": ""4395625"", ""stat"": ""pra"", ""line"": 35}",0.365,2.74,
-2026-12-22,call,401910169,Kyshawn George 4+ blocks,"{""player_id"": ""5174563"", ""stat"": ""blk"", ""line"": 4}",0.098,10.19,
-2026-12-22,upset,401910170,OKC to beat DET,"{""side"": ""home""}",0.462,2.16,
-2026-12-22,upset,401910169,WSH to beat TOR,"{""side"": ""home""}",0.391,2.56,
-2026-12-22,multi,401910170,Jared McCain 25+ points + rebounds + assists + Ausar Thompson 30+ points + rebounds + assists + Isaiah Hartenstein 25+ points + rebounds + assists,"[{""text"": ""Jared McCain 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4683778"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Ausar Thompson 30+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684742"", ""stat"": ""pra"", ""line"": 30}, {""text"": ""Isaiah Hartenstein 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4222252"", ""stat"": ""pra"", ""line"": 25}]",0.429,2.33,
-2026-12-22,multi,401910170,Aday Mara 25+ points + rebounds + assists + Ausar Thompson 30+ points + rebounds + assists + Isaiah Hartenstein 25+ points + rebounds + assists,"[{""text"": ""Aday Mara 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5174983"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Ausar Thompson 30+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684742"", ""stat"": ""pra"", ""line"": 30}, {""text"": ""Isaiah Hartenstein 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4222252"", ""stat"": ""pra"", ""line"": 25}]",0.429,2.33,
-2026-12-22,multi,401910169,Collin Murray-Boyles 25+ points + rebounds + assists + Jamal Shead 20+ points + rebounds + assists + Anthony Davis 40+ points + rebounds + assists,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Jamal Shead 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4432241"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Anthony Davis 40+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""6583"", ""stat"": ""pra"", ""line"": 40}]",0.425,2.35,
-2026-12-22,multi,401910169,Collin Murray-Boyles 25+ points + rebounds + assists + Jamal Shead 20+ points + rebounds + assists + Alex Sarr 20+ points + rebounds + assists,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Jamal Shead 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4432241"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Alex Sarr 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5160992"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,
-2026-12-22,multi,401910169,Collin Murray-Boyles 25+ points + rebounds + assists + Ja'Kobe Walter 20+ points + rebounds + assists + Anthony Davis 40+ points + rebounds + assists,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Ja'Kobe Walter 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684272"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Anthony Davis 40+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""6583"", ""stat"": ""pra"", ""line"": 40}]",0.425,2.35,
-2026-12-22,multi,401910169,Collin Murray-Boyles 25+ points + rebounds + assists + Ja'Kobe Walter 20+ points + rebounds + assists + Alex Sarr 20+ points + rebounds + assists,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Ja'Kobe Walter 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684272"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Alex Sarr 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5160992"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,
-2026-12-22,multi,401910169,Collin Murray-Boyles 25+ points + rebounds + assists + Anthony Davis 40+ points + rebounds + assists + Alex Sarr 20+ points + rebounds + assists,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Anthony Davis 40+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""6583"", ""stat"": ""pra"", ""line"": 40}, {""text"": ""Alex Sarr 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5160992"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,
-2026-12-22,multi,401910170,Jared McCain 25+ points + rebounds + assists + Aday Mara 25+ points + rebounds + assists + Ausar Thompson 30+ points + rebounds + assists,"[{""text"": ""Jared McCain 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4683778"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Aday Mara 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5174983"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Ausar Thompson 30+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684742"", ""stat"": ""pra"", ""line"": 30}]",0.425,2.35,
-2026-12-22,multi,401910170,Jared McCain 25+ points + rebounds + assists + Aday Mara 25+ points + rebounds + assists + Kevin Huerter 20+ points + rebounds + assists,"[{""text"": ""Jared McCain 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4683778"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Aday Mara 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5174983"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Kevin Huerter 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4066372"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,
-2026-12-22,multi,401910170,Jared McCain 25+ points + rebounds + assists + Ausar Thompson 30+ points + rebounds + assists + Kevin Huerter 20+ points + rebounds + assists,"[{""text"": ""Jared McCain 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4683778"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Ausar Thompson 30+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684742"", ""stat"": ""pra"", ""line"": 30}, {""text"": ""Kevin Huerter 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4066372"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,
-2026-12-22,multi,401910169,Collin Murray-Boyles 25+ points + rebounds + assists + Jamal Shead 20+ points + rebounds + assists + Ja'Kobe Walter 20+ points + rebounds + assists,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Jamal Shead 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4432241"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Ja'Kobe Walter 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684272"", ""stat"": ""pra"", ""line"": 20}]",0.423,2.37,
-2026-12-22,multi,401910170,Jared McCain 25+ points + rebounds + assists + Aday Mara 25+ points + rebounds + assists + Isaiah Hartenstein 25+ points + rebounds + assists,"[{""text"": ""Jared McCain 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4683778"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Aday Mara 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5174983"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Isaiah Hartenstein 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4222252"", ""stat"": ""pra"", ""line"": 25}]",0.423,2.37,
-2026-12-22,call,401910171,Gary Payton II 10+ points,"{""player_id"": ""3134903"", ""stat"": ""pts"", ""line"": 10}",0.429,2.33,
-2026-12-22,call,401910171,Gary Payton II 20+ points + rebounds + assists,"{""player_id"": ""3134903"", ""stat"": ""pra"", ""line"": 20}",0.301,3.33,
-2026-12-22,call,401910171,Daniel Gafford 15+ points,"{""player_id"": ""4278049"", ""stat"": ""pts"", ""line"": 15}",0.429,2.33,
-2026-12-22,call,401910171,Santi Aldama 10+ points,"{""player_id"": ""4593125"", ""stat"": ""pts"", ""line"": 10}",0.429,2.33,
-2026-12-22,call,401910171,Gary Payton II 4+ assists,"{""player_id"": ""3134903"", ""stat"": ""ast"", ""line"": 4}",0.283,3.54,
-2026-12-22,call,401910171,Morez Johnson Jr. 8+ rebounds,"{""player_id"": ""4873153"", ""stat"": ""reb"", ""line"": 8}",0.384,2.6,
-2026-12-22,call,401910171,Santi Aldama 20+ points + rebounds + assists,"{""player_id"": ""4593125"", ""stat"": ""pra"", ""line"": 20}",0.313,3.19,
-2026-12-22,call,401910171,Cooper Flagg 10+ assists,"{""player_id"": ""5041939"", ""stat"": ""ast"", ""line"": 10}",0.461,2.17,
-2026-12-22,call,401910171,Morez Johnson Jr. 10+ points,"{""player_id"": ""4873153"", ""stat"": ""pts"", ""line"": 10}",0.429,2.33,
-2026-12-22,call,401910171,Will Richard 4+ rebounds,"{""player_id"": ""4897262"", ""stat"": ""reb"", ""line"": 4}",0.426,2.34,
-2026-12-22,call,401910171,Gui Santos 4+ assists,"{""player_id"": ""4997536"", ""stat"": ""ast"", ""line"": 4}",0.415,2.41,
-2026-12-22,call,401910171,Zaccharie Risacher 15+ points,"{""player_id"": ""5211175"", ""stat"": ""pts"", ""line"": 15}",0.316,3.17,
-2026-12-22,call,401910171,Brandon Williams 2+ threes,"{""player_id"": ""4397040"", ""stat"": ""fg3m"", ""line"": 2}",0.392,2.55,
-2026-12-22,call,401910171,Brandon Williams 15+ points,"{""player_id"": ""4397040"", ""stat"": ""pts"", ""line"": 15}",0.365,2.74,
-2026-12-22,call,401910171,Cooper Flagg 35+ points,"{""player_id"": ""5041939"", ""stat"": ""pts"", ""line"": 35}",0.365,2.74,
-2026-12-22,call,401910171,Cooper Flagg 55+ points + rebounds + assists,"{""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 55}",0.279,3.59,
-2026-12-22,call,401910171,Gary Payton II 6+ rebounds,"{""player_id"": ""3134903"", ""stat"": ""reb"", ""line"": 6}",0.248,4.04,
-2026-12-22,call,401910171,Santi Aldama 15+ points,"{""player_id"": ""4593125"", ""stat"": ""pts"", ""line"": 15}",0.199,5.02,
-2026-12-22,call,401910171,Caleb Martin 10+ points,"{""player_id"": ""3138160"", ""stat"": ""pts"", ""line"": 10}",0.376,2.66,
-2026-12-22,call,401910171,Caleb Martin 20+ points + rebounds + assists,"{""player_id"": ""3138160"", ""stat"": ""pra"", ""line"": 20}",0.296,3.38,
-2026-12-22,call,401910171,Charles Bassey 4+ assists,"{""player_id"": ""4397886"", ""stat"": ""ast"", ""line"": 4}",0.203,4.91,
-2026-12-22,call,401910171,Santi Aldama 4+ assists,"{""player_id"": ""4593125"", ""stat"": ""ast"", ""line"": 4}",0.213,4.69,
-2026-12-22,call,401910171,Charles Bassey 25+ points + rebounds + assists,"{""player_id"": ""4397886"", ""stat"": ""pra"", ""line"": 25}",0.325,3.08,
-2026-12-22,call,401910171,Gary Payton II 15+ points,"{""player_id"": ""3134903"", ""stat"": ""pts"", ""line"": 15}",0.152,6.6,
-2026-12-22,call,401910171,Caleb Martin 2+ threes,"{""player_id"": ""3138160"", ""stat"": ""fg3m"", ""line"": 2}",0.455,2.2,
-2026-12-22,call,401910171,Santi Aldama 6+ rebounds,"{""player_id"": ""4593125"", ""stat"": ""reb"", ""line"": 6}",0.299,3.34,
-2026-12-22,call,401910171,Morez Johnson Jr. 25+ points + rebounds + assists,"{""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 25}",0.184,5.45,
-2026-12-22,call,401910171,Morez Johnson Jr. 2+ blocks,"{""player_id"": ""4873153"", ""stat"": ""blk"", ""line"": 2}",0.216,4.64,
-2026-12-22,call,401910171,Brandon Williams 3+ threes,"{""player_id"": ""4397040"", ""stat"": ""fg3m"", ""line"": 3}",0.18,5.56,
-2026-12-22,call,401910171,Daniel Gafford 20+ points,"{""player_id"": ""4278049"", ""stat"": ""pts"", ""line"": 20}",0.199,5.02,
-2026-12-22,call,401910171,Morez Johnson Jr. 10+ rebounds,"{""player_id"": ""4873153"", ""stat"": ""reb"", ""line"": 10}",0.179,5.59,
-2026-12-22,call,401910171,Daniel Gafford 30+ points + rebounds + assists,"{""player_id"": ""4278049"", ""stat"": ""pra"", ""line"": 30}",0.214,4.68,
-2026-12-22,call,401910171,Santi Aldama 25+ points + rebounds + assists,"{""player_id"": ""4593125"", ""stat"": ""pra"", ""line"": 25}",0.149,6.73,
-2026-12-22,call,401910171,Gui Santos 15+ points,"{""player_id"": ""4997536"", ""stat"": ""pts"", ""line"": 15}",0.29,3.45,
-2026-12-22,call,401910171,Yaxel Lendeborg 6+ assists,"{""player_id"": ""5175737"", ""stat"": ""ast"", ""line"": 6}",0.379,2.64,
-2026-12-22,call,401910171,Cooper Flagg 40+ points,"{""player_id"": ""5041939"", ""stat"": ""pts"", ""line"": 40}",0.203,4.92,
-2026-12-22,call,401910171,Will Richard 6+ rebounds,"{""player_id"": ""4897262"", ""stat"": ""reb"", ""line"": 6}",0.176,5.68,
-2026-12-22,call,401910171,Charles Bassey 15+ points,"{""player_id"": ""4397886"", ""stat"": ""pts"", ""line"": 15}",0.278,3.6,
-2026-12-22,call,401910171,Caleb Martin 3+ threes,"{""player_id"": ""3138160"", ""stat"": ""fg3m"", ""line"": 3}",0.229,4.37,
-2026-12-22,call,401910171,Morez Johnson Jr. 4+ assists,"{""player_id"": ""4873153"", ""stat"": ""ast"", ""line"": 4}",0.2,4.99,
-2026-12-22,call,401910171,Will Richard 20+ points + rebounds + assists,"{""player_id"": ""4897262"", ""stat"": ""pra"", ""line"": 20}",0.153,6.55,
-2026-12-22,call,401910171,Will Richard 10+ points,"{""player_id"": ""4897262"", ""stat"": ""pts"", ""line"": 10}",0.288,3.47,
-2026-12-22,call,401910171,Brandon Williams 20+ points,"{""player_id"": ""4397040"", ""stat"": ""pts"", ""line"": 20}",0.141,7.12,
-2026-12-22,call,401910171,Charles Bassey 2+ steals,"{""player_id"": ""4397886"", ""stat"": ""stl"", ""line"": 2}",0.242,4.14,
-2026-12-22,call,401910171,Gui Santos 6+ assists,"{""player_id"": ""4997536"", ""stat"": ""ast"", ""line"": 6}",0.151,6.61,
-2026-12-22,call,401910171,Charles Bassey 10+ rebounds,"{""player_id"": ""4397886"", ""stat"": ""reb"", ""line"": 10}",0.318,3.15,
-2026-12-22,call,401910171,Gui Santos 25+ points + rebounds + assists,"{""player_id"": ""4997536"", ""stat"": ""pra"", ""line"": 25}",0.19,5.27,
-2026-12-22,call,401910171,Caleb Martin 3+ steals,"{""player_id"": ""3138160"", ""stat"": ""stl"", ""line"": 3}",0.233,4.3,
-2026-12-22,call,401910171,Zaccharie Risacher 25+ points + rebounds + assists,"{""player_id"": ""5211175"", ""stat"": ""pra"", ""line"": 25}",0.176,5.69,
-2026-12-22,call,401910171,Morez Johnson Jr. 2+ steals,"{""player_id"": ""4873153"", ""stat"": ""stl"", ""line"": 2}",0.261,3.83,
-2026-12-22,call,401910171,Brandon Williams 4+ assists,"{""player_id"": ""4397040"", ""stat"": ""ast"", ""line"": 4}",0.313,3.19,
-2026-12-22,call,401910171,Will Richard 2+ threes,"{""player_id"": ""4897262"", ""stat"": ""fg3m"", ""line"": 2}",0.379,2.64,
-2026-12-22,call,401910171,Daniel Gafford 8+ rebounds,"{""player_id"": ""4278049"", ""stat"": ""reb"", ""line"": 8}",0.426,2.35,
-2026-12-22,call,401910171,Cooper Flagg 3+ steals,"{""player_id"": ""5041939"", ""stat"": ""stl"", ""line"": 3}",0.372,2.69,
-2026-12-22,call,401910171,Daniel Gafford 2+ threes,"{""player_id"": ""4278049"", ""stat"": ""fg3m"", ""line"": 2}",0.114,8.74,
-2026-12-22,call,401910171,Cooper Flagg 4+ steals,"{""player_id"": ""5041939"", ""stat"": ""stl"", ""line"": 4}",0.219,4.57,
-2026-12-22,call,401910171,Naji Marshall 3+ steals,"{""player_id"": ""4278594"", ""stat"": ""stl"", ""line"": 3}",0.251,3.99,
-2026-12-22,call,401910171,Caleb Martin 15+ points,"{""player_id"": ""3138160"", ""stat"": ""pts"", ""line"": 15}",0.134,7.46,
-2026-12-22,call,401910171,Brandin Podziemski 30+ points + rebounds + assists,"{""player_id"": ""4709138"", ""stat"": ""pra"", ""line"": 30}",0.36,2.78,
-2026-12-22,call,401910171,Daniel Gafford 10+ rebounds,"{""player_id"": ""4278049"", ""stat"": ""reb"", ""line"": 10}",0.248,4.04,
-2026-12-22,call,401910171,Daniel Gafford 25+ points,"{""player_id"": ""4278049"", ""stat"": ""pts"", ""line"": 25}",0.087,11.47,
-2026-12-22,call,401910171,Gary Payton II 2+ threes,"{""player_id"": ""3134903"", ""stat"": ""fg3m"", ""line"": 2}",0.18,5.56,
-2026-12-22,call,401910171,Will Richard 3+ threes,"{""player_id"": ""4897262"", ""stat"": ""fg3m"", ""line"": 3}",0.18,5.56,
-2026-12-22,call,401910171,Gui Santos 2+ threes,"{""player_id"": ""4997536"", ""stat"": ""fg3m"", ""line"": 2}",0.381,2.62,
-2026-12-22,call,401910171,Naji Marshall 4+ rebounds,"{""player_id"": ""4278594"", ""stat"": ""reb"", ""line"": 4}",0.318,3.15,
-2026-12-22,call,401910171,Brandin Podziemski 20+ points,"{""player_id"": ""4709138"", ""stat"": ""pts"", ""line"": 20}",0.366,2.73,
-2026-12-22,call,401910171,Santi Aldama 2+ steals,"{""player_id"": ""4593125"", ""stat"": ""stl"", ""line"": 2}",0.178,5.62,
-2026-12-22,call,401910171,Charles Bassey 12+ rebounds,"{""player_id"": ""4397886"", ""stat"": ""reb"", ""line"": 12}",0.168,5.96,
-2026-12-22,call,401910171,Morez Johnson Jr. 3+ blocks,"{""player_id"": ""4873153"", ""stat"": ""blk"", ""line"": 3}",0.096,10.37,
-2026-12-22,call,401910171,Gui Santos 3+ threes,"{""player_id"": ""4997536"", ""stat"": ""fg3m"", ""line"": 3}",0.179,5.58,
-2026-12-22,call,401910171,Caleb Martin 4+ threes,"{""player_id"": ""3138160"", ""stat"": ""fg3m"", ""line"": 4}",0.094,10.66,
-2026-12-22,call,401910171,Daniel Gafford 2+ steals,"{""player_id"": ""4278049"", ""stat"": ""stl"", ""line"": 2}",0.302,3.31,
-2026-12-22,call,401910171,Caleb Martin 6+ rebounds,"{""player_id"": ""3138160"", ""stat"": ""reb"", ""line"": 6}",0.211,4.73,
-2026-12-22,call,401910171,Yaxel Lendeborg 8+ assists,"{""player_id"": ""5175737"", ""stat"": ""ast"", ""line"": 8}",0.139,7.21,
-2026-12-22,call,401910171,Will Richard 15+ points,"{""player_id"": ""4897262"", ""stat"": ""pts"", ""line"": 15}",0.091,11.05,
-2026-12-22,call,401910171,Gary Payton II 2+ steals,"{""player_id"": ""3134903"", ""stat"": ""stl"", ""line"": 2}",0.275,3.63,
-2026-12-22,call,401910171,Santi Aldama 2+ threes,"{""player_id"": ""4593125"", ""stat"": ""fg3m"", ""line"": 2}",0.311,3.22,
-2026-12-22,call,401910171,Brandon Williams 4+ rebounds,"{""player_id"": ""4397040"", ""stat"": ""reb"", ""line"": 4}",0.258,3.87,
-2026-12-22,call,401910171,Caleb Martin 4+ steals,"{""player_id"": ""3138160"", ""stat"": ""stl"", ""line"": 4}",0.078,12.76,
-2026-12-22,call,401910171,Charles Bassey 3+ steals,"{""player_id"": ""4397886"", ""stat"": ""stl"", ""line"": 3}",0.074,13.56,
-2026-12-22,call,401910171,Yaxel Lendeborg 25+ points,"{""player_id"": ""5175737"", ""stat"": ""pts"", ""line"": 25}",0.248,4.03,
-2026-12-22,call,401910171,Brandin Podziemski 25+ points,"{""player_id"": ""4709138"", ""stat"": ""pts"", ""line"": 25}",0.17,5.88,
-2026-12-22,call,401910171,Cooper Flagg 10+ rebounds,"{""player_id"": ""5041939"", ""stat"": ""reb"", ""line"": 10}",0.204,4.9,
-2026-12-22,call,401910171,Zaccharie Risacher 2+ threes,"{""player_id"": ""5211175"", ""stat"": ""fg3m"", ""line"": 2}",0.364,2.74,
-2026-12-22,call,401910171,Brandin Podziemski 6+ assists,"{""player_id"": ""4709138"", ""stat"": ""ast"", ""line"": 6}",0.247,4.05,
-2026-12-22,call,401910171,Will Richard 4+ threes,"{""player_id"": ""4897262"", ""stat"": ""fg3m"", ""line"": 4}",0.074,13.55,
-2026-12-22,call,401910171,Santi Aldama 30+ points + rebounds + assists,"{""player_id"": ""4593125"", ""stat"": ""pra"", ""line"": 30}",0.051,19.54,
-2026-12-22,call,401910171,Brandin Podziemski 35+ points + rebounds + assists,"{""player_id"": ""4709138"", ""stat"": ""pra"", ""line"": 35}",0.183,5.45,
-2026-12-22,call,401910171,Daniel Gafford 3+ steals,"{""player_id"": ""4278049"", ""stat"": ""stl"", ""line"": 3}",0.139,7.21,
-2026-12-22,call,401910171,Daniel Gafford 4+ steals,"{""player_id"": ""4278049"", ""stat"": ""stl"", ""line"": 4}",0.065,15.38,
-2026-12-22,call,401910171,Brandin Podziemski 6+ rebounds,"{""player_id"": ""4709138"", ""stat"": ""reb"", ""line"": 6}",0.384,2.6,
-2026-12-22,call,401910171,Cooper Flagg 8+ rebounds,"{""player_id"": ""5041939"", ""stat"": ""reb"", ""line"": 8}",0.404,2.48,
-2026-12-22,call,401910171,Cooper Flagg 5+ steals,"{""player_id"": ""5041939"", ""stat"": ""stl"", ""line"": 5}",0.085,11.7,
-2026-12-22,call,401910171,Naji Marshall 15+ points,"{""player_id"": ""4278594"", ""stat"": ""pts"", ""line"": 15}",0.231,4.33,
-2026-12-22,call,401910171,Will Richard 2+ steals,"{""player_id"": ""4897262"", ""stat"": ""stl"", ""line"": 2}",0.202,4.94,
-2026-12-22,call,401910171,Gui Santos 4+ threes,"{""player_id"": ""4997536"", ""stat"": ""fg3m"", ""line"": 4}",0.064,15.6,
-2026-12-22,call,401910171,Daniel Gafford 4+ assists,"{""player_id"": ""4278049"", ""stat"": ""ast"", ""line"": 4}",0.176,5.68,
-2026-12-22,call,401910171,Naji Marshall 25+ points + rebounds + assists,"{""player_id"": ""4278594"", ""stat"": ""pra"", ""line"": 25}",0.146,6.83,
-2026-12-22,call,401910171,Cooper Flagg 2+ blocks,"{""player_id"": ""5041939"", ""stat"": ""blk"", ""line"": 2}",0.256,3.9,
-2026-12-22,call,401910171,Naji Marshall 4+ steals,"{""player_id"": ""4278594"", ""stat"": ""stl"", ""line"": 4}",0.096,10.37,
-2026-12-22,call,401910171,Zaccharie Risacher 2+ steals,"{""player_id"": ""5211175"", ""stat"": ""stl"", ""line"": 2}",0.254,3.94,
-2026-12-22,call,401910171,Brandin Podziemski 8+ rebounds,"{""player_id"": ""4709138"", ""stat"": ""reb"", ""line"": 8}",0.176,5.69,
-2026-12-22,call,401910171,Caleb Martin 2+ blocks,"{""player_id"": ""3138160"", ""stat"": ""blk"", ""line"": 2}",0.055,18.2,
-2026-12-22,call,401910171,Santi Aldama 3+ threes,"{""player_id"": ""4593125"", ""stat"": ""fg3m"", ""line"": 3}",0.123,8.1,
-2026-12-22,call,401910171,Gary Payton II 3+ steals,"{""player_id"": ""3134903"", ""stat"": ""stl"", ""line"": 3}",0.081,12.36,
-2026-12-22,call,401910171,Cooper Flagg 3+ blocks,"{""player_id"": ""5041939"", ""stat"": ""blk"", ""line"": 3}",0.098,10.19,
-2026-12-22,call,401910171,Caleb Martin 8+ rebounds,"{""player_id"": ""3138160"", ""stat"": ""reb"", ""line"": 8}",0.068,14.81,
-2026-12-22,call,401910171,Brandin Podziemski 2+ steals,"{""player_id"": ""4709138"", ""stat"": ""stl"", ""line"": 2}",0.302,3.31,
-2026-12-22,upset,401910171,GS to beat DAL,"{""side"": ""home""}",0.37,2.7,
-2026-12-22,multi,401910171,Morez Johnson Jr. 20+ points + rebounds + assists + Cooper Flagg 50+ points + rebounds + assists + Gui Santos 20+ points + rebounds + assists,"[{""text"": ""Morez Johnson Jr. 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Cooper Flagg 50+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 50}, {""text"": ""Gui Santos 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4997536"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,
-2026-12-22,multi,401910171,Morez Johnson Jr. 20+ points + rebounds + assists + Daniel Gafford 25+ points + rebounds + assists + Gui Santos 20+ points + rebounds + assists,"[{""text"": ""Morez Johnson Jr. 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Daniel Gafford 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4278049"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Gui Santos 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4997536"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,
-2026-12-22,multi,401910171,Cooper Flagg 50+ points + rebounds + assists + Daniel Gafford 25+ points + rebounds + assists + Gui Santos 20+ points + rebounds + assists,"[{""text"": ""Cooper Flagg 50+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 50}, {""text"": ""Daniel Gafford 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4278049"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Gui Santos 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4997536"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,
-2026-12-22,multi,401910171,Morez Johnson Jr. 20+ points + rebounds + assists + Cooper Flagg 50+ points + rebounds + assists + Daniel Gafford 25+ points + rebounds + assists,"[{""text"": ""Morez Johnson Jr. 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Cooper Flagg 50+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 50}, {""text"": ""Daniel Gafford 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4278049"", ""stat"": ""pra"", ""line"": 25}]",0.423,2.37,
-2026-12-22,multi,401910171,Morez Johnson Jr. 20+ points + rebounds + assists + Cooper Flagg 50+ points + rebounds + assists + Gary Payton II 4+ rebounds,"[{""text"": ""Morez Johnson Jr. 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Cooper Flagg 50+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 50}, {""text"": ""Gary Payton II 4+ rebounds"", ""p"": 0.643, ""kind"": ""player"", ""player_id"": ""3134903"", ""stat"": ""reb"", ""line"": 4}]",0.363,2.75,
-2026-12-22,multi,401910171,Morez Johnson Jr. 20+ points + rebounds + assists + Daniel Gafford 25+ points + rebounds + assists + Gary Payton II 4+ rebounds,"[{""text"": ""Morez Johnson Jr. 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Daniel Gafford 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4278049"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Gary Payton II 4+ rebounds"", ""p"": 0.643, ""kind"": ""player"", ""player_id"": ""3134903"", ""stat"": ""reb"", ""line"": 4}]",0.363,2.75,
+2026-12-22,call,401910169,Collin Murray-Boyles 15+ points,"{""player_id"": ""5093267"", ""stat"": ""pts"", ""line"": 15}",0.429,2.33,hit
+2026-12-22,call,401910170,Aday Mara 15+ points,"{""player_id"": ""5174983"", ""stat"": ""pts"", ""line"": 15}",0.429,2.33,hit
+2026-12-22,call,401910169,Jamison Battle 6+ rebounds,"{""player_id"": ""4431893"", ""stat"": ""reb"", ""line"": 6}",0.361,2.77,miss
+2026-12-22,call,401910170,Bennett Stirtz 15+ points,"{""player_id"": ""5241364"", ""stat"": ""pts"", ""line"": 15}",0.314,3.18,miss
+2026-12-22,call,401910170,Jared McCain 20+ points,"{""player_id"": ""4683778"", ""stat"": ""pts"", ""line"": 20}",0.403,2.48,miss
+2026-12-22,call,401910169,Collin Murray-Boyles 4+ assists,"{""player_id"": ""5093267"", ""stat"": ""ast"", ""line"": 4}",0.351,2.85,hit
+2026-12-22,call,401910170,Bennett Stirtz 20+ points + rebounds + assists,"{""player_id"": ""5241364"", ""stat"": ""pra"", ""line"": 20}",0.32,3.12,miss
+2026-12-22,call,401910169,Collin Murray-Boyles 30+ points + rebounds + assists,"{""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 30}",0.248,4.03,hit
+2026-12-22,call,401910169,RJ Barrett 6+ assists,"{""player_id"": ""4395625"", ""stat"": ""ast"", ""line"": 6}",0.415,2.41,miss
+2026-12-22,call,401910169,Allen Graves 8+ rebounds,"{""player_id"": ""5149115"", ""stat"": ""reb"", ""line"": 8}",0.31,3.22,miss
+2026-12-22,call,401910170,Kenrich Williams 15+ points,"{""player_id"": ""3133626"", ""stat"": ""pts"", ""line"": 15}",0.288,3.47,miss
+2026-12-22,call,401910169,Jamison Battle 20+ points + rebounds + assists,"{""player_id"": ""4431893"", ""stat"": ""pra"", ""line"": 20}",0.3,3.34,miss
+2026-12-22,call,401910170,Aday Mara 30+ points + rebounds + assists,"{""player_id"": ""5174983"", ""stat"": ""pra"", ""line"": 30}",0.288,3.47,miss
+2026-12-22,call,401910170,Kevin Huerter 6+ assists,"{""player_id"": ""4066372"", ""stat"": ""ast"", ""line"": 6}",0.306,3.27,miss
+2026-12-22,call,401910169,Will Riley 10+ points,"{""player_id"": ""5144126"", ""stat"": ""pts"", ""line"": 10}",0.28,3.57,hit
+2026-12-22,call,401910169,Anthony Davis 14+ rebounds,"{""player_id"": ""6583"", ""stat"": ""reb"", ""line"": 14}",0.378,2.65,hit
+2026-12-22,call,401910170,John Collins 8+ rebounds,"{""player_id"": ""3908845"", ""stat"": ""reb"", ""line"": 8}",0.376,2.66,miss
+2026-12-22,call,401910169,Collin Murray-Boyles 20+ points,"{""player_id"": ""5093267"", ""stat"": ""pts"", ""line"": 20}",0.216,4.64,hit
+2026-12-22,call,401910169,Allen Graves 20+ points + rebounds + assists,"{""player_id"": ""5149115"", ""stat"": ""pra"", ""line"": 20}",0.309,3.23,miss
+2026-12-22,call,401910169,Collin Murray-Boyles 3+ blocks,"{""player_id"": ""5093267"", ""stat"": ""blk"", ""line"": 3}",0.336,2.98,miss
+2026-12-22,call,401910169,Jamison Battle 15+ points,"{""player_id"": ""4431893"", ""stat"": ""pts"", ""line"": 15}",0.277,3.61,miss
+2026-12-22,call,401910170,Duncan Robinson 4+ assists,"{""player_id"": ""3157465"", ""stat"": ""ast"", ""line"": 4}",0.355,2.82,miss
+2026-12-22,call,401910169,Allen Graves 10+ points,"{""player_id"": ""5149115"", ""stat"": ""pts"", ""line"": 10}",0.429,2.33,miss
+2026-12-22,call,401910169,Immanuel Quickley 35+ points + rebounds + assists,"{""player_id"": ""4395724"", ""stat"": ""pra"", ""line"": 35}",0.365,2.74,hit
+2026-12-22,call,401910170,Aday Mara 10+ rebounds,"{""player_id"": ""5174983"", ""stat"": ""reb"", ""line"": 10}",0.404,2.48,miss
+2026-12-22,call,401910169,Collin Murray-Boyles 8+ rebounds,"{""player_id"": ""5093267"", ""stat"": ""reb"", ""line"": 8}",0.318,3.15,hit
+2026-12-22,call,401910170,Isaiah Joe 4+ assists,"{""player_id"": ""4395702"", ""stat"": ""ast"", ""line"": 4}",0.449,2.23,hit
+2026-12-22,call,401910170,Daniss Jenkins 4+ threes,"{""player_id"": ""5107199"", ""stat"": ""fg3m"", ""line"": 4}",0.39,2.56,hit
+2026-12-22,call,401910170,Aday Mara 20+ points,"{""player_id"": ""5174983"", ""stat"": ""pts"", ""line"": 20}",0.199,5.02,miss
+2026-12-22,call,401910169,Anthony Davis 45+ points + rebounds + assists,"{""player_id"": ""6583"", ""stat"": ""pra"", ""line"": 45}",0.312,3.2,miss
+2026-12-22,call,401910169,Immanuel Quickley 25+ points,"{""player_id"": ""4395724"", ""stat"": ""pts"", ""line"": 25}",0.277,3.61,hit
+2026-12-22,call,401910170,Jared McCain 25+ points,"{""player_id"": ""4683778"", ""stat"": ""pts"", ""line"": 25}",0.21,4.77,miss
+2026-12-22,call,401910169,Jamison Battle 8+ rebounds,"{""player_id"": ""4431893"", ""stat"": ""reb"", ""line"": 8}",0.171,5.85,miss
+2026-12-22,call,401910169,Jakob Poeltl 15+ points,"{""player_id"": ""3134908"", ""stat"": ""pts"", ""line"": 15}",0.365,2.74,void
+2026-12-22,call,401910170,Daniss Jenkins 20+ points,"{""player_id"": ""5107199"", ""stat"": ""pts"", ""line"": 20}",0.429,2.33,hit
+2026-12-22,call,401910169,Collin Murray-Boyles 3+ steals,"{""player_id"": ""5093267"", ""stat"": ""stl"", ""line"": 3}",0.28,3.57,hit
+2026-12-22,call,401910170,Bennett Stirtz 25+ points + rebounds + assists,"{""player_id"": ""5241364"", ""stat"": ""pra"", ""line"": 25}",0.158,6.34,miss
+2026-12-22,call,401910170,Daniss Jenkins 5+ threes,"{""player_id"": ""5107199"", ""stat"": ""fg3m"", ""line"": 5}",0.251,3.98,hit
+2026-12-22,call,401910169,Anthony Davis 3+ blocks,"{""player_id"": ""6583"", ""stat"": ""blk"", ""line"": 3}",0.343,2.91,hit
+2026-12-22,call,401910170,Aday Mara 12+ rebounds,"{""player_id"": ""5174983"", ""stat"": ""reb"", ""line"": 12}",0.248,4.04,miss
+2026-12-22,call,401910170,Bennett Stirtz 3+ threes,"{""player_id"": ""5241364"", ""stat"": ""fg3m"", ""line"": 3}",0.418,2.39,miss
+2026-12-22,call,401910169,Kyshawn George 2+ blocks,"{""player_id"": ""5174563"", ""stat"": ""blk"", ""line"": 2}",0.392,2.55,miss
+2026-12-22,call,401910170,Kenrich Williams 25+ points + rebounds + assists,"{""player_id"": ""3133626"", ""stat"": ""pra"", ""line"": 25}",0.183,5.47,miss
+2026-12-22,call,401910169,RJ Barrett 8+ rebounds,"{""player_id"": ""4395625"", ""stat"": ""reb"", ""line"": 8}",0.358,2.8,miss
+2026-12-22,call,401910170,Ausar Thompson 10+ rebounds,"{""player_id"": ""4684742"", ""stat"": ""reb"", ""line"": 10}",0.426,2.34,miss
+2026-12-22,call,401910170,Bennett Stirtz 4+ threes,"{""player_id"": ""5241364"", ""stat"": ""fg3m"", ""line"": 4}",0.249,4.01,miss
+2026-12-22,call,401910169,Anthony Davis 16+ rebounds,"{""player_id"": ""6583"", ""stat"": ""reb"", ""line"": 16}",0.211,4.73,hit
+2026-12-22,call,401910169,Collin Murray-Boyles 4+ blocks,"{""player_id"": ""5093267"", ""stat"": ""blk"", ""line"": 4}",0.167,5.98,miss
+2026-12-22,call,401910170,Bennett Stirtz 4+ assists,"{""player_id"": ""5241364"", ""stat"": ""ast"", ""line"": 4}",0.199,5.02,miss
+2026-12-22,call,401910169,Anthony Davis 30+ points,"{""player_id"": ""6583"", ""stat"": ""pts"", ""line"": 30}",0.287,3.49,miss
+2026-12-22,call,401910170,Bennett Stirtz 20+ points,"{""player_id"": ""5241364"", ""stat"": ""pts"", ""line"": 20}",0.115,8.7,miss
+2026-12-22,call,401910170,John Collins 10+ rebounds,"{""player_id"": ""3908845"", ""stat"": ""reb"", ""line"": 10}",0.175,5.72,miss
+2026-12-22,call,401910169,Jamal Shead 8+ assists,"{""player_id"": ""4432241"", ""stat"": ""ast"", ""line"": 8}",0.316,3.16,miss
+2026-12-22,call,401910169,Immanuel Quickley 10+ assists,"{""player_id"": ""4395724"", ""stat"": ""ast"", ""line"": 10}",0.306,3.27,miss
+2026-12-22,call,401910170,Isaiah Hartenstein 12+ rebounds,"{""player_id"": ""4222252"", ""stat"": ""reb"", ""line"": 12}",0.426,2.34,hit
+2026-12-22,call,401910170,Isaiah Hartenstein 10+ points,"{""player_id"": ""4222252"", ""stat"": ""pts"", ""line"": 10}",0.429,2.33,hit
+2026-12-22,call,401910170,Isaiah Joe 6+ assists,"{""player_id"": ""4395702"", ""stat"": ""ast"", ""line"": 6}",0.174,5.76,hit
+2026-12-22,call,401910169,Anthony Davis 2+ steals,"{""player_id"": ""6583"", ""stat"": ""stl"", ""line"": 2}",0.401,2.49,miss
+2026-12-22,call,401910169,Allen Graves 25+ points + rebounds + assists,"{""player_id"": ""5149115"", ""stat"": ""pra"", ""line"": 25}",0.145,6.89,miss
+2026-12-22,call,401910169,Collin Murray-Boyles 6+ assists,"{""player_id"": ""5093267"", ""stat"": ""ast"", ""line"": 6}",0.116,8.59,miss
+2026-12-22,call,401910170,Paul Reed 2+ steals,"{""player_id"": ""4278562"", ""stat"": ""stl"", ""line"": 2}",0.408,2.45,hit
+2026-12-22,call,401910170,Isaiah Hartenstein 30+ points + rebounds + assists,"{""player_id"": ""4222252"", ""stat"": ""pra"", ""line"": 30}",0.251,3.99,hit
+2026-12-22,call,401910169,Ja'Kobe Walter 15+ points,"{""player_id"": ""4684272"", ""stat"": ""pts"", ""line"": 15}",0.369,2.71,miss
+2026-12-22,call,401910170,Ausar Thompson 12+ rebounds,"{""player_id"": ""4684742"", ""stat"": ""reb"", ""line"": 12}",0.248,4.04,miss
+2026-12-22,call,401910170,Shai Gilgeous-Alexander 6+ rebounds,"{""player_id"": ""4278073"", ""stat"": ""reb"", ""line"": 6}",0.339,2.95,miss
+2026-12-22,call,401910169,Immanuel Quickley 40+ points + rebounds + assists,"{""player_id"": ""4395724"", ""stat"": ""pra"", ""line"": 40}",0.184,5.44,hit
+2026-12-22,call,401910170,Jared McCain 4+ assists,"{""player_id"": ""4683778"", ""stat"": ""ast"", ""line"": 4}",0.199,5.03,miss
+2026-12-22,call,401910170,Isaiah Hartenstein 14+ rebounds,"{""player_id"": ""4222252"", ""stat"": ""reb"", ""line"": 14}",0.29,3.45,miss
+2026-12-22,call,401910169,Ja'Kobe Walter 25+ points + rebounds + assists,"{""player_id"": ""4684272"", ""stat"": ""pra"", ""line"": 25}",0.252,3.97,miss
+2026-12-22,call,401910169,Allen Graves 15+ points,"{""player_id"": ""5149115"", ""stat"": ""pts"", ""line"": 15}",0.168,5.94,miss
+2026-12-22,call,401910169,Jamison Battle 3+ threes,"{""player_id"": ""4431893"", ""stat"": ""fg3m"", ""line"": 3}",0.375,2.67,hit
+2026-12-22,call,401910170,Kevin Huerter 15+ points,"{""player_id"": ""4066372"", ""stat"": ""pts"", ""line"": 15}",0.287,3.48,miss
+2026-12-22,call,401910170,Paul Reed 3+ steals,"{""player_id"": ""4278562"", ""stat"": ""stl"", ""line"": 3}",0.199,5.02,miss
+2026-12-22,call,401910169,Jamal Shead 25+ points + rebounds + assists,"{""player_id"": ""4432241"", ""stat"": ""pra"", ""line"": 25}",0.182,5.48,miss
+2026-12-22,call,401910169,Anthony Davis 50+ points + rebounds + assists,"{""player_id"": ""6583"", ""stat"": ""pra"", ""line"": 50}",0.179,5.6,miss
+2026-12-22,call,401910169,Jamal Shead 15+ points,"{""player_id"": ""4432241"", ""stat"": ""pts"", ""line"": 15}",0.207,4.83,miss
+2026-12-22,call,401910170,Kenrich Williams 3+ threes,"{""player_id"": ""3133626"", ""stat"": ""fg3m"", ""line"": 3}",0.272,3.68,miss
+2026-12-22,call,401910170,Shai Gilgeous-Alexander 35+ points,"{""player_id"": ""4278073"", ""stat"": ""pts"", ""line"": 35}",0.355,2.82,miss
+2026-12-22,call,401910170,Kenrich Williams 20+ points,"{""player_id"": ""3133626"", ""stat"": ""pts"", ""line"": 20}",0.098,10.22,miss
+2026-12-22,call,401910169,Alex Sarr 3+ blocks,"{""player_id"": ""5160992"", ""stat"": ""blk"", ""line"": 3}",0.256,3.9,miss
+2026-12-22,call,401910169,Immanuel Quickley 20+ points,"{""player_id"": ""4395724"", ""stat"": ""pts"", ""line"": 20}",0.429,2.33,hit
+2026-12-22,call,401910169,Ja'Kobe Walter 4+ assists,"{""player_id"": ""4684272"", ""stat"": ""ast"", ""line"": 4}",0.214,4.67,miss
+2026-12-22,call,401910169,Ja'Kobe Walter 20+ points,"{""player_id"": ""4684272"", ""stat"": ""pts"", ""line"": 20}",0.199,5.02,miss
+2026-12-22,call,401910170,John Collins 4+ assists,"{""player_id"": ""3908845"", ""stat"": ""ast"", ""line"": 4}",0.137,7.28,miss
+2026-12-22,call,401910169,Alex Sarr 15+ points,"{""player_id"": ""5160992"", ""stat"": ""pts"", ""line"": 15}",0.263,3.81,miss
+2026-12-22,call,401910170,Isaiah Joe 2+ steals,"{""player_id"": ""4395702"", ""stat"": ""stl"", ""line"": 2}",0.391,2.56,miss
+2026-12-22,call,401910170,Aday Mara 4+ assists,"{""player_id"": ""5174983"", ""stat"": ""ast"", ""line"": 4}",0.21,4.75,hit
+2026-12-22,call,401910170,Duncan Robinson 25+ points + rebounds + assists,"{""player_id"": ""3157465"", ""stat"": ""pra"", ""line"": 25}",0.277,3.62,hit
+2026-12-22,call,401910170,Ausar Thompson 15+ points,"{""player_id"": ""4684742"", ""stat"": ""pts"", ""line"": 15}",0.365,2.74,miss
+2026-12-22,call,401910169,AJ Dybantsa 10+ rebounds,"{""player_id"": ""5142718"", ""stat"": ""reb"", ""line"": 10}",0.318,3.15,miss
+2026-12-22,call,401910169,Collin Murray-Boyles 10+ rebounds,"{""player_id"": ""5093267"", ""stat"": ""reb"", ""line"": 10}",0.135,7.43,hit
+2026-12-22,call,401910169,Kyshawn George 3+ blocks,"{""player_id"": ""5174563"", ""stat"": ""blk"", ""line"": 3}",0.202,4.96,miss
+2026-12-22,call,401910169,AJ Dybantsa 6+ assists,"{""player_id"": ""5142718"", ""stat"": ""ast"", ""line"": 6}",0.206,4.85,miss
+2026-12-22,call,401910169,Jamison Battle 10+ rebounds,"{""player_id"": ""4431893"", ""stat"": ""reb"", ""line"": 10}",0.068,14.77,miss
+2026-12-22,call,401910169,Will Riley 15+ points,"{""player_id"": ""5144126"", ""stat"": ""pts"", ""line"": 15}",0.093,10.8,miss
+2026-12-22,call,401910170,Duncan Robinson 6+ assists,"{""player_id"": ""3157465"", ""stat"": ""ast"", ""line"": 6}",0.092,10.88,miss
+2026-12-22,call,401910169,Jakob Poeltl 20+ points,"{""player_id"": ""3134908"", ""stat"": ""pts"", ""line"": 20}",0.146,6.85,void
+2026-12-22,call,401910169,Anthony Davis 5+ blocks,"{""player_id"": ""6583"", ""stat"": ""blk"", ""line"": 5}",0.091,10.97,miss
+2026-12-22,call,401910169,RJ Barrett 10+ rebounds,"{""player_id"": ""4395625"", ""stat"": ""reb"", ""line"": 10}",0.161,6.19,miss
+2026-12-22,call,401910170,Ausar Thompson 35+ points + rebounds + assists,"{""player_id"": ""4684742"", ""stat"": ""pra"", ""line"": 35}",0.183,5.46,miss
+2026-12-22,call,401910170,Jared McCain 3+ threes,"{""player_id"": ""4683778"", ""stat"": ""fg3m"", ""line"": 3}",0.454,2.2,miss
+2026-12-22,call,401910169,Anthony Davis 3+ steals,"{""player_id"": ""6583"", ""stat"": ""stl"", ""line"": 3}",0.167,5.97,miss
+2026-12-22,call,401910169,Anthony Davis 4+ blocks,"{""player_id"": ""6583"", ""stat"": ""blk"", ""line"": 4}",0.167,5.98,miss
+2026-12-22,call,401910169,Collin Murray-Boyles 5+ blocks,"{""player_id"": ""5093267"", ""stat"": ""blk"", ""line"": 5}",0.089,11.2,miss
+2026-12-22,call,401910169,Immanuel Quickley 12+ assists,"{""player_id"": ""4395724"", ""stat"": ""ast"", ""line"": 12}",0.135,7.42,miss
+2026-12-22,call,401910170,Kenrich Williams 30+ points + rebounds + assists,"{""player_id"": ""3133626"", ""stat"": ""pra"", ""line"": 30}",0.084,11.88,miss
+2026-12-22,call,401910170,Daniss Jenkins 30+ points + rebounds + assists,"{""player_id"": ""5107199"", ""stat"": ""pra"", ""line"": 30}",0.338,2.96,hit
+2026-12-22,call,401910170,Isaiah Hartenstein 15+ points,"{""player_id"": ""4222252"", ""stat"": ""pts"", ""line"": 15}",0.147,6.82,hit
+2026-12-22,call,401910169,Alex Sarr 2+ threes,"{""player_id"": ""5160992"", ""stat"": ""fg3m"", ""line"": 2}",0.411,2.44,hit
+2026-12-22,call,401910170,Shai Gilgeous-Alexander 40+ points,"{""player_id"": ""4278073"", ""stat"": ""pts"", ""line"": 40}",0.186,5.36,miss
+2026-12-22,call,401910170,John Collins 25+ points + rebounds + assists,"{""player_id"": ""3908845"", ""stat"": ""pra"", ""line"": 25}",0.328,3.05,miss
+2026-12-22,call,401910170,Shai Gilgeous-Alexander 45+ points + rebounds + assists,"{""player_id"": ""4278073"", ""stat"": ""pra"", ""line"": 45}",0.344,2.91,miss
+2026-12-22,call,401910169,Jamison Battle 4+ threes,"{""player_id"": ""4431893"", ""stat"": ""fg3m"", ""line"": 4}",0.222,4.5,miss
+2026-12-22,call,401910169,Anthony Davis 25+ points,"{""player_id"": ""6583"", ""stat"": ""pts"", ""line"": 25}",0.429,2.33,miss
+2026-12-22,call,401910169,RJ Barrett 35+ points + rebounds + assists,"{""player_id"": ""4395625"", ""stat"": ""pra"", ""line"": 35}",0.365,2.74,miss
+2026-12-22,call,401910169,Kyshawn George 4+ blocks,"{""player_id"": ""5174563"", ""stat"": ""blk"", ""line"": 4}",0.098,10.19,miss
+2026-12-22,upset,401910170,OKC to beat DET,"{""side"": ""home""}",0.462,2.16,miss
+2026-12-22,upset,401910169,WSH to beat TOR,"{""side"": ""home""}",0.391,2.56,hit
+2026-12-22,multi,401910170,Jared McCain 25+ points + rebounds + assists + Ausar Thompson 30+ points + rebounds + assists + Isaiah Hartenstein 25+ points + rebounds + assists,"[{""text"": ""Jared McCain 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4683778"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Ausar Thompson 30+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684742"", ""stat"": ""pra"", ""line"": 30}, {""text"": ""Isaiah Hartenstein 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4222252"", ""stat"": ""pra"", ""line"": 25}]",0.429,2.33,miss
+2026-12-22,multi,401910170,Aday Mara 25+ points + rebounds + assists + Ausar Thompson 30+ points + rebounds + assists + Isaiah Hartenstein 25+ points + rebounds + assists,"[{""text"": ""Aday Mara 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5174983"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Ausar Thompson 30+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684742"", ""stat"": ""pra"", ""line"": 30}, {""text"": ""Isaiah Hartenstein 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4222252"", ""stat"": ""pra"", ""line"": 25}]",0.429,2.33,hit
+2026-12-22,multi,401910169,Collin Murray-Boyles 25+ points + rebounds + assists + Jamal Shead 20+ points + rebounds + assists + Anthony Davis 40+ points + rebounds + assists,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Jamal Shead 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4432241"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Anthony Davis 40+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""6583"", ""stat"": ""pra"", ""line"": 40}]",0.425,2.35,miss
+2026-12-22,multi,401910169,Collin Murray-Boyles 25+ points + rebounds + assists + Jamal Shead 20+ points + rebounds + assists + Alex Sarr 20+ points + rebounds + assists,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Jamal Shead 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4432241"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Alex Sarr 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5160992"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,miss
+2026-12-22,multi,401910169,Collin Murray-Boyles 25+ points + rebounds + assists + Ja'Kobe Walter 20+ points + rebounds + assists + Anthony Davis 40+ points + rebounds + assists,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Ja'Kobe Walter 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684272"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Anthony Davis 40+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""6583"", ""stat"": ""pra"", ""line"": 40}]",0.425,2.35,miss
+2026-12-22,multi,401910169,Collin Murray-Boyles 25+ points + rebounds + assists + Ja'Kobe Walter 20+ points + rebounds + assists + Alex Sarr 20+ points + rebounds + assists,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Ja'Kobe Walter 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684272"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Alex Sarr 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5160992"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,miss
+2026-12-22,multi,401910169,Collin Murray-Boyles 25+ points + rebounds + assists + Anthony Davis 40+ points + rebounds + assists + Alex Sarr 20+ points + rebounds + assists,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Anthony Davis 40+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""6583"", ""stat"": ""pra"", ""line"": 40}, {""text"": ""Alex Sarr 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5160992"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,miss
+2026-12-22,multi,401910170,Jared McCain 25+ points + rebounds + assists + Aday Mara 25+ points + rebounds + assists + Ausar Thompson 30+ points + rebounds + assists,"[{""text"": ""Jared McCain 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4683778"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Aday Mara 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5174983"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Ausar Thompson 30+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684742"", ""stat"": ""pra"", ""line"": 30}]",0.425,2.35,miss
+2026-12-22,multi,401910170,Jared McCain 25+ points + rebounds + assists + Aday Mara 25+ points + rebounds + assists + Kevin Huerter 20+ points + rebounds + assists,"[{""text"": ""Jared McCain 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4683778"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Aday Mara 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5174983"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Kevin Huerter 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4066372"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,miss
+2026-12-22,multi,401910170,Jared McCain 25+ points + rebounds + assists + Ausar Thompson 30+ points + rebounds + assists + Kevin Huerter 20+ points + rebounds + assists,"[{""text"": ""Jared McCain 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4683778"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Ausar Thompson 30+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684742"", ""stat"": ""pra"", ""line"": 30}, {""text"": ""Kevin Huerter 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4066372"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,miss
+2026-12-22,multi,401910169,Collin Murray-Boyles 25+ points + rebounds + assists + Jamal Shead 20+ points + rebounds + assists + Ja'Kobe Walter 20+ points + rebounds + assists,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Jamal Shead 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4432241"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Ja'Kobe Walter 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4684272"", ""stat"": ""pra"", ""line"": 20}]",0.423,2.37,miss
+2026-12-22,multi,401910170,Jared McCain 25+ points + rebounds + assists + Aday Mara 25+ points + rebounds + assists + Isaiah Hartenstein 25+ points + rebounds + assists,"[{""text"": ""Jared McCain 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4683778"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Aday Mara 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5174983"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Isaiah Hartenstein 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4222252"", ""stat"": ""pra"", ""line"": 25}]",0.423,2.37,miss
+2026-12-22,call,401910171,Gary Payton II 10+ points,"{""player_id"": ""3134903"", ""stat"": ""pts"", ""line"": 10}",0.429,2.33,miss
+2026-12-22,call,401910171,Gary Payton II 20+ points + rebounds + assists,"{""player_id"": ""3134903"", ""stat"": ""pra"", ""line"": 20}",0.301,3.33,miss
+2026-12-22,call,401910171,Daniel Gafford 15+ points,"{""player_id"": ""4278049"", ""stat"": ""pts"", ""line"": 15}",0.429,2.33,miss
+2026-12-22,call,401910171,Santi Aldama 10+ points,"{""player_id"": ""4593125"", ""stat"": ""pts"", ""line"": 10}",0.429,2.33,miss
+2026-12-22,call,401910171,Gary Payton II 4+ assists,"{""player_id"": ""3134903"", ""stat"": ""ast"", ""line"": 4}",0.283,3.54,miss
+2026-12-22,call,401910171,Morez Johnson Jr. 8+ rebounds,"{""player_id"": ""4873153"", ""stat"": ""reb"", ""line"": 8}",0.384,2.6,hit
+2026-12-22,call,401910171,Santi Aldama 20+ points + rebounds + assists,"{""player_id"": ""4593125"", ""stat"": ""pra"", ""line"": 20}",0.313,3.19,miss
+2026-12-22,call,401910171,Cooper Flagg 10+ assists,"{""player_id"": ""5041939"", ""stat"": ""ast"", ""line"": 10}",0.461,2.17,miss
+2026-12-22,call,401910171,Morez Johnson Jr. 10+ points,"{""player_id"": ""4873153"", ""stat"": ""pts"", ""line"": 10}",0.429,2.33,hit
+2026-12-22,call,401910171,Will Richard 4+ rebounds,"{""player_id"": ""4897262"", ""stat"": ""reb"", ""line"": 4}",0.426,2.34,miss
+2026-12-22,call,401910171,Gui Santos 4+ assists,"{""player_id"": ""4997536"", ""stat"": ""ast"", ""line"": 4}",0.415,2.41,miss
+2026-12-22,call,401910171,Zaccharie Risacher 15+ points,"{""player_id"": ""5211175"", ""stat"": ""pts"", ""line"": 15}",0.316,3.17,hit
+2026-12-22,call,401910171,Brandon Williams 2+ threes,"{""player_id"": ""4397040"", ""stat"": ""fg3m"", ""line"": 2}",0.392,2.55,miss
+2026-12-22,call,401910171,Brandon Williams 15+ points,"{""player_id"": ""4397040"", ""stat"": ""pts"", ""line"": 15}",0.365,2.74,miss
+2026-12-22,call,401910171,Cooper Flagg 35+ points,"{""player_id"": ""5041939"", ""stat"": ""pts"", ""line"": 35}",0.365,2.74,miss
+2026-12-22,call,401910171,Cooper Flagg 55+ points + rebounds + assists,"{""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 55}",0.279,3.59,miss
+2026-12-22,call,401910171,Gary Payton II 6+ rebounds,"{""player_id"": ""3134903"", ""stat"": ""reb"", ""line"": 6}",0.248,4.04,miss
+2026-12-22,call,401910171,Santi Aldama 15+ points,"{""player_id"": ""4593125"", ""stat"": ""pts"", ""line"": 15}",0.199,5.02,miss
+2026-12-22,call,401910171,Caleb Martin 10+ points,"{""player_id"": ""3138160"", ""stat"": ""pts"", ""line"": 10}",0.376,2.66,hit
+2026-12-22,call,401910171,Caleb Martin 20+ points + rebounds + assists,"{""player_id"": ""3138160"", ""stat"": ""pra"", ""line"": 20}",0.296,3.38,hit
+2026-12-22,call,401910171,Charles Bassey 4+ assists,"{""player_id"": ""4397886"", ""stat"": ""ast"", ""line"": 4}",0.203,4.91,miss
+2026-12-22,call,401910171,Santi Aldama 4+ assists,"{""player_id"": ""4593125"", ""stat"": ""ast"", ""line"": 4}",0.213,4.69,miss
+2026-12-22,call,401910171,Charles Bassey 25+ points + rebounds + assists,"{""player_id"": ""4397886"", ""stat"": ""pra"", ""line"": 25}",0.325,3.08,hit
+2026-12-22,call,401910171,Gary Payton II 15+ points,"{""player_id"": ""3134903"", ""stat"": ""pts"", ""line"": 15}",0.152,6.6,miss
+2026-12-22,call,401910171,Caleb Martin 2+ threes,"{""player_id"": ""3138160"", ""stat"": ""fg3m"", ""line"": 2}",0.455,2.2,hit
+2026-12-22,call,401910171,Santi Aldama 6+ rebounds,"{""player_id"": ""4593125"", ""stat"": ""reb"", ""line"": 6}",0.299,3.34,miss
+2026-12-22,call,401910171,Morez Johnson Jr. 25+ points + rebounds + assists,"{""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 25}",0.184,5.45,hit
+2026-12-22,call,401910171,Morez Johnson Jr. 2+ blocks,"{""player_id"": ""4873153"", ""stat"": ""blk"", ""line"": 2}",0.216,4.64,miss
+2026-12-22,call,401910171,Brandon Williams 3+ threes,"{""player_id"": ""4397040"", ""stat"": ""fg3m"", ""line"": 3}",0.18,5.56,miss
+2026-12-22,call,401910171,Daniel Gafford 20+ points,"{""player_id"": ""4278049"", ""stat"": ""pts"", ""line"": 20}",0.199,5.02,miss
+2026-12-22,call,401910171,Morez Johnson Jr. 10+ rebounds,"{""player_id"": ""4873153"", ""stat"": ""reb"", ""line"": 10}",0.179,5.59,hit
+2026-12-22,call,401910171,Daniel Gafford 30+ points + rebounds + assists,"{""player_id"": ""4278049"", ""stat"": ""pra"", ""line"": 30}",0.214,4.68,hit
+2026-12-22,call,401910171,Santi Aldama 25+ points + rebounds + assists,"{""player_id"": ""4593125"", ""stat"": ""pra"", ""line"": 25}",0.149,6.73,miss
+2026-12-22,call,401910171,Gui Santos 15+ points,"{""player_id"": ""4997536"", ""stat"": ""pts"", ""line"": 15}",0.29,3.45,hit
+2026-12-22,call,401910171,Yaxel Lendeborg 6+ assists,"{""player_id"": ""5175737"", ""stat"": ""ast"", ""line"": 6}",0.379,2.64,hit
+2026-12-22,call,401910171,Cooper Flagg 40+ points,"{""player_id"": ""5041939"", ""stat"": ""pts"", ""line"": 40}",0.203,4.92,miss
+2026-12-22,call,401910171,Will Richard 6+ rebounds,"{""player_id"": ""4897262"", ""stat"": ""reb"", ""line"": 6}",0.176,5.68,miss
+2026-12-22,call,401910171,Charles Bassey 15+ points,"{""player_id"": ""4397886"", ""stat"": ""pts"", ""line"": 15}",0.278,3.6,miss
+2026-12-22,call,401910171,Caleb Martin 3+ threes,"{""player_id"": ""3138160"", ""stat"": ""fg3m"", ""line"": 3}",0.229,4.37,hit
+2026-12-22,call,401910171,Morez Johnson Jr. 4+ assists,"{""player_id"": ""4873153"", ""stat"": ""ast"", ""line"": 4}",0.2,4.99,miss
+2026-12-22,call,401910171,Will Richard 20+ points + rebounds + assists,"{""player_id"": ""4897262"", ""stat"": ""pra"", ""line"": 20}",0.153,6.55,miss
+2026-12-22,call,401910171,Will Richard 10+ points,"{""player_id"": ""4897262"", ""stat"": ""pts"", ""line"": 10}",0.288,3.47,hit
+2026-12-22,call,401910171,Brandon Williams 20+ points,"{""player_id"": ""4397040"", ""stat"": ""pts"", ""line"": 20}",0.141,7.12,miss
+2026-12-22,call,401910171,Charles Bassey 2+ steals,"{""player_id"": ""4397886"", ""stat"": ""stl"", ""line"": 2}",0.242,4.14,miss
+2026-12-22,call,401910171,Gui Santos 6+ assists,"{""player_id"": ""4997536"", ""stat"": ""ast"", ""line"": 6}",0.151,6.61,miss
+2026-12-22,call,401910171,Charles Bassey 10+ rebounds,"{""player_id"": ""4397886"", ""stat"": ""reb"", ""line"": 10}",0.318,3.15,hit
+2026-12-22,call,401910171,Gui Santos 25+ points + rebounds + assists,"{""player_id"": ""4997536"", ""stat"": ""pra"", ""line"": 25}",0.19,5.27,miss
+2026-12-22,call,401910171,Caleb Martin 3+ steals,"{""player_id"": ""3138160"", ""stat"": ""stl"", ""line"": 3}",0.233,4.3,miss
+2026-12-22,call,401910171,Zaccharie Risacher 25+ points + rebounds + assists,"{""player_id"": ""5211175"", ""stat"": ""pra"", ""line"": 25}",0.176,5.69,miss
+2026-12-22,call,401910171,Morez Johnson Jr. 2+ steals,"{""player_id"": ""4873153"", ""stat"": ""stl"", ""line"": 2}",0.261,3.83,miss
+2026-12-22,call,401910171,Brandon Williams 4+ assists,"{""player_id"": ""4397040"", ""stat"": ""ast"", ""line"": 4}",0.313,3.19,miss
+2026-12-22,call,401910171,Will Richard 2+ threes,"{""player_id"": ""4897262"", ""stat"": ""fg3m"", ""line"": 2}",0.379,2.64,miss
+2026-12-22,call,401910171,Daniel Gafford 8+ rebounds,"{""player_id"": ""4278049"", ""stat"": ""reb"", ""line"": 8}",0.426,2.35,hit
+2026-12-22,call,401910171,Cooper Flagg 3+ steals,"{""player_id"": ""5041939"", ""stat"": ""stl"", ""line"": 3}",0.372,2.69,miss
+2026-12-22,call,401910171,Daniel Gafford 2+ threes,"{""player_id"": ""4278049"", ""stat"": ""fg3m"", ""line"": 2}",0.114,8.74,miss
+2026-12-22,call,401910171,Cooper Flagg 4+ steals,"{""player_id"": ""5041939"", ""stat"": ""stl"", ""line"": 4}",0.219,4.57,miss
+2026-12-22,call,401910171,Naji Marshall 3+ steals,"{""player_id"": ""4278594"", ""stat"": ""stl"", ""line"": 3}",0.251,3.99,miss
+2026-12-22,call,401910171,Caleb Martin 15+ points,"{""player_id"": ""3138160"", ""stat"": ""pts"", ""line"": 15}",0.134,7.46,hit
+2026-12-22,call,401910171,Brandin Podziemski 30+ points + rebounds + assists,"{""player_id"": ""4709138"", ""stat"": ""pra"", ""line"": 30}",0.36,2.78,hit
+2026-12-22,call,401910171,Daniel Gafford 10+ rebounds,"{""player_id"": ""4278049"", ""stat"": ""reb"", ""line"": 10}",0.248,4.04,hit
+2026-12-22,call,401910171,Daniel Gafford 25+ points,"{""player_id"": ""4278049"", ""stat"": ""pts"", ""line"": 25}",0.087,11.47,miss
+2026-12-22,call,401910171,Gary Payton II 2+ threes,"{""player_id"": ""3134903"", ""stat"": ""fg3m"", ""line"": 2}",0.18,5.56,miss
+2026-12-22,call,401910171,Will Richard 3+ threes,"{""player_id"": ""4897262"", ""stat"": ""fg3m"", ""line"": 3}",0.18,5.56,miss
+2026-12-22,call,401910171,Gui Santos 2+ threes,"{""player_id"": ""4997536"", ""stat"": ""fg3m"", ""line"": 2}",0.381,2.62,hit
+2026-12-22,call,401910171,Naji Marshall 4+ rebounds,"{""player_id"": ""4278594"", ""stat"": ""reb"", ""line"": 4}",0.318,3.15,miss
+2026-12-22,call,401910171,Brandin Podziemski 20+ points,"{""player_id"": ""4709138"", ""stat"": ""pts"", ""line"": 20}",0.366,2.73,hit
+2026-12-22,call,401910171,Santi Aldama 2+ steals,"{""player_id"": ""4593125"", ""stat"": ""stl"", ""line"": 2}",0.178,5.62,miss
+2026-12-22,call,401910171,Charles Bassey 12+ rebounds,"{""player_id"": ""4397886"", ""stat"": ""reb"", ""line"": 12}",0.168,5.96,hit
+2026-12-22,call,401910171,Morez Johnson Jr. 3+ blocks,"{""player_id"": ""4873153"", ""stat"": ""blk"", ""line"": 3}",0.096,10.37,miss
+2026-12-22,call,401910171,Gui Santos 3+ threes,"{""player_id"": ""4997536"", ""stat"": ""fg3m"", ""line"": 3}",0.179,5.58,hit
+2026-12-22,call,401910171,Caleb Martin 4+ threes,"{""player_id"": ""3138160"", ""stat"": ""fg3m"", ""line"": 4}",0.094,10.66,hit
+2026-12-22,call,401910171,Daniel Gafford 2+ steals,"{""player_id"": ""4278049"", ""stat"": ""stl"", ""line"": 2}",0.302,3.31,miss
+2026-12-22,call,401910171,Caleb Martin 6+ rebounds,"{""player_id"": ""3138160"", ""stat"": ""reb"", ""line"": 6}",0.211,4.73,miss
+2026-12-22,call,401910171,Yaxel Lendeborg 8+ assists,"{""player_id"": ""5175737"", ""stat"": ""ast"", ""line"": 8}",0.139,7.21,miss
+2026-12-22,call,401910171,Will Richard 15+ points,"{""player_id"": ""4897262"", ""stat"": ""pts"", ""line"": 15}",0.091,11.05,hit
+2026-12-22,call,401910171,Gary Payton II 2+ steals,"{""player_id"": ""3134903"", ""stat"": ""stl"", ""line"": 2}",0.275,3.63,hit
+2026-12-22,call,401910171,Santi Aldama 2+ threes,"{""player_id"": ""4593125"", ""stat"": ""fg3m"", ""line"": 2}",0.311,3.22,miss
+2026-12-22,call,401910171,Brandon Williams 4+ rebounds,"{""player_id"": ""4397040"", ""stat"": ""reb"", ""line"": 4}",0.258,3.87,miss
+2026-12-22,call,401910171,Caleb Martin 4+ steals,"{""player_id"": ""3138160"", ""stat"": ""stl"", ""line"": 4}",0.078,12.76,miss
+2026-12-22,call,401910171,Charles Bassey 3+ steals,"{""player_id"": ""4397886"", ""stat"": ""stl"", ""line"": 3}",0.074,13.56,miss
+2026-12-22,call,401910171,Yaxel Lendeborg 25+ points,"{""player_id"": ""5175737"", ""stat"": ""pts"", ""line"": 25}",0.248,4.03,miss
+2026-12-22,call,401910171,Brandin Podziemski 25+ points,"{""player_id"": ""4709138"", ""stat"": ""pts"", ""line"": 25}",0.17,5.88,hit
+2026-12-22,call,401910171,Cooper Flagg 10+ rebounds,"{""player_id"": ""5041939"", ""stat"": ""reb"", ""line"": 10}",0.204,4.9,miss
+2026-12-22,call,401910171,Zaccharie Risacher 2+ threes,"{""player_id"": ""5211175"", ""stat"": ""fg3m"", ""line"": 2}",0.364,2.74,hit
+2026-12-22,call,401910171,Brandin Podziemski 6+ assists,"{""player_id"": ""4709138"", ""stat"": ""ast"", ""line"": 6}",0.247,4.05,hit
+2026-12-22,call,401910171,Will Richard 4+ threes,"{""player_id"": ""4897262"", ""stat"": ""fg3m"", ""line"": 4}",0.074,13.55,miss
+2026-12-22,call,401910171,Santi Aldama 30+ points + rebounds + assists,"{""player_id"": ""4593125"", ""stat"": ""pra"", ""line"": 30}",0.051,19.54,miss
+2026-12-22,call,401910171,Brandin Podziemski 35+ points + rebounds + assists,"{""player_id"": ""4709138"", ""stat"": ""pra"", ""line"": 35}",0.183,5.45,hit
+2026-12-22,call,401910171,Daniel Gafford 3+ steals,"{""player_id"": ""4278049"", ""stat"": ""stl"", ""line"": 3}",0.139,7.21,miss
+2026-12-22,call,401910171,Daniel Gafford 4+ steals,"{""player_id"": ""4278049"", ""stat"": ""stl"", ""line"": 4}",0.065,15.38,miss
+2026-12-22,call,401910171,Brandin Podziemski 6+ rebounds,"{""player_id"": ""4709138"", ""stat"": ""reb"", ""line"": 6}",0.384,2.6,miss
+2026-12-22,call,401910171,Cooper Flagg 8+ rebounds,"{""player_id"": ""5041939"", ""stat"": ""reb"", ""line"": 8}",0.404,2.48,hit
+2026-12-22,call,401910171,Cooper Flagg 5+ steals,"{""player_id"": ""5041939"", ""stat"": ""stl"", ""line"": 5}",0.085,11.7,miss
+2026-12-22,call,401910171,Naji Marshall 15+ points,"{""player_id"": ""4278594"", ""stat"": ""pts"", ""line"": 15}",0.231,4.33,miss
+2026-12-22,call,401910171,Will Richard 2+ steals,"{""player_id"": ""4897262"", ""stat"": ""stl"", ""line"": 2}",0.202,4.94,miss
+2026-12-22,call,401910171,Gui Santos 4+ threes,"{""player_id"": ""4997536"", ""stat"": ""fg3m"", ""line"": 4}",0.064,15.6,hit
+2026-12-22,call,401910171,Daniel Gafford 4+ assists,"{""player_id"": ""4278049"", ""stat"": ""ast"", ""line"": 4}",0.176,5.68,hit
+2026-12-22,call,401910171,Naji Marshall 25+ points + rebounds + assists,"{""player_id"": ""4278594"", ""stat"": ""pra"", ""line"": 25}",0.146,6.83,miss
+2026-12-22,call,401910171,Cooper Flagg 2+ blocks,"{""player_id"": ""5041939"", ""stat"": ""blk"", ""line"": 2}",0.256,3.9,hit
+2026-12-22,call,401910171,Naji Marshall 4+ steals,"{""player_id"": ""4278594"", ""stat"": ""stl"", ""line"": 4}",0.096,10.37,miss
+2026-12-22,call,401910171,Zaccharie Risacher 2+ steals,"{""player_id"": ""5211175"", ""stat"": ""stl"", ""line"": 2}",0.254,3.94,miss
+2026-12-22,call,401910171,Brandin Podziemski 8+ rebounds,"{""player_id"": ""4709138"", ""stat"": ""reb"", ""line"": 8}",0.176,5.69,miss
+2026-12-22,call,401910171,Caleb Martin 2+ blocks,"{""player_id"": ""3138160"", ""stat"": ""blk"", ""line"": 2}",0.055,18.2,miss
+2026-12-22,call,401910171,Santi Aldama 3+ threes,"{""player_id"": ""4593125"", ""stat"": ""fg3m"", ""line"": 3}",0.123,8.1,miss
+2026-12-22,call,401910171,Gary Payton II 3+ steals,"{""player_id"": ""3134903"", ""stat"": ""stl"", ""line"": 3}",0.081,12.36,miss
+2026-12-22,call,401910171,Cooper Flagg 3+ blocks,"{""player_id"": ""5041939"", ""stat"": ""blk"", ""line"": 3}",0.098,10.19,miss
+2026-12-22,call,401910171,Caleb Martin 8+ rebounds,"{""player_id"": ""3138160"", ""stat"": ""reb"", ""line"": 8}",0.068,14.81,miss
+2026-12-22,call,401910171,Brandin Podziemski 2+ steals,"{""player_id"": ""4709138"", ""stat"": ""stl"", ""line"": 2}",0.302,3.31,miss
+2026-12-22,upset,401910171,GS to beat DAL,"{""side"": ""home""}",0.37,2.7,miss
+2026-12-22,multi,401910171,Morez Johnson Jr. 20+ points + rebounds + assists + Cooper Flagg 50+ points + rebounds + assists + Gui Santos 20+ points + rebounds + assists,"[{""text"": ""Morez Johnson Jr. 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Cooper Flagg 50+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 50}, {""text"": ""Gui Santos 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4997536"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,miss
+2026-12-22,multi,401910171,Morez Johnson Jr. 20+ points + rebounds + assists + Daniel Gafford 25+ points + rebounds + assists + Gui Santos 20+ points + rebounds + assists,"[{""text"": ""Morez Johnson Jr. 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Daniel Gafford 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4278049"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Gui Santos 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4997536"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,hit
+2026-12-22,multi,401910171,Cooper Flagg 50+ points + rebounds + assists + Daniel Gafford 25+ points + rebounds + assists + Gui Santos 20+ points + rebounds + assists,"[{""text"": ""Cooper Flagg 50+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 50}, {""text"": ""Daniel Gafford 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4278049"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Gui Santos 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4997536"", ""stat"": ""pra"", ""line"": 20}]",0.425,2.35,miss
+2026-12-22,multi,401910171,Morez Johnson Jr. 20+ points + rebounds + assists + Cooper Flagg 50+ points + rebounds + assists + Daniel Gafford 25+ points + rebounds + assists,"[{""text"": ""Morez Johnson Jr. 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Cooper Flagg 50+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 50}, {""text"": ""Daniel Gafford 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4278049"", ""stat"": ""pra"", ""line"": 25}]",0.423,2.37,miss
+2026-12-22,multi,401910171,Morez Johnson Jr. 20+ points + rebounds + assists + Cooper Flagg 50+ points + rebounds + assists + Gary Payton II 4+ rebounds,"[{""text"": ""Morez Johnson Jr. 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Cooper Flagg 50+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 50}, {""text"": ""Gary Payton II 4+ rebounds"", ""p"": 0.643, ""kind"": ""player"", ""player_id"": ""3134903"", ""stat"": ""reb"", ""line"": 4}]",0.363,2.75,miss
+2026-12-22,multi,401910171,Morez Johnson Jr. 20+ points + rebounds + assists + Daniel Gafford 25+ points + rebounds + assists + Gary Payton II 4+ rebounds,"[{""text"": ""Morez Johnson Jr. 20+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Daniel Gafford 25+ points + rebounds + assists"", ""p"": 0.75, ""kind"": ""player"", ""player_id"": ""4278049"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Gary Payton II 4+ rebounds"", ""p"": 0.643, ""kind"": ""player"", ""player_id"": ""3134903"", ""stat"": ""reb"", ""line"": 4}]",0.363,2.75,miss
+2026-12-23,call,401910182,Nikola Topic 10+ points,"{""player_id"": ""5159925"", ""stat"": ""pts"", ""line"": 10}",0.429,2.33,
+2026-12-23,call,401910172,Onyeka Okongwu 20+ points,"{""player_id"": ""4431680"", ""stat"": ""pts"", ""line"": 20}",0.478,2.09,
+2026-12-23,call,401910186,Gary Payton II 10+ points,"{""player_id"": ""3134903"", ""stat"": ""pts"", ""line"": 10}",0.416,2.4,
+2026-12-23,call,401910173,Nikola Vucevic 8+ rebounds,"{""player_id"": ""6478"", ""stat"": ""reb"", ""line"": 8}",0.404,2.48,
+2026-12-23,call,401910175,Jayson Kent 10+ points,"{""player_id"": ""4703889"", ""stat"": ""pts"", ""line"": 10}",0.388,2.58,
+2026-12-23,call,401910173,Jalen Suggs 25+ points,"{""player_id"": ""4432165"", ""stat"": ""pts"", ""line"": 25}",0.292,3.42,
+2026-12-23,call,401910175,Jayson Kent 4+ rebounds,"{""player_id"": ""4703889"", ""stat"": ""reb"", ""line"": 4}",0.444,2.25,
+2026-12-23,call,401910185,Cooper Flagg 35+ points,"{""player_id"": ""5041939"", ""stat"": ""pts"", ""line"": 35}",0.465,2.15,
+2026-12-23,call,401910181,LaMelo Ball 30+ points,"{""player_id"": ""4432816"", ""stat"": ""pts"", ""line"": 30}",0.327,3.06,
+2026-12-23,call,401910185,Morez Johnson Jr. 25+ points + rebounds + assists,"{""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 25}",0.334,2.99,
+2026-12-23,call,401910172,Kingston Flemings 15+ points,"{""player_id"": ""5149077"", ""stat"": ""pts"", ""line"": 15}",0.366,2.73,
+2026-12-23,call,401910172,Corey Kispert 15+ points,"{""player_id"": ""4280151"", ""stat"": ""pts"", ""line"": 15}",0.36,2.78,
+2026-12-23,call,401910185,Morez Johnson Jr. 10+ rebounds,"{""player_id"": ""4873153"", ""stat"": ""reb"", ""line"": 10}",0.336,2.98,
+2026-12-23,call,401910180,Collin Murray-Boyles 30+ points + rebounds + assists,"{""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 30}",0.33,3.03,
+2026-12-23,call,401910180,Immanuel Quickley 25+ points,"{""player_id"": ""4395724"", ""stat"": ""pts"", ""line"": 25}",0.404,2.48,
+2026-12-23,call,401910174,Will Riley 10+ points,"{""player_id"": ""5144126"", ""stat"": ""pts"", ""line"": 10}",0.367,2.73,
+2026-12-23,call,401910181,LaMelo Ball 45+ points + rebounds + assists,"{""player_id"": ""4432816"", ""stat"": ""pra"", ""line"": 45}",0.278,3.6,
+2026-12-23,call,401910182,Nique Clifford 10+ points,"{""player_id"": ""4702384"", ""stat"": ""pts"", ""line"": 10}",0.327,3.06,
+2026-12-23,call,401910185,Santi Aldama 20+ points + rebounds + assists,"{""player_id"": ""4593125"", ""stat"": ""pra"", ""line"": 20}",0.34,2.94,
+2026-12-23,call,401910180,Collin Murray-Boyles 20+ points,"{""player_id"": ""5093267"", ""stat"": ""pts"", ""line"": 20}",0.297,3.37,
+2026-12-23,call,401910185,Caleb Martin 20+ points + rebounds + assists,"{""player_id"": ""3138160"", ""stat"": ""pra"", ""line"": 20}",0.379,2.64,
+2026-12-23,call,401910182,Bennett Stirtz 15+ points,"{""player_id"": ""5241364"", ""stat"": ""pts"", ""line"": 15}",0.327,3.06,
+2026-12-23,call,401910176,Mikel Brown Jr. 20+ points,"{""player_id"": ""5101761"", ""stat"": ""pts"", ""line"": 20}",0.449,2.23,
+2026-12-23,call,401910182,Kenrich Williams 15+ points,"{""player_id"": ""3133626"", ""stat"": ""pts"", ""line"": 15}",0.327,3.06,
+2026-12-23,call,401910186,Will Richard 10+ points,"{""player_id"": ""4897262"", ""stat"": ""pts"", ""line"": 10}",0.374,2.67,
+2026-12-23,call,401910181,Gary Trent Jr. 15+ points,"{""player_id"": ""4277843"", ""stat"": ""pts"", ""line"": 15}",0.305,3.28,
+2026-12-23,call,401910182,Bennett Stirtz 4+ assists,"{""player_id"": ""5241364"", ""stat"": ""ast"", ""line"": 4}",0.339,2.95,
+2026-12-23,call,401910186,Brandin Podziemski 6+ assists,"{""player_id"": ""4709138"", ""stat"": ""ast"", ""line"": 6}",0.447,2.24,
+2026-12-23,call,401910182,Nique Clifford 4+ rebounds,"{""player_id"": ""4702384"", ""stat"": ""reb"", ""line"": 4}",0.455,2.2,
+2026-12-23,call,401910181,Kel'el Ware 30+ points + rebounds + assists,"{""player_id"": ""5105623"", ""stat"": ""pra"", ""line"": 30}",0.44,2.27,
+2026-12-23,call,401910185,Morez Johnson Jr. 15+ points,"{""player_id"": ""4873153"", ""stat"": ""pts"", ""line"": 15}",0.267,3.75,
+2026-12-23,call,401910182,Jalen Green 6+ assists,"{""player_id"": ""4437244"", ""stat"": ""ast"", ""line"": 6}",0.339,2.95,
+2026-12-23,call,401910182,Aday Mara 4+ assists,"{""player_id"": ""5174983"", ""stat"": ""ast"", ""line"": 4}",0.38,2.63,
+2026-12-23,call,401910182,Jared McCain 25+ points,"{""player_id"": ""4683778"", ""stat"": ""pts"", ""line"": 25}",0.297,3.37,
+2026-12-23,call,401910182,Josh Dix 4+ rebounds,"{""player_id"": ""5105800"", ""stat"": ""reb"", ""line"": 4}",0.36,2.78,
+2026-12-23,call,401910172,Luguentz Dort 20+ points + rebounds + assists,"{""player_id"": ""4397020"", ""stat"": ""pra"", ""line"": 20}",0.364,2.75,
+2026-12-23,call,401910183,Jordan Goodwin 20+ points + rebounds + assists,"{""player_id"": ""4278402"", ""stat"": ""pra"", ""line"": 20}",0.37,2.71,
+2026-12-23,call,401910186,Gary Payton II 20+ points + rebounds + assists,"{""player_id"": ""3134903"", ""stat"": ""pra"", ""line"": 20}",0.233,4.29,
+2026-12-23,call,401910172,Corey Kispert 25+ points + rebounds + assists,"{""player_id"": ""4280151"", ""stat"": ""pra"", ""line"": 25}",0.233,4.29,
+2026-12-23,call,401910180,Jamison Battle 6+ rebounds,"{""player_id"": ""4431893"", ""stat"": ""reb"", ""line"": 6}",0.351,2.85,
+2026-12-23,call,401910174,Sam Merrill 4+ assists,"{""player_id"": ""4066757"", ""stat"": ""ast"", ""line"": 4}",0.338,2.96,
+2026-12-23,call,401910173,Nikola Vucevic 25+ points + rebounds + assists,"{""player_id"": ""6478"", ""stat"": ""pra"", ""line"": 25}",0.205,4.87,
+2026-12-23,call,401910180,Collin Murray-Boyles 8+ rebounds,"{""player_id"": ""5093267"", ""stat"": ""reb"", ""line"": 8}",0.389,2.57,
+2026-12-23,call,401910182,Aday Mara 35+ points + rebounds + assists,"{""player_id"": ""5174983"", ""stat"": ""pra"", ""line"": 35}",0.233,4.29,
+2026-12-23,call,401910172,Onyeka Okongwu 35+ points + rebounds + assists,"{""player_id"": ""4431680"", ""stat"": ""pra"", ""line"": 35}",0.276,3.62,
+2026-12-23,call,401910177,Nic Claxton 20+ points + rebounds + assists,"{""player_id"": ""4278067"", ""stat"": ""pra"", ""line"": 20}",0.37,2.71,
+2026-12-23,call,401910173,Ryan Kalkbrenner 8+ rebounds,"{""player_id"": ""4576060"", ""stat"": ""reb"", ""line"": 8}",0.336,2.98,
+2026-12-23,call,401910185,Daniel Gafford 30+ points + rebounds + assists,"{""player_id"": ""4278049"", ""stat"": ""pra"", ""line"": 30}",0.303,3.3,
+2026-12-23,call,401910181,Brayden Burries 30+ points + rebounds + assists,"{""player_id"": ""5082206"", ""stat"": ""pra"", ""line"": 30}",0.37,2.71,
+2026-12-23,call,401910173,Nikola Vucevic 10+ rebounds,"{""player_id"": ""6478"", ""stat"": ""reb"", ""line"": 10}",0.21,4.75,
+2026-12-23,call,401910173,Jalen Suggs 40+ points + rebounds + assists,"{""player_id"": ""4432165"", ""stat"": ""pra"", ""line"": 40}",0.198,5.04,
+2026-12-23,call,401910182,Aday Mara 20+ points,"{""player_id"": ""5174983"", ""stat"": ""pts"", ""line"": 20}",0.247,4.04,
+2026-12-23,call,401910181,Trey Lyles 20+ points + rebounds + assists,"{""player_id"": ""3136196"", ""stat"": ""pra"", ""line"": 20}",0.406,2.46,
+2026-12-23,call,401910182,Nikola Topic 4+ rebounds,"{""player_id"": ""5159925"", ""stat"": ""reb"", ""line"": 4}",0.254,3.94,
+2026-12-23,call,401910175,Baylor Scheierman 8+ rebounds,"{""player_id"": ""4593841"", ""stat"": ""reb"", ""line"": 8}",0.259,3.86,
+2026-12-23,call,401910172,Zuby Ejiofor 20+ points + rebounds + assists,"{""player_id"": ""5106262"", ""stat"": ""pra"", ""line"": 20}",0.261,3.83,
+2026-12-23,call,401910172,Kingston Flemings 30+ points + rebounds + assists,"{""player_id"": ""5149077"", ""stat"": ""pra"", ""line"": 30}",0.219,4.57,
+2026-12-23,call,401910180,Collin Murray-Boyles 4+ assists,"{""player_id"": ""5093267"", ""stat"": ""ast"", ""line"": 4}",0.339,2.95,
+2026-12-23,call,401910183,Devin Booker 35+ points,"{""player_id"": ""3136193"", ""stat"": ""pts"", ""line"": 35}",0.297,3.37,
+2026-12-23,call,401910182,Isaiah Hartenstein 14+ rebounds,"{""player_id"": ""4222252"", ""stat"": ""reb"", ""line"": 14}",0.406,2.46,
+2026-12-23,call,401910178,Mikal Bridges 20+ points,"{""player_id"": ""3147657"", ""stat"": ""pts"", ""line"": 20}",0.297,3.37,
+2026-12-23,call,401910185,Cooper Flagg 55+ points + rebounds + assists,"{""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 55}",0.303,3.3,
+2026-12-23,call,401910186,Darius Garland 10+ assists,"{""player_id"": ""4396907"", ""stat"": ""ast"", ""line"": 10}",0.339,2.95,
+2026-12-23,call,401910172,Corey Kispert 6+ rebounds,"{""player_id"": ""4280151"", ""stat"": ""reb"", ""line"": 6}",0.259,3.86,
+2026-12-23,call,401910186,Charles Bassey 15+ points,"{""player_id"": ""4397886"", ""stat"": ""pts"", ""line"": 15}",0.322,3.11,
+2026-12-23,call,401910172,Kingston Flemings 8+ assists,"{""player_id"": ""5149077"", ""stat"": ""ast"", ""line"": 8}",0.339,2.95,
+2026-12-23,call,401910174,Anthony Davis 14+ rebounds,"{""player_id"": ""6583"", ""stat"": ""reb"", ""line"": 14}",0.415,2.41,
+2026-12-23,call,401910181,Kel'el Ware 20+ points,"{""player_id"": ""5105623"", ""stat"": ""pts"", ""line"": 20}",0.297,3.37,
+2026-12-23,call,401910183,Miles Bridges 20+ points,"{""player_id"": ""4066383"", ""stat"": ""pts"", ""line"": 20}",0.344,2.91,
+2026-12-23,call,401910172,Luguentz Dort 15+ points,"{""player_id"": ""4397020"", ""stat"": ""pts"", ""line"": 15}",0.297,3.37,
+2026-12-23,call,401910181,Bones Hyland 4+ threes,"{""player_id"": ""4592492"", ""stat"": ""fg3m"", ""line"": 4}",0.444,2.25,
+2026-12-23,call,401910182,Isaiah Hartenstein 15+ points,"{""player_id"": ""4222252"", ""stat"": ""pts"", ""line"": 15}",0.245,4.08,
+2026-12-23,call,401910186,Gary Payton II 6+ rebounds,"{""player_id"": ""3134903"", ""stat"": ""reb"", ""line"": 6}",0.259,3.86,
+2026-12-23,call,401910181,Ousmane Dieng 6+ assists,"{""player_id"": ""4997526"", ""stat"": ""ast"", ""line"": 6}",0.338,2.96,
+2026-12-23,call,401910181,Bones Hyland 4+ rebounds,"{""player_id"": ""4592492"", ""stat"": ""reb"", ""line"": 4}",0.4,2.5,
+2026-12-23,call,401910186,Max Strus 10+ points,"{""player_id"": ""4065778"", ""stat"": ""pts"", ""line"": 10}",0.444,2.25,
+2026-12-23,call,401910181,Brayden Burries 20+ points,"{""player_id"": ""5082206"", ""stat"": ""pts"", ""line"": 20}",0.327,3.06,
+2026-12-23,call,401910181,Ryan Rollins 20+ points,"{""player_id"": ""4591725"", ""stat"": ""pts"", ""line"": 20}",0.358,2.79,
+2026-12-23,call,401910178,Mikal Bridges 30+ points + rebounds + assists,"{""player_id"": ""3147657"", ""stat"": ""pra"", ""line"": 30}",0.262,3.81,
+2026-12-23,call,401910178,Mikal Bridges 3+ threes,"{""player_id"": ""3147657"", ""stat"": ""fg3m"", ""line"": 3}",0.462,2.16,
+2026-12-23,call,401910172,Duncan Robinson 4+ assists,"{""player_id"": ""3157465"", ""stat"": ""ast"", ""line"": 4}",0.333,3.0,
+2026-12-23,call,401910180,Cedric Coward 35+ points + rebounds + assists,"{""player_id"": ""4903027"", ""stat"": ""pra"", ""line"": 35}",0.445,2.25,
+2026-12-23,call,401910181,Ryan Rollins 30+ points + rebounds + assists,"{""player_id"": ""4591725"", ""stat"": ""pra"", ""line"": 30}",0.37,2.71,
+2026-12-23,call,401910172,Isaiah Joe 6+ assists,"{""player_id"": ""4395702"", ""stat"": ""ast"", ""line"": 6}",0.277,3.61,
+2026-12-23,call,401910172,Daniss Jenkins 4+ threes,"{""player_id"": ""5107199"", ""stat"": ""fg3m"", ""line"": 4}",0.446,2.24,
+2026-12-23,call,401910173,Nikola Vucevic 4+ assists,"{""player_id"": ""6478"", ""stat"": ""ast"", ""line"": 4}",0.218,4.58,
+2026-12-23,call,401910176,Carter Bryant 10+ points,"{""player_id"": ""5061568"", ""stat"": ""pts"", ""line"": 10}",0.292,3.43,
+2026-12-23,call,401910173,Ryan Kalkbrenner 10+ points,"{""player_id"": ""4576060"", ""stat"": ""pts"", ""line"": 10}",0.224,4.46,
+2026-12-23,call,401910186,Will Richard 6+ rebounds,"{""player_id"": ""4897262"", ""stat"": ""reb"", ""line"": 6}",0.219,4.57,
+2026-12-23,call,401910174,Sam Merrill 20+ points + rebounds + assists,"{""player_id"": ""4066757"", ""stat"": ""pra"", ""line"": 20}",0.292,3.42,
+2026-12-23,call,401910185,Zaccharie Risacher 20+ points,"{""player_id"": ""5211175"", ""stat"": ""pts"", ""line"": 20}",0.175,5.72,
+2026-12-23,call,401910184,Jake LaRavia 10+ points,"{""player_id"": ""4592691"", ""stat"": ""pts"", ""line"": 10}",0.432,2.32,
+2026-12-23,call,401910183,Devin Booker 45+ points + rebounds + assists,"{""player_id"": ""3136193"", ""stat"": ""pra"", ""line"": 45}",0.292,3.43,
+2026-12-23,call,401910185,Santi Aldama 15+ points,"{""player_id"": ""4593125"", ""stat"": ""pts"", ""line"": 15}",0.205,4.88,
+2026-12-23,call,401910180,Collin Murray-Boyles 35+ points + rebounds + assists,"{""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 35}",0.168,5.97,
+2026-12-23,call,401910182,Aday Mara 12+ rebounds,"{""player_id"": ""5174983"", ""stat"": ""reb"", ""line"": 12}",0.304,3.29,
+2026-12-23,call,401910185,Santi Aldama 4+ assists,"{""player_id"": ""4593125"", ""stat"": ""ast"", ""line"": 4}",0.224,4.47,
+2026-12-23,call,401910174,Sam Merrill 4+ threes,"{""player_id"": ""4066757"", ""stat"": ""fg3m"", ""line"": 4}",0.313,3.2,
+2026-12-23,call,401910181,Rudy Gobert 4+ assists,"{""player_id"": ""3032976"", ""stat"": ""ast"", ""line"": 4}",0.378,2.65,
+2026-12-23,call,401910179,Tari Eason 15+ points,"{""player_id"": ""4433192"", ""stat"": ""pts"", ""line"": 15}",0.287,3.48,
+2026-12-23,call,401910172,Daniss Jenkins 30+ points + rebounds + assists,"{""player_id"": ""5107199"", ""stat"": ""pra"", ""line"": 30}",0.428,2.34,
+2026-12-23,call,401910182,Kenrich Williams 25+ points + rebounds + assists,"{""player_id"": ""3133626"", ""stat"": ""pra"", ""line"": 25}",0.233,4.29,
+2026-12-23,call,401910181,Gary Trent Jr. 20+ points + rebounds + assists,"{""player_id"": ""4277843"", ""stat"": ""pra"", ""line"": 20}",0.233,4.29,
+2026-12-23,call,401910185,Zaccharie Risacher 25+ points + rebounds + assists,"{""player_id"": ""5211175"", ""stat"": ""pra"", ""line"": 25}",0.233,4.29,
+2026-12-23,call,401910179,Fred VanVleet 15+ points,"{""player_id"": ""2991230"", ""stat"": ""pts"", ""line"": 15}",0.458,2.18,
+2026-12-23,call,401910176,Dylan Harper 6+ assists,"{""player_id"": ""5037871"", ""stat"": ""ast"", ""line"": 6}",0.378,2.65,
+2026-12-23,call,401910185,Morez Johnson Jr. 30+ points + rebounds + assists,"{""player_id"": ""4873153"", ""stat"": ""pra"", ""line"": 30}",0.158,6.34,
+2026-12-23,call,401910181,Gary Trent Jr. 3+ threes,"{""player_id"": ""4277843"", ""stat"": ""fg3m"", ""line"": 3}",0.396,2.53,
+2026-12-23,call,401910185,Caleb Martin 3+ threes,"{""player_id"": ""3138160"", ""stat"": ""fg3m"", ""line"": 3}",0.291,3.43,
+2026-12-23,call,401910173,Ryan Kalkbrenner 20+ points + rebounds + assists,"{""player_id"": ""4576060"", ""stat"": ""pra"", ""line"": 20}",0.189,5.29,
+2026-12-23,call,401910185,Morez Johnson Jr. 12+ rebounds,"{""player_id"": ""4873153"", ""stat"": ""reb"", ""line"": 12}",0.168,5.96,
+2026-12-23,call,401910181,Bones Hyland 30+ points + rebounds + assists,"{""player_id"": ""4592492"", ""stat"": ""pra"", ""line"": 30}",0.233,4.29,
+2026-12-23,call,401910180,Cam Spencer 2+ steals,"{""player_id"": ""4433083"", ""stat"": ""stl"", ""line"": 2}",0.456,2.19,
+2026-12-23,call,401910178,Mikal Bridges 4+ threes,"{""player_id"": ""3147657"", ""stat"": ""fg3m"", ""line"": 4}",0.292,3.42,
+2026-12-23,call,401910185,Santi Aldama 6+ rebounds,"{""player_id"": ""4593125"", ""stat"": ""reb"", ""line"": 6}",0.336,2.98,
+2026-12-23,call,401910182,Jalen Green 30+ points + rebounds + assists,"{""player_id"": ""4437244"", ""stat"": ""pra"", ""line"": 30}",0.3,3.33,
+2026-12-23,call,401910183,Jordan Goodwin 6+ rebounds,"{""player_id"": ""4278402"", ""stat"": ""reb"", ""line"": 6}",0.403,2.48,
+2026-12-23,call,401910185,Daniel Gafford 10+ rebounds,"{""player_id"": ""4278049"", ""stat"": ""reb"", ""line"": 10}",0.336,2.98,
+2026-12-23,call,401910186,Brandin Podziemski 35+ points + rebounds + assists,"{""player_id"": ""4709138"", ""stat"": ""pra"", ""line"": 35}",0.286,3.5,
+2026-12-23,call,401910185,Caleb Martin 15+ points,"{""player_id"": ""3138160"", ""stat"": ""pts"", ""line"": 15}",0.19,5.26,
+2026-12-23,call,401910174,Kyshawn George 20+ points,"{""player_id"": ""5174563"", ""stat"": ""pts"", ""line"": 20}",0.413,2.42,
+2026-12-23,call,401910180,Immanuel Quickley 30+ points,"{""player_id"": ""4395724"", ""stat"": ""pts"", ""line"": 30}",0.194,5.17,
+2026-12-23,call,401910175,Neemias Queta 4+ assists,"{""player_id"": ""4397424"", ""stat"": ""ast"", ""line"": 4}",0.339,2.95,
+2026-12-23,call,401910181,LaMelo Ball 10+ assists,"{""player_id"": ""4432816"", ""stat"": ""ast"", ""line"": 10}",0.254,3.93,
+2026-12-23,call,401910186,Stephen Curry 35+ points,"{""player_id"": ""3975"", ""stat"": ""pts"", ""line"": 35}",0.285,3.5,
+2026-12-23,call,401910180,Collin Murray-Boyles 3+ steals,"{""player_id"": ""5093267"", ""stat"": ""stl"", ""line"": 3}",0.324,3.09,
+2026-12-23,call,401910182,Nikola Topic 15+ points,"{""player_id"": ""5159925"", ""stat"": ""pts"", ""line"": 15}",0.124,8.08,
+2026-12-23,call,401910182,Isaiah Hartenstein 16+ rebounds,"{""player_id"": ""4222252"", ""stat"": ""reb"", ""line"": 16}",0.259,3.86,
+2026-12-23,call,401910181,LaMelo Ball 35+ points,"{""player_id"": ""4432816"", ""stat"": ""pts"", ""line"": 35}",0.147,6.81,
+2026-12-23,call,401910173,Nikola Vucevic 15+ points,"{""player_id"": ""6478"", ""stat"": ""pts"", ""line"": 15}",0.154,6.49,
+2026-12-23,call,401910183,Ryan Dunn 6+ rebounds,"{""player_id"": ""4888725"", ""stat"": ""reb"", ""line"": 6}",0.344,2.91,
+2026-12-23,call,401910186,Will Richard 20+ points + rebounds + assists,"{""player_id"": ""4897262"", ""stat"": ""pra"", ""line"": 20}",0.177,5.65,
+2026-12-23,call,401910181,Rudy Gobert 30+ points + rebounds + assists,"{""player_id"": ""3032976"", ""stat"": ""pra"", ""line"": 30}",0.3,3.33,
+2026-12-23,call,401910174,AJ Dybantsa 20+ points,"{""player_id"": ""5142718"", ""stat"": ""pts"", ""line"": 20}",0.457,2.19,
+2026-12-23,call,401910185,Cooper Flagg 40+ points,"{""player_id"": ""5041939"", ""stat"": ""pts"", ""line"": 40}",0.233,4.3,
+2026-12-23,call,401910185,Daniel Gafford 20+ points,"{""player_id"": ""4278049"", ""stat"": ""pts"", ""line"": 20}",0.222,4.51,
+2026-12-23,call,401910175,Jayson Kent 3+ threes,"{""player_id"": ""4703889"", ""stat"": ""fg3m"", ""line"": 3}",0.29,3.44,
+2026-12-23,call,401910186,Brandon Williams 15+ points,"{""player_id"": ""4397040"", ""stat"": ""pts"", ""line"": 15}",0.327,3.06,
+2026-12-23,call,401910182,Nique Clifford 6+ rebounds,"{""player_id"": ""4702384"", ""stat"": ""reb"", ""line"": 6}",0.191,5.22,
+2026-12-23,call,401910181,Bones Hyland 5+ threes,"{""player_id"": ""4592492"", ""stat"": ""fg3m"", ""line"": 5}",0.276,3.63,
+2026-12-23,call,401910174,Anthony Davis 16+ rebounds,"{""player_id"": ""6583"", ""stat"": ""reb"", ""line"": 16}",0.253,3.95,
+2026-12-23,call,401910180,Collin Murray-Boyles 10+ rebounds,"{""player_id"": ""5093267"", ""stat"": ""reb"", ""line"": 10}",0.21,4.76,
+2026-12-23,call,401910172,Onyeka Okongwu 25+ points,"{""player_id"": ""4431680"", ""stat"": ""pts"", ""line"": 25}",0.167,5.98,
+2026-12-23,call,401910180,Cedric Coward 25+ points,"{""player_id"": ""4903027"", ""stat"": ""pts"", ""line"": 25}",0.297,3.37,
+2026-12-23,call,401910181,Bones Hyland 20+ points,"{""player_id"": ""4592492"", ""stat"": ""pts"", ""line"": 20}",0.249,4.01,
+2026-12-23,call,401910182,Bennett Stirtz 3+ threes,"{""player_id"": ""5241364"", ""stat"": ""fg3m"", ""line"": 3}",0.451,2.22,
+2026-12-23,call,401910186,Brandin Podziemski 8+ assists,"{""player_id"": ""4709138"", ""stat"": ""ast"", ""line"": 8}",0.195,5.13,
+2026-12-23,call,401910174,Sam Merrill 15+ points,"{""player_id"": ""4066757"", ""stat"": ""pts"", ""line"": 15}",0.224,4.47,
+2026-12-23,call,401910175,Baylor Scheierman 20+ points + rebounds + assists,"{""player_id"": ""4593841"", ""stat"": ""pra"", ""line"": 20}",0.279,3.58,
+2026-12-23,call,401910176,Carter Bryant 2+ steals,"{""player_id"": ""5061568"", ""stat"": ""stl"", ""line"": 2}",0.305,3.28,
+2026-12-23,call,401910185,Cooper Flagg 10+ assists,"{""player_id"": ""5041939"", ""stat"": ""ast"", ""line"": 10}",0.392,2.55,
+2026-12-23,call,401910172,Daniss Jenkins 5+ threes,"{""player_id"": ""5107199"", ""stat"": ""fg3m"", ""line"": 5}",0.283,3.53,
+2026-12-23,call,401910172,Nickeil Alexander-Walker 35+ points + rebounds + assists,"{""player_id"": ""4278039"", ""stat"": ""pra"", ""line"": 35}",0.303,3.3,
+2026-12-23,call,401910172,Onyeka Okongwu 3+ threes,"{""player_id"": ""4431680"", ""stat"": ""fg3m"", ""line"": 3}",0.467,2.14,
+2026-12-23,call,401910180,Cam Spencer 20+ points,"{""player_id"": ""4433083"", ""stat"": ""pts"", ""line"": 20}",0.327,3.06,
+2026-12-23,call,401910183,Khaman Maluach 10+ rebounds,"{""player_id"": ""5203685"", ""stat"": ""reb"", ""line"": 10}",0.352,2.84,
+2026-12-23,call,401910172,John Collins 25+ points + rebounds + assists,"{""player_id"": ""3908845"", ""stat"": ""pra"", ""line"": 25}",0.407,2.46,
+2026-12-23,call,401910173,Desmond Bane 5+ threes,"{""player_id"": ""4066320"", ""stat"": ""fg3m"", ""line"": 5}",0.451,2.22,
+2026-12-23,call,401910173,Grayson Allen 25+ points + rebounds + assists,"{""player_id"": ""3135045"", ""stat"": ""pra"", ""line"": 25}",0.35,2.86,
+2026-12-23,call,401910185,Darius Acuff Jr. 10+ assists,"{""player_id"": ""5142620"", ""stat"": ""ast"", ""line"": 10}",0.338,2.96,
+2026-12-23,call,401910181,Ousmane Dieng 20+ points + rebounds + assists,"{""player_id"": ""4997526"", ""stat"": ""pra"", ""line"": 20}",0.349,2.86,
+2026-12-23,call,401910172,Onyeka Okongwu 4+ threes,"{""player_id"": ""4431680"", ""stat"": ""fg3m"", ""line"": 4}",0.298,3.36,
+2026-12-23,call,401910174,Sam Merrill 5+ threes,"{""player_id"": ""4066757"", ""stat"": ""fg3m"", ""line"": 5}",0.178,5.63,
+2026-12-23,call,401910177,Norman Powell 30+ points,"{""player_id"": ""2595516"", ""stat"": ""pts"", ""line"": 30}",0.193,5.17,
+2026-12-23,call,401910186,Charles Bassey 10+ rebounds,"{""player_id"": ""4397886"", ""stat"": ""reb"", ""line"": 10}",0.38,2.63,
+2026-12-23,call,401910185,Cooper Flagg 60+ points + rebounds + assists,"{""player_id"": ""5041939"", ""stat"": ""pra"", ""line"": 60}",0.18,5.55,
+2026-12-23,call,401910180,Isaiah Stewart 6+ rebounds,"{""player_id"": ""4432810"", ""stat"": ""reb"", ""line"": 6}",0.39,2.57,
+2026-12-23,call,401910181,Brayden Burries 2+ steals,"{""player_id"": ""5082206"", ""stat"": ""stl"", ""line"": 2}",0.427,2.34,
+2026-12-23,call,401910180,Cam Spencer 8+ assists,"{""player_id"": ""4433083"", ""stat"": ""ast"", ""line"": 8}",0.425,2.35,
+2026-12-23,call,401910185,Santi Aldama 25+ points + rebounds + assists,"{""player_id"": ""4593125"", ""stat"": ""pra"", ""line"": 25}",0.155,6.43,
+2026-12-23,call,401910180,Jamison Battle 8+ rebounds,"{""player_id"": ""4431893"", ""stat"": ""reb"", ""line"": 8}",0.179,5.6,
+2026-12-23,call,401910181,Kel'el Ware 35+ points + rebounds + assists,"{""player_id"": ""5105623"", ""stat"": ""pra"", ""line"": 35}",0.217,4.6,
+2026-12-23,call,401910180,Cedric Coward 4+ threes,"{""player_id"": ""4903027"", ""stat"": ""fg3m"", ""line"": 4}",0.394,2.54,
+2026-12-23,call,401910186,Brandon Williams 20+ points + rebounds + assists,"{""player_id"": ""4397040"", ""stat"": ""pra"", ""line"": 20}",0.346,2.89,
+2026-12-23,call,401910176,Dylan Harper 25+ points,"{""player_id"": ""5037871"", ""stat"": ""pts"", ""line"": 25}",0.297,3.37,
+2026-12-23,call,401910172,Zuby Ejiofor 2+ threes,"{""player_id"": ""5106262"", ""stat"": ""fg3m"", ""line"": 2}",0.297,3.36,
+2026-12-23,call,401910176,Dylan Harper 35+ points + rebounds + assists,"{""player_id"": ""5037871"", ""stat"": ""pra"", ""line"": 35}",0.301,3.32,
+2026-12-23,call,401910172,Duncan Robinson 25+ points + rebounds + assists,"{""player_id"": ""3157465"", ""stat"": ""pra"", ""line"": 25}",0.335,2.98,
+2026-12-23,call,401910181,Gary Trent Jr. 20+ points,"{""player_id"": ""4277843"", ""stat"": ""pts"", ""line"": 20}",0.135,7.4,
+2026-12-23,call,401910177,Bam Adebayo 30+ points,"{""player_id"": ""4066261"", ""stat"": ""pts"", ""line"": 30}",0.211,4.74,
+2026-12-23,call,401910181,LaMelo Ball 6+ rebounds,"{""player_id"": ""4432816"", ""stat"": ""reb"", ""line"": 6}",0.384,2.61,
+2026-12-23,call,401910176,Mikel Brown Jr. 4+ threes,"{""player_id"": ""5101761"", ""stat"": ""fg3m"", ""line"": 4}",0.398,2.51,
+2026-12-23,call,401910179,Amen Thompson 2+ threes,"{""player_id"": ""4684740"", ""stat"": ""fg3m"", ""line"": 2}",0.25,4.0,
+2026-12-23,call,401910179,Marcus Smart 10+ points,"{""player_id"": ""2990992"", ""stat"": ""pts"", ""line"": 10}",0.327,3.06,
+2026-12-23,call,401910186,Gui Santos 15+ points,"{""player_id"": ""4997536"", ""stat"": ""pts"", ""line"": 15}",0.295,3.38,
+2026-12-23,call,401910172,Onyeka Okongwu 4+ assists,"{""player_id"": ""4431680"", ""stat"": ""ast"", ""line"": 4}",0.378,2.65,
+2026-12-23,call,401910172,Paul Reed 2+ steals,"{""player_id"": ""4278562"", ""stat"": ""stl"", ""line"": 2}",0.468,2.14,
+2026-12-23,call,401910185,Daniel Gafford 35+ points + rebounds + assists,"{""player_id"": ""4278049"", ""stat"": ""pra"", ""line"": 35}",0.157,6.37,
+2026-12-23,call,401910178,Karl-Anthony Towns 45+ points + rebounds + assists,"{""player_id"": ""3136195"", ""stat"": ""pra"", ""line"": 45}",0.295,3.39,
+2026-12-23,call,401910181,Ousmane Dieng 10+ points,"{""player_id"": ""4997526"", ""stat"": ""pts"", ""line"": 10}",0.423,2.37,
+2026-12-23,call,401910183,Aaron Nesmith 20+ points,"{""player_id"": ""4396909"", ""stat"": ""pts"", ""line"": 20}",0.275,3.64,
+2026-12-23,call,401910181,Bones Hyland 6+ assists,"{""player_id"": ""4592492"", ""stat"": ""ast"", ""line"": 6}",0.339,2.95,
+2026-12-23,call,401910180,Immanuel Quickley 40+ points + rebounds + assists,"{""player_id"": ""4395724"", ""stat"": ""pra"", ""line"": 40}",0.235,4.25,
+2026-12-23,call,401910173,Tristan da Silva 25+ points + rebounds + assists,"{""player_id"": ""4702382"", ""stat"": ""pra"", ""line"": 25}",0.283,3.53,
+2026-12-23,call,401910176,Egor Demin 25+ points + rebounds + assists,"{""player_id"": ""5175643"", ""stat"": ""pra"", ""line"": 25}",0.274,3.65,
+2026-12-23,call,401910186,Gary Payton II 4+ assists,"{""player_id"": ""3134903"", ""stat"": ""ast"", ""line"": 4}",0.155,6.45,
+2026-12-23,call,401910172,Ausar Thompson 8+ assists,"{""player_id"": ""4684742"", ""stat"": ""ast"", ""line"": 8}",0.339,2.95,
+2026-12-23,call,401910178,Lauri Markkanen 4+ threes,"{""player_id"": ""4066336"", ""stat"": ""fg3m"", ""line"": 4}",0.451,2.22,
+2026-12-23,call,401910176,Egor Demin 3+ threes,"{""player_id"": ""5175643"", ""stat"": ""fg3m"", ""line"": 3}",0.451,2.22,
+2026-12-23,call,401910180,Jamison Battle 20+ points + rebounds + assists,"{""player_id"": ""4431893"", ""stat"": ""pra"", ""line"": 20}",0.257,3.89,
+2026-12-23,upset,401910172,DET to beat ATL,"{""side"": ""away""}",0.488,2.05,
+2026-12-23,upset,401910183,PHX to beat IND,"{""side"": ""home""}",0.457,2.19,
+2026-12-23,upset,401910174,WSH to beat CLE,"{""side"": ""home""}",0.456,2.19,
+2026-12-23,upset,401910173,CHA to beat ORL,"{""side"": ""away""}",0.439,2.28,
+2026-12-23,upset,401910186,LAC to beat GS,"{""side"": ""home""}",0.413,2.42,
+2026-12-23,upset,401910176,BKN to beat SA,"{""side"": ""home""}",0.352,2.84,
+2026-12-23,multi,401910179,Tari Eason 20+ points + rebounds + assists + Alperen Sengun 8+ assists + HOU to win,"[{""text"": ""Tari Eason 20+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""4433192"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Alperen Sengun 8+ assists"", ""p"": 0.499, ""kind"": ""player"", ""player_id"": ""4871144"", ""stat"": ""ast"", ""line"": 8}, {""text"": ""HOU to win"", ""p"": 0.719, ""kind"": ""win"", ""team_id"": ""10""}]",0.201,4.98,
+2026-12-23,multi,401910179,Tari Eason 20+ points + rebounds + assists + HOU to win,"[{""text"": ""Tari Eason 20+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""4433192"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""HOU to win"", ""p"": 0.719, ""kind"": ""win"", ""team_id"": ""10""}]",0.379,2.64,
+2026-12-23,multi,401910179,Tari Eason 20+ points + rebounds + assists + Alperen Sengun 8+ assists,"[{""text"": ""Tari Eason 20+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""4433192"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Alperen Sengun 8+ assists"", ""p"": 0.499, ""kind"": ""player"", ""player_id"": ""4871144"", ""stat"": ""ast"", ""line"": 8}]",0.259,3.86,
+2026-12-23,multi,401910181,LaMelo Ball 40+ points + rebounds + assists + Gary Trent Jr. 10+ points,"[{""text"": ""LaMelo Ball 40+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""4432816"", ""stat"": ""pra"", ""line"": 40}, {""text"": ""Gary Trent Jr. 10+ points"", ""p"": 0.545, ""kind"": ""player"", ""player_id"": ""4277843"", ""stat"": ""pts"", ""line"": 10}]",0.28,3.58,
+2026-12-23,multi,401910181,LaMelo Ball 40+ points + rebounds + assists + AJ Green 10+ points,"[{""text"": ""LaMelo Ball 40+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""4432816"", ""stat"": ""pra"", ""line"": 40}, {""text"": ""AJ Green 10+ points"", ""p"": 0.545, ""kind"": ""player"", ""player_id"": ""4397475"", ""stat"": ""pts"", ""line"": 10}]",0.28,3.58,
+2026-12-23,multi,401910174,Anthony Davis 12+ rebounds + Evan Mobley 8+ rebounds + James Harden 3+ threes,"[{""text"": ""Anthony Davis 12+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""6583"", ""stat"": ""reb"", ""line"": 12}, {""text"": ""Evan Mobley 8+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4432158"", ""stat"": ""reb"", ""line"": 8}, {""text"": ""James Harden 3+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""3992"", ""stat"": ""fg3m"", ""line"": 3}]",0.265,3.77,
+2026-12-23,multi,401910177,Norman Powell 25+ points + Nic Claxton 6+ rebounds,"[{""text"": ""Norman Powell 25+ points"", ""p"": 0.531, ""kind"": ""player"", ""player_id"": ""2595516"", ""stat"": ""pts"", ""line"": 25}, {""text"": ""Nic Claxton 6+ rebounds"", ""p"": 0.604, ""kind"": ""player"", ""player_id"": ""4278067"", ""stat"": ""reb"", ""line"": 6}]",0.328,3.05,
+2026-12-23,multi,401910177,Nic Claxton 6+ rebounds + Pelle Larsson 4+ rebounds,"[{""text"": ""Nic Claxton 6+ rebounds"", ""p"": 0.604, ""kind"": ""player"", ""player_id"": ""4278067"", ""stat"": ""reb"", ""line"": 6}, {""text"": ""Pelle Larsson 4+ rebounds"", ""p"": 0.603, ""kind"": ""player"", ""player_id"": ""4601025"", ""stat"": ""reb"", ""line"": 4}]",0.371,2.69,
+2026-12-23,multi,401910177,Norman Powell 25+ points + Josh Giddey 8+ rebounds,"[{""text"": ""Norman Powell 25+ points"", ""p"": 0.531, ""kind"": ""player"", ""player_id"": ""2595516"", ""stat"": ""pts"", ""line"": 25}, {""text"": ""Josh Giddey 8+ rebounds"", ""p"": 0.593, ""kind"": ""player"", ""player_id"": ""4871145"", ""stat"": ""reb"", ""line"": 8}]",0.322,3.1,
+2026-12-23,multi,401910177,Norman Powell 25+ points + Ryan Conwell 2+ threes,"[{""text"": ""Norman Powell 25+ points"", ""p"": 0.531, ""kind"": ""player"", ""player_id"": ""2595516"", ""stat"": ""pts"", ""line"": 25}, {""text"": ""Ryan Conwell 2+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""5107157"", ""stat"": ""fg3m"", ""line"": 2}]",0.36,2.77,
+2026-12-23,multi,401910177,Nic Claxton 6+ rebounds + Giannis Antetokounmpo 2+ blocks,"[{""text"": ""Nic Claxton 6+ rebounds"", ""p"": 0.604, ""kind"": ""player"", ""player_id"": ""4278067"", ""stat"": ""reb"", ""line"": 6}, {""text"": ""Giannis Antetokounmpo 2+ blocks"", ""p"": 0.534, ""kind"": ""player"", ""player_id"": ""3032977"", ""stat"": ""blk"", ""line"": 2}]",0.329,3.04,
+2026-12-23,multi,401910178,Mikal Bridges 25+ points + rebounds + assists + Lauri Markkanen 3+ threes,"[{""text"": ""Mikal Bridges 25+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""3147657"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Lauri Markkanen 3+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4066336"", ""stat"": ""fg3m"", ""line"": 3}]",0.339,2.95,
+2026-12-23,multi,401910178,Mikal Bridges 25+ points + rebounds + assists + Ace Bailey 2+ threes,"[{""text"": ""Mikal Bridges 25+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""3147657"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Ace Bailey 2+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4873138"", ""stat"": ""fg3m"", ""line"": 2}]",0.339,2.95,
+2026-12-23,multi,401910179,Tari Eason 20+ points + rebounds + assists + Fred VanVleet 2+ steals,"[{""text"": ""Tari Eason 20+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""4433192"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Fred VanVleet 2+ steals"", ""p"": 0.459, ""kind"": ""player"", ""player_id"": ""2991230"", ""stat"": ""stl"", ""line"": 2}]",0.233,4.29,
+2026-12-23,multi,401910180,Collin Murray-Boyles 25+ points + rebounds + assists + Jamison Battle 4+ rebounds,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Jamison Battle 4+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4431893"", ""stat"": ""reb"", ""line"": 4}]",0.319,3.14,
+2026-12-23,multi,401910180,Collin Murray-Boyles 25+ points + rebounds + assists + Cedric Coward 3+ threes,"[{""text"": ""Collin Murray-Boyles 25+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""5093267"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Cedric Coward 3+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4903027"", ""stat"": ""fg3m"", ""line"": 3}]",0.339,2.95,
+2026-12-23,multi,401910181,LaMelo Ball 40+ points + rebounds + assists + Trey Lyles 6+ rebounds,"[{""text"": ""LaMelo Ball 40+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""4432816"", ""stat"": ""pra"", ""line"": 40}, {""text"": ""Trey Lyles 6+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""3136196"", ""stat"": ""reb"", ""line"": 6}]",0.319,3.14,
+2026-12-23,multi,401910181,LaMelo Ball 40+ points + rebounds + assists + Gary Trent Jr. 10+ points + Trey Lyles 6+ rebounds,"[{""text"": ""LaMelo Ball 40+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""4432816"", ""stat"": ""pra"", ""line"": 40}, {""text"": ""Gary Trent Jr. 10+ points"", ""p"": 0.545, ""kind"": ""player"", ""player_id"": ""4277843"", ""stat"": ""pts"", ""line"": 10}, {""text"": ""Trey Lyles 6+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""3136196"", ""stat"": ""reb"", ""line"": 6}]",0.173,5.77,
+2026-12-23,multi,401910182,Bennett Stirtz 20+ points + rebounds + assists + Aday Mara 30+ points + rebounds + assists,"[{""text"": ""Bennett Stirtz 20+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""5241364"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Aday Mara 30+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""5174983"", ""stat"": ""pra"", ""line"": 30}]",0.255,3.92,
+2026-12-23,multi,401910182,Bennett Stirtz 20+ points + rebounds + assists + Isaiah Hartenstein 30+ points + rebounds + assists,"[{""text"": ""Bennett Stirtz 20+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""5241364"", ""stat"": ""pra"", ""line"": 20}, {""text"": ""Isaiah Hartenstein 30+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""4222252"", ""stat"": ""pra"", ""line"": 30}]",0.255,3.92,
+2026-12-23,multi,401910182,Aday Mara 30+ points + rebounds + assists + Isaiah Hartenstein 30+ points + rebounds + assists,"[{""text"": ""Aday Mara 30+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""5174983"", ""stat"": ""pra"", ""line"": 30}, {""text"": ""Isaiah Hartenstein 30+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""4222252"", ""stat"": ""pra"", ""line"": 30}]",0.255,3.92,
+2026-12-23,multi,401910184,Rui Hachimura 6+ rebounds + Walker Kessler 12+ rebounds + Luka Doncic 4+ threes,"[{""text"": ""Rui Hachimura 6+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4066648"", ""stat"": ""reb"", ""line"": 6}, {""text"": ""Walker Kessler 12+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4433136"", ""stat"": ""reb"", ""line"": 12}, {""text"": ""Luka Doncic 4+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""3945274"", ""stat"": ""fg3m"", ""line"": 4}]",0.265,3.77,
+2026-12-23,multi,401910184,Quentin Grimes 15+ points + Walker Kessler 12+ rebounds,"[{""text"": ""Quentin Grimes 15+ points"", ""p"": 0.516, ""kind"": ""player"", ""player_id"": ""4397014"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Walker Kessler 12+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4433136"", ""stat"": ""reb"", ""line"": 12}]",0.33,3.03,
+2026-12-23,multi,401910185,Morez Johnson Jr. 8+ rebounds + Zach LaVine 4+ rebounds,"[{""text"": ""Morez Johnson Jr. 8+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4873153"", ""stat"": ""reb"", ""line"": 8}, {""text"": ""Zach LaVine 4+ rebounds"", ""p"": 0.595, ""kind"": ""player"", ""player_id"": ""3064440"", ""stat"": ""reb"", ""line"": 4}]",0.378,2.65,
+2026-12-23,multi,401910186,Charles Bassey 25+ points + rebounds + assists + Max Strus 2+ threes,"[{""text"": ""Charles Bassey 25+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""4397886"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Max Strus 2+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4065778"", ""stat"": ""fg3m"", ""line"": 2}]",0.339,2.95,
+2026-12-23,multi,401910186,Charles Bassey 25+ points + rebounds + assists + Will Richard 4+ rebounds,"[{""text"": ""Charles Bassey 25+ points + rebounds + assists"", ""p"": 0.5, ""kind"": ""player"", ""player_id"": ""4397886"", ""stat"": ""pra"", ""line"": 25}, {""text"": ""Will Richard 4+ rebounds"", ""p"": 0.516, ""kind"": ""player"", ""player_id"": ""4897262"", ""stat"": ""reb"", ""line"": 4}]",0.263,3.8,
+2026-12-23,multi,401910186,Stephen Curry 30+ points + Max Strus 2+ threes,"[{""text"": ""Stephen Curry 30+ points"", ""p"": 0.545, ""kind"": ""player"", ""player_id"": ""3975"", ""stat"": ""pts"", ""line"": 30}, {""text"": ""Max Strus 2+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4065778"", ""stat"": ""fg3m"", ""line"": 2}]",0.37,2.7,
+2026-12-23,multi,401910186,Will Richard 4+ rebounds + Stephen Curry 30+ points,"[{""text"": ""Will Richard 4+ rebounds"", ""p"": 0.516, ""kind"": ""player"", ""player_id"": ""4897262"", ""stat"": ""reb"", ""line"": 4}, {""text"": ""Stephen Curry 30+ points"", ""p"": 0.545, ""kind"": ""player"", ""player_id"": ""3975"", ""stat"": ""pts"", ""line"": 30}]",0.287,3.48,
+2026-12-23,multi,401910172,Corey Kispert 4+ rebounds + John Collins 6+ rebounds,"[{""text"": ""Corey Kispert 4+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4280151"", ""stat"": ""reb"", ""line"": 4}, {""text"": ""John Collins 6+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""3908845"", ""stat"": ""reb"", ""line"": 6}]",0.396,2.53,
+2026-12-23,multi,401910174,Anthony Davis 12+ rebounds + Evan Mobley 8+ rebounds,"[{""text"": ""Anthony Davis 12+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""6583"", ""stat"": ""reb"", ""line"": 12}, {""text"": ""Evan Mobley 8+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4432158"", ""stat"": ""reb"", ""line"": 8}]",0.396,2.53,
+2026-12-23,multi,401910174,Evan Mobley 8+ rebounds + James Harden 3+ threes,"[{""text"": ""Evan Mobley 8+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4432158"", ""stat"": ""reb"", ""line"": 8}, {""text"": ""James Harden 3+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""3992"", ""stat"": ""fg3m"", ""line"": 3}]",0.419,2.38,
+2026-12-23,multi,401910175,Baylor Scheierman 6+ rebounds + Deni Avdija 8+ rebounds,"[{""text"": ""Baylor Scheierman 6+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4593841"", ""stat"": ""reb"", ""line"": 6}, {""text"": ""Deni Avdija 8+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4683021"", ""stat"": ""reb"", ""line"": 8}]",0.396,2.53,
+2026-12-23,multi,401910175,Baylor Scheierman 6+ rebounds + Mitchell Robinson 2+ blocks,"[{""text"": ""Baylor Scheierman 6+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4593841"", ""stat"": ""reb"", ""line"": 6}, {""text"": ""Mitchell Robinson 2+ blocks"", ""p"": 0.555, ""kind"": ""player"", ""player_id"": ""4351852"", ""stat"": ""blk"", ""line"": 2}]",0.35,2.86,
+2026-12-23,multi,401910175,Baylor Scheierman 6+ rebounds + Jrue Holiday 4+ rebounds,"[{""text"": ""Baylor Scheierman 6+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4593841"", ""stat"": ""reb"", ""line"": 6}, {""text"": ""Jrue Holiday 4+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""3995"", ""stat"": ""reb"", ""line"": 4}]",0.396,2.53,
+2026-12-23,multi,401910175,Baylor Scheierman 6+ rebounds + Toumani Camara 3+ threes + Scoot Henderson 2+ threes,"[{""text"": ""Baylor Scheierman 6+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4593841"", ""stat"": ""reb"", ""line"": 6}, {""text"": ""Toumani Camara 3+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4431736"", ""stat"": ""fg3m"", ""line"": 3}, {""text"": ""Scoot Henderson 2+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4683678"", ""stat"": ""fg3m"", ""line"": 2}]",0.281,3.56,
+2026-12-23,multi,401910176,Mikel Brown Jr. 3+ threes + Carter Bryant 4+ rebounds + Trey Murphy III 3+ threes,"[{""text"": ""Mikel Brown Jr. 3+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""5101761"", ""stat"": ""fg3m"", ""line"": 3}, {""text"": ""Carter Bryant 4+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""5061568"", ""stat"": ""reb"", ""line"": 4}, {""text"": ""Trey Murphy III 3+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4397688"", ""stat"": ""fg3m"", ""line"": 3}]",0.281,3.56,
+2026-12-23,multi,401910176,Egor Demin 15+ points + Mikel Brown Jr. 3+ threes + Trey Murphy III 3+ threes,"[{""text"": ""Egor Demin 15+ points"", ""p"": 0.545, ""kind"": ""player"", ""player_id"": ""5175643"", ""stat"": ""pts"", ""line"": 15}, {""text"": ""Mikel Brown Jr. 3+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""5101761"", ""stat"": ""fg3m"", ""line"": 3}, {""text"": ""Trey Murphy III 3+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4397688"", ""stat"": ""fg3m"", ""line"": 3}]",0.245,4.09,
+2026-12-23,multi,401910178,OG Anunoby 6+ rebounds + Lauri Markkanen 3+ threes + Ace Bailey 2+ threes,"[{""text"": ""OG Anunoby 6+ rebounds"", ""p"": 0.598, ""kind"": ""player"", ""player_id"": ""3934719"", ""stat"": ""reb"", ""line"": 6}, {""text"": ""Lauri Markkanen 3+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4066336"", ""stat"": ""fg3m"", ""line"": 3}, {""text"": ""Ace Bailey 2+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4873138"", ""stat"": ""fg3m"", ""line"": 2}]",0.269,3.71,
+2026-12-23,multi,401910180,Jamison Battle 4+ rebounds + Cedric Coward 3+ threes + Ja'Kobe Walter 4+ rebounds,"[{""text"": ""Jamison Battle 4+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4431893"", ""stat"": ""reb"", ""line"": 4}, {""text"": ""Cedric Coward 3+ threes"", ""p"": 0.667, ""kind"": ""player"", ""player_id"": ""4903027"", ""stat"": ""fg3m"", ""line"": 3}, {""text"": ""Ja'Kobe Walter 4+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""4684272"", ""stat"": ""reb"", ""line"": 4}]",0.262,3.81,
+2026-12-23,multi,401910183,Khaman Maluach 8+ rebounds + Jordan Goodwin 10+ points,"[{""text"": ""Khaman Maluach 8+ rebounds"", ""p"": 0.625, ""kind"": ""player"", ""player_id"": ""5203685"", ""stat"": ""reb"", ""line"": 8}, {""text"": ""Jordan Goodwin 10+ points"", ""p"": 0.545, ""kind"": ""player"", ""player_id"": ""4278402"", ""stat"": ""pts"", ""line"": 10}]",0.343,2.92,

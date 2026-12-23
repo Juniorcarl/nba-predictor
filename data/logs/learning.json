@@ -8436,18 +8436,160 @@
      "detail": "Shot 7/9: well above normal"
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "n": 58,
+   "dnp": 9,
+   "mae": {
+    "min": 3.51,
+    "pts": 5.1,
+    "reb": 1.86,
+    "ast": 1.46
+   },
+   "share_minutes": 0.277,
+   "reasons": {
+    "Normal variation": 12,
+    "Hot shooting": 6,
+    "Cold shooting": 3,
+    "Did not play": 1,
+    "Left early or benched": 1,
+    "Bigger role": 1
+   },
+   "biggest": [
+    {
+     "player": "Immanuel Quickley",
+     "played": true,
+     "p_pts": 20.0,
+     "a_pts": 40.0,
+     "p_min": 33.6,
+     "a_min": 35.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Max Christie",
+     "played": true,
+     "p_pts": 4.9,
+     "a_pts": 22.0,
+     "p_min": 14.0,
+     "a_min": 30.0,
+     "reason": "Bigger role",
+     "detail": "30 min vs 14 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Jakob Poeltl",
+     "played": false,
+     "p_pts": 12.9,
+     "a_pts": 0.0,
+     "p_min": 25.4,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Brandin Podziemski",
+     "played": true,
+     "p_pts": 17.8,
+     "a_pts": 29.0,
+     "p_min": 34.0,
+     "a_min": 33.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 9/14: well above normal"
+    },
+    {
+     "player": "RJ Barrett",
+     "played": true,
+     "p_pts": 20.2,
+     "a_pts": 9.0,
+     "p_min": 34.6,
+     "a_min": 33.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 4/16: well below normal"
+    },
+    {
+     "player": "Anthony Davis",
+     "played": true,
+     "p_pts": 24.7,
+     "a_pts": 15.0,
+     "p_min": 35.8,
+     "a_min": 33.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 6/8: well above normal"
+    },
+    {
+     "player": "Isaiah Hartenstein",
+     "played": true,
+     "p_pts": 9.5,
+     "a_pts": 19.0,
+     "p_min": 29.6,
+     "a_min": 34.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 8/10: well above normal"
+    },
+    {
+     "player": "Brandon Williams",
+     "played": true,
+     "p_pts": 13.0,
+     "a_pts": 4.0,
+     "p_min": 21.3,
+     "a_min": 16.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 2/9: well below normal"
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "played": true,
+     "p_pts": 13.2,
+     "a_pts": 5.0,
+     "p_min": 31.6,
+     "a_min": 31.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Chaz Lanier",
+     "played": false,
+     "p_pts": 4.5,
+     "a_pts": 0.0,
+     "p_min": 9.5,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Tolu Smith",
+     "played": false,
+     "p_pts": 4.3,
+     "a_pts": 0.0,
+     "p_min": 15.0,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Jaylin Williams",
+     "played": false,
+     "p_pts": 3.7,
+     "a_pts": 0.0,
+     "p_min": 18.5,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    }
+   ]
   }
  ],
  "patterns": {
-  "updated": "2026-12-23T01:42+00:00",
+  "updated": "2026-12-23T20:28+00:00",
   "items": [
    {
     "segment": "First 3 games back from injury",
     "stat": "min",
-    "bias": 0.79,
-    "n": 721,
+    "bias": 0.78,
+    "n": 726,
     "t": 3.5,
-    "text": "First 3 games back from injury: the model under-predicts minutes by 0.8 on average (721 cases).",
+    "text": "First 3 games back from injury: the model under-predicts minutes by 0.8 on average (726 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "this season"
@@ -8455,32 +8597,21 @@
    {
     "segment": "First 3 games back from injury",
     "stat": "pts",
-    "bias": -0.5,
-    "n": 1872,
-    "t": -4.5,
-    "text": "First 3 games back from injury: the model over-predicts points by 0.5 on average (1,872 cases).",
+    "bias": -0.47,
+    "n": 1843,
+    "t": -4.2,
+    "text": "First 3 games back from injury: the model over-predicts points by 0.5 on average (1,843 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
    },
    {
     "segment": "Playoffs",
-    "stat": "ast",
-    "bias": -0.15,
-    "n": 1897,
-    "t": -4.2,
-    "text": "Playoffs: the model over-predicts assists by 0.2 on average (1,897 cases).",
-    "group": "motivation",
-    "fix": "The 'motivation' factor targets this; experiments test whether adding it helps.",
-    "source": "test games"
-   },
-   {
-    "segment": "Playoffs",
     "stat": "pts",
-    "bias": -0.47,
+    "bias": -0.41,
     "n": 1897,
-    "t": -3.8,
-    "text": "Playoffs: the model over-predicts points by 0.5 on average (1,897 cases).",
+    "t": -3.2,
+    "text": "Playoffs: the model over-predicts points by 0.4 on average (1,897 cases).",
     "group": "motivation",
     "fix": "The 'motivation' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -8490,7 +8621,7 @@
     "stat": "pts",
     "bias": 0.56,
     "n": 1313,
-    "t": 3.2,
+    "t": 3.1,
     "text": "Late season, team out of contention: the model under-predicts points by 0.6 on average (1,313 cases).",
     "group": "motivation",
     "fix": "The 'motivation' factor targets this; experiments test whether adding it helps.",
@@ -18776,6 +18907,11 @@
    "at": "2026-12-22T20:40+00:00",
    "kind": "postmortem",
    "text": "Reviewed 202 player projections from 2026-12-21: average miss 4.24 pts, 1.82 reb, 1.3 ast."
+  },
+  {
+   "at": "2026-12-23T20:26+00:00",
+   "kind": "postmortem",
+   "text": "Reviewed 58 player projections from 2026-12-22: average miss 5.1 pts, 1.86 reb, 1.46 ast."
   }
  ]
 }
