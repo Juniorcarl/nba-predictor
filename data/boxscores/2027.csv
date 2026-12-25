@@ -11846,3 +11846,29 @@ game_id,team_id,player_id,player,pos,starter,dnp,min,pts,reb,ast,fg3m,fg3a,fgm,f
 401910186,12,5106258,Gradey Dick,G,False,False,13.0,5,3,3,1,3,1,5,2,2,2,0,2,0
 401910186,12,4431690,Zeke Nnaji,F,False,True,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0
 401910186,12,5105832,Nick Martinelli,F,False,True,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401909097,24,4592479,Julian Champagnie,F,True,False,35.0,7,5,2,2,5,2,5,1,2,3,2,1,1
+401909097,24,5104157,Victor Wembanyama,F,True,False,35.0,41,13,0,2,6,10,24,19,22,3,4,2,2
+401909097,24,4395630,Devin Vassell,G,True,False,37.0,15,7,1,3,8,5,16,2,2,1,0,1,0
+401909097,24,4845367,Stephon Castle,G,True,False,35.0,4,3,7,1,6,1,8,1,2,1,5,2,1
+401909097,24,5037871,Dylan Harper,G,True,False,35.0,4,3,9,0,4,2,13,0,2,1,3,0,0
+401909097,24,6440,Tobias Harris,F,False,False,22.0,8,8,1,1,2,3,5,1,1,2,0,1,2
+401909097,24,5061568,Carter Bryant,F,False,False,16.0,5,4,0,1,6,2,7,0,0,1,0,0,0
+401909097,24,3064560,Luke Kornet,C,False,False,13.0,4,3,0,0,0,2,2,0,0,0,0,1,0
+401909097,24,5107968,Ja'Kobi Gillespie,G,False,False,11.0,5,0,0,1,3,1,3,2,2,0,0,0,0
+401909097,24,6578,Harrison Barnes,F,False,True,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401909097,24,4713010,David Jones Garcia,F,False,True,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401909097,24,5105809,Tarris Reed Jr.,C,False,True,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401909097,24,3134916,Jordan McLaughlin,G,False,True,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401909097,18,3934719,OG Anunoby,F,True,False,36.0,8,6,3,0,5,4,12,0,0,1,2,1,1
+401909097,18,3136195,Karl-Anthony Towns,C,True,False,35.0,15,11,2,1,2,7,12,0,0,3,1,2,0
+401909097,18,3062679,Josh Hart,G,True,False,33.0,17,10,3,3,6,6,11,2,4,2,3,1,0
+401909097,18,3147657,Mikal Bridges,G,True,False,38.0,0,6,5,0,5,0,9,0,0,1,3,1,2
+401909097,18,3934672,Jalen Brunson,G,True,False,38.0,32,7,5,1,5,10,23,11,13,1,3,0,0
+401909097,18,5211983,Pacome Dadiet,F,False,False,10.0,4,1,0,0,1,2,3,0,0,1,0,0,0
+401909097,18,4432808,James Wiseman,C,False,False,10.0,2,2,0,0,0,1,2,0,0,1,0,0,0
+401909097,18,2528426,Jordan Clarkson,G,False,False,15.0,4,2,0,0,0,2,4,0,0,0,1,0,0
+401909097,18,4277869,Jose Alvarado,G,False,False,24.0,9,3,1,1,5,4,9,0,0,1,0,3,0
+401909097,18,4433225,Tyler Kolek,G,False,False,2.0,0,1,1,0,0,0,0,0,0,0,1,0,0
+401909097,18,4897943,Dalton Knecht,F,False,True,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401909097,18,6585,Andre Drummond,C,False,True,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401909097,18,4683730,Jaden Akins,G,False,True,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0

@@ -1,17 +1,18 @@
-01:39:21 INFO box scores to fetch: 0
-01:39:21 INFO graded 0 picks, 0 bold calls
-01:39:21 INFO injury report: 115 entries
-01:39:31 INFO current rosters for 31 teams, bio for 543 players
-01:41:02 INFO pts  MAE 4.47 (baseline 4.72), trees 360
-01:41:16 INFO reb  MAE 1.83 (baseline 1.90), trees 448
-01:41:30 INFO ast  MAE 1.32 (baseline 1.36), trees 430
-01:41:40 INFO fg3m MAE 0.88 (baseline 0.89), trees 263
-01:41:48 INFO stl  MAE 0.71 (baseline 0.72), trees 225
-01:42:00 INFO blk  MAE 0.51 (baseline 0.51), trees 285
-01:42:19 INFO min  MAE 4.60 (baseline 5.40), trees 647
-01:43:10 INFO game margin MAE 11.63 sd 14.77
-01:43:10 INFO game total  MAE 15.06 sd 18.97
-01:43:11 INFO news: 50 new articles, 2309 stored
-01:43:12 INFO learning: 437 player corrections, 8 news tags measured, 30 team corrections, 19 players in the news
-01:43:17 INFO bold: 200 calls, 5 upsets, 30 multis
-01:43:17 INFO slate 2026-12-25: 5 games, 124 player projections, 0 flagged picks
+20:23:41 INFO box scores to fetch: 1
+20:23:41 INFO graded 0 picks, 36 bold calls
+20:23:41 INFO injury report: 114 entries
+20:23:49 INFO current rosters for 31 teams, bio for 543 players
+20:25:12 INFO pts  MAE 4.47 (baseline 4.71), trees 312
+20:25:24 INFO reb  MAE 1.83 (baseline 1.90), trees 364
+20:25:36 INFO ast  MAE 1.32 (baseline 1.36), trees 385
+20:25:44 INFO fg3m MAE 0.88 (baseline 0.89), trees 276
+20:25:50 INFO stl  MAE 0.71 (baseline 0.72), trees 166
+20:26:02 INFO blk  MAE 0.51 (baseline 0.50), trees 388
+20:26:23 INFO min  MAE 4.58 (baseline 5.39), trees 757
+20:27:12 INFO game margin MAE 11.62 sd 14.78
+20:27:13 INFO game total  MAE 14.95 sd 18.84
+20:27:13 INFO news: 50 new articles, 2328 stored
+20:27:14 INFO learning: 437 player corrections, 8 news tags measured, 30 team corrections, 14 players in the news
+20:27:14 INFO No ODDS_API_KEY set - skipping sportsbook lines
+20:27:18 INFO bold: 187 calls, 3 upsets, 18 multis
+20:27:18 INFO slate 2026-12-25: 3 games, 72 player projections, 0 flagged picks
