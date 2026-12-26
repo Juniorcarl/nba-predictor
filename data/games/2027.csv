@@ -522,9 +522,9 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401909097,2026-12-25,2026-12-25T17:00Z,2027,2,True,post,False,18,NY,New York Knicks,91.0,24,SA,San Antonio Spurs,93.0
 401909098,2026-12-25,2026-12-25T19:30Z,2027,2,True,post,False,2,BOS,Boston Celtics,131.0,14,MIA,Miami Heat,85.0
 401909099,2026-12-25,2026-12-25T22:00Z,2027,2,True,post,False,13,LAL,Los Angeles Lakers,104.0,20,PHI,Philadelphia 76ers,126.0
-401909100,2026-12-25,2026-12-26T01:00Z,2027,2,False,in,False,16,MIN,Minnesota Timberwolves,,25,OKC,Oklahoma City Thunder,
-401909101,2026-12-25,2026-12-26T03:30Z,2027,2,False,pre,False,9,GS,Golden State Warriors,,7,DEN,Denver Nuggets,
-401910187,2026-12-26,2026-12-26T18:00Z,2027,2,False,pre,False,27,WSH,Washington Wizards,,22,POR,Portland Trail Blazers,
+401909100,2026-12-25,2026-12-26T01:00Z,2027,2,True,post,False,16,MIN,Minnesota Timberwolves,107.0,25,OKC,Oklahoma City Thunder,114.0
+401909101,2026-12-25,2026-12-26T03:30Z,2027,2,True,post,False,9,GS,Golden State Warriors,108.0,7,DEN,Denver Nuggets,116.0
+401910187,2026-12-26,2026-12-26T18:00Z,2027,2,False,in,False,27,WSH,Washington Wizards,,22,POR,Portland Trail Blazers,
 401910188,2026-12-26,2026-12-26T20:30Z,2027,2,False,pre,False,1,ATL,Atlanta Hawks,,30,CHA,Charlotte Hornets,
 401910189,2026-12-26,2026-12-26T22:00Z,2027,2,False,pre,False,26,UTAH,Utah Jazz,,11,IND,Indiana Pacers,
 401910190,2026-12-26,2026-12-26T23:00Z,2027,2,False,pre,False,17,BKN,Brooklyn Nets,,3,NO,New Orleans Pelicans,
@@ -578,3 +578,13 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910238,2027-01-01,2027-01-02T01:00Z,2027,2,False,pre,False,15,MIL,Milwaukee Bucks,,20,PHI,Philadelphia 76ers,
 401910239,2027-01-01,2027-01-02T01:30Z,2027,2,False,pre,False,10,HOU,Houston Rockets,,6,DAL,Dallas Mavericks,
 401910240,2027-01-01,2027-01-02T02:30Z,2027,2,False,pre,False,26,UTAH,Utah Jazz,,2,BOS,Boston Celtics,
+401910241,2027-01-02,2027-01-02T18:00Z,2027,2,False,pre,False,30,CHA,Charlotte Hornets,,5,CLE,Cleveland Cavaliers,
+401910242,2027-01-02,2027-01-02T22:00Z,2027,2,False,pre,False,7,DEN,Denver Nuggets,,18,NY,New York Knicks,
+401910243,2027-01-02,2027-01-03T00:00Z,2027,2,False,pre,False,11,IND,Indiana Pacers,,16,MIN,Minnesota Timberwolves,
+401910244,2027-01-02,2027-01-03T00:00Z,2027,2,False,pre,False,3,NO,New Orleans Pelicans,,14,MIA,Miami Heat,
+401910245,2027-01-02,2027-01-03T00:30Z,2027,2,False,pre,False,1,ATL,Atlanta Hawks,,6,DAL,Dallas Mavericks,
+401910246,2027-01-02,2027-01-03T01:00Z,2027,2,False,pre,False,4,CHI,Chicago Bulls,,13,LAL,Los Angeles Lakers,
+401910247,2027-01-02,2027-01-03T01:00Z,2027,2,False,pre,False,25,OKC,Oklahoma City Thunder,,26,UTAH,Utah Jazz,
+401910248,2027-01-02,2027-01-03T01:30Z,2027,2,False,pre,False,9,GS,Golden State Warriors,,17,BKN,Brooklyn Nets,
+401910249,2027-01-02,2027-01-03T02:00Z,2027,2,False,pre,False,21,PHX,Phoenix Suns,,23,SAC,Sacramento Kings,
+401910250,2027-01-02,2027-01-03T03:00Z,2027,2,False,pre,False,22,POR,Portland Trail Blazers,,2,BOS,Boston Celtics,

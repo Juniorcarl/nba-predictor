@@ -314,148 +314,6 @@
  ],
  "postmortems": [
   {
-   "date": "2026-10-20",
-   "n": 60,
-   "dnp": 10,
-   "mae": {
-    "min": 3.32,
-    "pts": 4.64,
-    "reb": 1.8,
-    "ast": 1.32
-   },
-   "share_minutes": 0.268,
-   "reasons": {
-    "Normal variation": 6,
-    "Cold shooting": 5,
-    "Bigger role": 2,
-    "Did not play": 2,
-    "Fewer minutes": 1,
-    "Hot shooting": 1
-   },
-   "biggest": [
-    {
-     "player": "Paul George",
-     "played": true,
-     "p_pts": 13.8,
-     "a_pts": 38.0,
-     "p_min": 34.8,
-     "a_min": 31.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Javonte Green",
-     "played": true,
-     "p_pts": 2.8,
-     "a_pts": 19.0,
-     "p_min": 13.6,
-     "a_min": 18.0,
-     "reason": "Bigger role",
-     "detail": "18 min vs 14 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "Jared McCain",
-     "played": true,
-     "p_pts": 7.7,
-     "a_pts": 20.0,
-     "p_min": 17.8,
-     "a_min": 22.0,
-     "reason": "Hot shooting",
-     "detail": "Shot 7/9: well above normal"
-    },
-    {
-     "player": "Duncan Robinson",
-     "played": true,
-     "p_pts": 9.2,
-     "a_pts": 21.0,
-     "p_min": 24.7,
-     "a_min": 28.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Victor Wembanyama",
-     "played": true,
-     "p_pts": 23.7,
-     "a_pts": 12.0,
-     "p_min": 35.9,
-     "a_min": 34.0,
-     "reason": "Cold shooting",
-     "detail": "Shot 1/13: well below normal"
-    },
-    {
-     "player": "Joel Embiid",
-     "played": true,
-     "p_pts": 22.6,
-     "a_pts": 13.0,
-     "p_min": 30.8,
-     "a_min": 33.0,
-     "reason": "Cold shooting",
-     "detail": "Shot 4/15: well below normal"
-    },
-    {
-     "player": "Jayson Tatum",
-     "played": true,
-     "p_pts": 22.3,
-     "a_pts": 13.0,
-     "p_min": 36.8,
-     "a_min": 38.0,
-     "reason": "Cold shooting",
-     "detail": "Shot 6/23: well below normal"
-    },
-    {
-     "player": "Andre Drummond",
-     "played": true,
-     "p_pts": 3.0,
-     "a_pts": 12.0,
-     "p_min": 10.5,
-     "a_min": 24.0,
-     "reason": "Bigger role",
-     "detail": "24 min vs 11 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "Jalen Duren",
-     "played": true,
-     "p_pts": 13.1,
-     "a_pts": 22.0,
-     "p_min": 29.2,
-     "a_min": 28.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Rayan Rupert",
-     "played": false,
-     "p_pts": 8.8,
-     "a_pts": 0.0,
-     "p_min": 25.5,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "OG Anunoby",
-     "played": true,
-     "p_pts": 18.1,
-     "a_pts": 10.0,
-     "p_min": 32.8,
-     "a_min": 32.0,
-     "reason": "Cold shooting",
-     "detail": "Shot 3/12: well below normal"
-    },
-    {
-     "player": "Stephon Castle",
-     "played": true,
-     "p_pts": 15.9,
-     "a_pts": 24.0,
-     "p_min": 32.7,
-     "a_min": 28.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    }
-   ]
-  },
-  {
    "date": "2026-10-21",
    "n": 212,
    "dnp": 51,
@@ -8722,18 +8580,162 @@
      "detail": "22 min vs 15 expected: rotation change or teammate missing"
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "n": 103,
+   "dnp": 19,
+   "mae": {
+    "min": 4.17,
+    "pts": 4.54,
+    "reb": 1.68,
+    "ast": 1.27
+   },
+   "share_minutes": 0.382,
+   "reasons": {
+    "Normal variation": 11,
+    "Cold shooting": 4,
+    "Blowout": 3,
+    "Bigger role": 3,
+    "Hot shooting": 2,
+    "Left early or benched": 2,
+    "Fewer minutes": 2,
+    "Did not play": 1
+   },
+   "biggest": [
+    {
+     "player": "Dylan Harper",
+     "played": true,
+     "p_pts": 20.3,
+     "a_pts": 4.0,
+     "p_min": 33.3,
+     "a_min": 35.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 2/13: well below normal"
+    },
+    {
+     "player": "Mikal Bridges",
+     "played": true,
+     "p_pts": 16.1,
+     "a_pts": 0.0,
+     "p_min": 36.5,
+     "a_min": 38.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 0/9: well below normal"
+    },
+    {
+     "player": "Stephon Castle",
+     "played": true,
+     "p_pts": 18.1,
+     "a_pts": 4.0,
+     "p_min": 34.0,
+     "a_min": 35.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 1/8: well below normal"
+    },
+    {
+     "player": "Paul George",
+     "played": true,
+     "p_pts": 19.8,
+     "a_pts": 6.0,
+     "p_min": 31.8,
+     "a_min": 25.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 2/10: well below normal"
+    },
+    {
+     "player": "Klay Thompson",
+     "played": true,
+     "p_pts": 13.6,
+     "a_pts": 2.0,
+     "p_min": 25.3,
+     "a_min": 19.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Jared McCain",
+     "played": true,
+     "p_pts": 19.5,
+     "a_pts": 31.0,
+     "p_min": 31.9,
+     "a_min": 34.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Jaylen Brown",
+     "played": true,
+     "p_pts": 22.0,
+     "a_pts": 12.0,
+     "p_min": 31.5,
+     "a_min": 26.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Kenrich Williams",
+     "played": true,
+     "p_pts": 11.9,
+     "a_pts": 2.0,
+     "p_min": 29.8,
+     "a_min": 28.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Bennett Stirtz",
+     "played": true,
+     "p_pts": 11.5,
+     "a_pts": 2.0,
+     "p_min": 26.8,
+     "a_min": 18.0,
+     "reason": "Fewer minutes",
+     "detail": "18 min vs 27 expected"
+    },
+    {
+     "player": "Victor Wembanyama",
+     "played": true,
+     "p_pts": 31.6,
+     "a_pts": 41.0,
+     "p_min": 34.3,
+     "a_min": 35.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "VJ Edgecombe",
+     "played": true,
+     "p_pts": 11.7,
+     "a_pts": 21.0,
+     "p_min": 33.5,
+     "a_min": 31.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 8/12: well above normal"
+    },
+    {
+     "player": "Charles Bassey",
+     "played": true,
+     "p_pts": 11.3,
+     "a_pts": 2.0,
+     "p_min": 23.6,
+     "a_min": 5.0,
+     "reason": "Left early or benched",
+     "detail": "Only 5 min vs 24 expected: possible injury, foul trouble or benching"
+    }
+   ]
   }
  ],
  "patterns": {
-  "updated": "2026-12-26T01:35+00:00",
+  "updated": "2026-12-26T19:19+00:00",
   "items": [
    {
     "segment": "First 3 games back from injury",
     "stat": "min",
-    "bias": 0.72,
-    "n": 763,
-    "t": 3.3,
-    "text": "First 3 games back from injury: the model under-predicts minutes by 0.7 on average (763 cases).",
+    "bias": 0.74,
+    "n": 766,
+    "t": 3.4,
+    "text": "First 3 games back from injury: the model under-predicts minutes by 0.7 on average (766 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "this season"
@@ -8742,9 +8744,9 @@
     "segment": "First 3 games back from injury",
     "stat": "pts",
     "bias": -0.46,
-    "n": 1855,
-    "t": -4.2,
-    "text": "First 3 games back from injury: the model over-predicts points by 0.5 on average (1,855 cases).",
+    "n": 1860,
+    "t": -4.1,
+    "text": "First 3 games back from injury: the model over-predicts points by 0.5 on average (1,860 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -19061,6 +19063,11 @@
    "at": "2026-12-24T20:27+00:00",
    "kind": "postmortem",
    "text": "Reviewed 321 player projections from 2026-12-23: average miss 4.64 pts, 1.93 reb, 1.3 ast."
+  },
+  {
+   "at": "2026-12-26T19:15+00:00",
+   "kind": "postmortem",
+   "text": "Reviewed 103 player projections from 2026-12-25: average miss 4.54 pts, 1.68 reb, 1.27 ast."
   }
  ]
 }

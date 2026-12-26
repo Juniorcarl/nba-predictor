@@ -1,17 +1,19 @@
-01:32:32 INFO box scores to fetch: 2
-01:32:33 INFO graded 0 picks, 109 bold calls
-01:32:33 INFO injury report: 113 entries
-01:32:41 INFO current rosters for 31 teams, bio for 543 players
-01:33:38 INFO pts  MAE 4.47 (baseline 4.71), trees 312
-01:33:47 INFO reb  MAE 1.83 (baseline 1.89), trees 364
-01:33:57 INFO ast  MAE 1.32 (baseline 1.36), trees 385
-01:34:04 INFO fg3m MAE 0.87 (baseline 0.89), trees 276
-01:34:10 INFO stl  MAE 0.71 (baseline 0.72), trees 166
-01:34:19 INFO blk  MAE 0.51 (baseline 0.50), trees 388
-01:34:36 INFO min  MAE 4.58 (baseline 5.39), trees 757
-01:35:16 INFO game margin MAE 11.68 sd 14.87
-01:35:16 INFO game total  MAE 14.94 sd 18.82
-01:35:17 INFO news: 50 new articles, 2340 stored
-01:35:17 INFO learning: 437 player corrections, 8 news tags measured, 30 team corrections, 12 players in the news
-01:35:20 INFO bold: 53 calls, 1 upsets, 6 multis
-01:35:20 INFO slate 2026-12-25: 1 games, 26 player projections, 0 flagged picks
+19:15:51 INFO box scores to fetch: 2
+19:15:52 INFO graded 0 picks, 148 bold calls
+19:15:52 INFO post-mortem written for 2026-12-25
+19:15:52 INFO injury report: 108 entries
+19:16:00 INFO current rosters for 31 teams, bio for 543 players
+19:17:25 INFO pts  MAE 4.46 (baseline 4.71), trees 312
+19:17:36 INFO reb  MAE 1.83 (baseline 1.89), trees 364
+19:17:47 INFO ast  MAE 1.32 (baseline 1.36), trees 385
+19:17:58 INFO fg3m MAE 0.87 (baseline 0.89), trees 276
+19:18:04 INFO stl  MAE 0.71 (baseline 0.72), trees 166
+19:18:15 INFO blk  MAE 0.51 (baseline 0.50), trees 388
+19:18:34 INFO min  MAE 4.58 (baseline 5.39), trees 757
+19:19:25 INFO game margin MAE 11.67 sd 14.86
+19:19:25 INFO game total  MAE 14.91 sd 18.79
+19:19:26 INFO news: 50 new articles, 2349 stored
+19:19:27 INFO learning: 437 player corrections, 8 news tags measured, 30 team corrections, 9 players in the news
+19:19:27 INFO No ODDS_API_KEY set - skipping sportsbook lines
+19:19:32 INFO bold: 200 calls, 6 upsets, 40 multis
+19:19:32 INFO slate 2026-12-26: 7 games, 179 player projections, 0 flagged picks
