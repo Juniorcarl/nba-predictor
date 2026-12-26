@@ -8725,15 +8725,15 @@
   }
  ],
  "patterns": {
-  "updated": "2026-12-25T20:27+00:00",
+  "updated": "2026-12-26T01:35+00:00",
   "items": [
    {
     "segment": "First 3 games back from injury",
     "stat": "min",
-    "bias": 0.73,
-    "n": 759,
+    "bias": 0.72,
+    "n": 763,
     "t": 3.3,
-    "text": "First 3 games back from injury: the model under-predicts minutes by 0.7 on average (759 cases).",
+    "text": "First 3 games back from injury: the model under-predicts minutes by 0.7 on average (763 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "this season"
@@ -8742,9 +8742,9 @@
     "segment": "First 3 games back from injury",
     "stat": "pts",
     "bias": -0.46,
-    "n": 1848,
-    "t": -4.1,
-    "text": "First 3 games back from injury: the model over-predicts points by 0.5 on average (1,848 cases).",
+    "n": 1855,
+    "t": -4.2,
+    "text": "First 3 games back from injury: the model over-predicts points by 0.5 on average (1,855 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -8769,17 +8769,6 @@
     "text": "Late season, team out of contention: the model under-predicts points by 0.6 on average (1,313 cases).",
     "group": "motivation",
     "fix": "The 'motivation' factor targets this; experiments test whether adding it helps.",
-    "source": "test games"
-   },
-   {
-    "segment": "Opponent has an elite shot-blocker",
-    "stat": "pts",
-    "bias": -0.51,
-    "n": 1175,
-    "t": -3.0,
-    "text": "Opponent has an elite shot-blocker: the model over-predicts points by 0.5 on average (1,175 cases).",
-    "group": "opposing_defenders",
-    "fix": "The 'opposing defenders' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
    }
   ]
