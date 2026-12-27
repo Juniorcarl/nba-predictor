@@ -1,18 +1,19 @@
-07:41:43 INFO box scores to fetch: 5
-07:41:45 INFO graded 0 picks, 274 bold calls
-07:41:45 INFO post-mortem written for 2026-10-21, 2026-12-26
-07:41:45 INFO injury report: 111 entries
-07:41:53 INFO current rosters for 31 teams, bio for 543 players
-07:42:46 INFO pts  MAE 4.47 (baseline 4.70), trees 313
-07:42:55 INFO reb  MAE 1.83 (baseline 1.89), trees 364
-07:43:04 INFO ast  MAE 1.32 (baseline 1.36), trees 385
-07:43:11 INFO fg3m MAE 0.87 (baseline 0.89), trees 276
-07:43:16 INFO stl  MAE 0.71 (baseline 0.71), trees 166
-07:43:25 INFO blk  MAE 0.51 (baseline 0.50), trees 388
-07:43:40 INFO min  MAE 4.58 (baseline 5.38), trees 757
-07:44:17 INFO game margin MAE 11.63 sd 14.78
-07:44:18 INFO game total  MAE 14.83 sd 18.70
-07:44:18 INFO news: 50 new articles, 2380 stored
-07:44:19 INFO learning: 439 player corrections, 8 news tags measured, 30 team corrections, 11 players in the news
-07:44:25 INFO bold: 200 calls, 6 upsets, 40 multis
-07:44:25 INFO slate 2026-12-27: 12 games, 297 player projections, 0 flagged picks
+19:24:12 INFO box scores to fetch: 0
+19:24:13 INFO graded 0 picks, 0 bold calls
+19:24:13 INFO post-mortem written for 2026-10-22, 2026-10-23
+19:24:13 INFO injury report: 112 entries
+19:24:21 INFO current rosters for 31 teams, bio for 543 players
+19:25:43 INFO pts  MAE 4.47 (baseline 4.70), trees 313
+19:25:54 INFO reb  MAE 1.83 (baseline 1.89), trees 364
+19:26:06 INFO ast  MAE 1.32 (baseline 1.36), trees 385
+19:26:16 INFO fg3m MAE 0.87 (baseline 0.89), trees 276
+19:26:22 INFO stl  MAE 0.71 (baseline 0.71), trees 166
+19:26:34 INFO blk  MAE 0.51 (baseline 0.50), trees 388
+19:26:53 INFO min  MAE 4.58 (baseline 5.38), trees 757
+19:27:43 INFO game margin MAE 11.63 sd 14.78
+19:27:43 INFO game total  MAE 14.83 sd 18.70
+19:27:44 INFO news: 50 new articles, 2383 stored
+19:27:45 INFO learning: 439 player corrections, 8 news tags measured, 30 team corrections, 7 players in the news
+19:27:45 INFO No ODDS_API_KEY set - skipping sportsbook lines
+19:27:53 INFO bold: 200 calls, 6 upsets, 40 multis
+19:27:53 INFO slate 2026-12-27: 12 games, 289 player projections, 0 flagged picks
