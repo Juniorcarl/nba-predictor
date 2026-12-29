@@ -1,19 +1,20 @@
-00:03:40 INFO box scores to fetch: 9
-00:03:43 INFO graded 0 picks, 325 bold calls
-00:03:43 INFO post-mortem written for 2026-10-26, 2026-10-27, 2026-12-27
-00:03:43 INFO injury report: 111 entries
-00:03:52 INFO current rosters for 31 teams, bio for 542 players
-00:05:15 INFO pts  MAE 4.46 (baseline 4.70), trees 271
-00:05:28 INFO reb  MAE 1.82 (baseline 1.89), trees 464
-00:05:41 INFO ast  MAE 1.31 (baseline 1.36), trees 488
-00:05:48 INFO fg3m MAE 0.88 (baseline 0.89), trees 196
-00:05:56 INFO stl  MAE 0.71 (baseline 0.72), trees 254
-00:06:06 INFO blk  MAE 0.51 (baseline 0.50), trees 250
-00:06:21 INFO min  MAE 4.58 (baseline 5.38), trees 579
-00:07:12 INFO game margin MAE 11.63 sd 14.79
-00:07:12 INFO game total  MAE 14.78 sd 18.63
-00:07:13 INFO news: 50 new articles, 2437 stored
-00:07:13 INFO learning: 441 player corrections, 8 news tags measured, 30 team corrections, 12 players in the news
-00:07:13 INFO No ODDS_API_KEY set - skipping sportsbook lines
-00:07:17 INFO bold: 200 calls, 3 upsets, 24 multis
-00:07:17 INFO slate 2026-12-28: 4 games, 100 player projections, 0 flagged picks
+03:56:39 INFO box scores to fetch: 2
+03:56:40 INFO graded 0 picks, 97 bold calls
+03:56:40 INFO post-mortem written for 2026-10-28, 2026-10-29, 2026-10-30
+03:56:40 INFO injury report: 112 entries
+03:56:49 INFO current rosters for 31 teams, bio for 542 players
+/home/runner/work/nba-predictor/nba-predictor/nbapred/features.py:270: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["miss_fga_share"] = df["miss_fga"] * df["fga_pm"]
+03:57:37 INFO pts  MAE 4.45 (baseline 4.70), trees 395
+03:57:45 INFO reb  MAE 1.82 (baseline 1.89), trees 372
+03:57:53 INFO ast  MAE 1.31 (baseline 1.36), trees 383
+03:58:00 INFO fg3m MAE 0.87 (baseline 0.89), trees 324
+03:58:06 INFO stl  MAE 0.71 (baseline 0.72), trees 283
+03:58:12 INFO blk  MAE 0.51 (baseline 0.50), trees 240
+03:58:23 INFO min  MAE 4.58 (baseline 5.38), trees 622
+03:58:53 INFO game margin MAE 11.70 sd 14.87
+03:58:53 INFO game total  MAE 14.73 sd 18.56
+03:58:54 INFO news: 50 new articles, 2440 stored
+03:58:54 INFO learning: 441 player corrections, 8 news tags measured, 30 team corrections, 12 players in the news
+03:58:56 INFO bold: 0 calls, 0 upsets, 0 multis
+03:58:56 INFO slate 2026-12-28: 0 games, 0 player projections, 0 flagged picks
