@@ -548,12 +548,12 @@ game_id,date,start_utc,season,season_type,completed,state,neutral,home_id,home_a
 401910208,2026-12-28,2026-12-29T01:00Z,2027,2,True,post,False,2,BOS,Boston Celtics,134.0,5,CLE,Cleveland Cavaliers,120.0
 401910209,2026-12-28,2026-12-29T02:00Z,2027,2,True,post,False,21,PHX,Phoenix Suns,110.0,9,GS,Golden State Warriors,107.0
 401910210,2026-12-28,2026-12-29T03:30Z,2027,2,True,post,False,7,DEN,Denver Nuggets,101.0,16,MIN,Minnesota Timberwolves,113.0
-401910211,2026-12-29,2026-12-30T00:00Z,2027,2,False,pre,False,1,ATL,Atlanta Hawks,,4,CHI,Chicago Bulls,
-401910212,2026-12-29,2026-12-30T00:00Z,2027,2,False,pre,False,30,CHA,Charlotte Hornets,,19,ORL,Orlando Magic,
-401910213,2026-12-29,2026-12-30T00:00Z,2027,2,False,pre,False,11,IND,Indiana Pacers,,12,LAC,LA Clippers,
-401910214,2026-12-29,2026-12-30T01:00Z,2027,2,False,pre,False,6,DAL,Dallas Mavericks,,14,MIA,Miami Heat,
-401910215,2026-12-29,2026-12-30T01:00Z,2027,2,False,pre,False,29,MEM,Memphis Grizzlies,,24,SA,San Antonio Spurs,
-401910216,2026-12-29,2026-12-30T01:00Z,2027,2,False,pre,False,25,OKC,Oklahoma City Thunder,,15,MIL,Milwaukee Bucks,
+401910211,2026-12-29,2026-12-30T00:00Z,2027,2,False,in,False,1,ATL,Atlanta Hawks,,4,CHI,Chicago Bulls,
+401910212,2026-12-29,2026-12-30T00:00Z,2027,2,False,in,False,30,CHA,Charlotte Hornets,,19,ORL,Orlando Magic,
+401910213,2026-12-29,2026-12-30T00:00Z,2027,2,False,in,False,11,IND,Indiana Pacers,,12,LAC,LA Clippers,
+401910214,2026-12-29,2026-12-30T01:00Z,2027,2,False,in,False,6,DAL,Dallas Mavericks,,14,MIA,Miami Heat,
+401910215,2026-12-29,2026-12-30T01:00Z,2027,2,False,in,False,29,MEM,Memphis Grizzlies,,24,SA,San Antonio Spurs,
+401910216,2026-12-29,2026-12-30T01:00Z,2027,2,False,in,False,25,OKC,Oklahoma City Thunder,,15,MIL,Milwaukee Bucks,
 401910217,2026-12-29,2026-12-30T03:00Z,2027,2,False,pre,False,22,POR,Portland Trail Blazers,,17,BKN,Brooklyn Nets,
 401910218,2026-12-29,2026-12-30T03:00Z,2027,2,False,pre,False,23,SAC,Sacramento Kings,,20,PHI,Philadelphia 76ers,
 401910219,2026-12-29,2026-12-30T03:30Z,2027,2,False,pre,False,13,LAL,Los Angeles Lakers,,10,HOU,Houston Rockets,
