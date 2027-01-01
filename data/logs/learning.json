@@ -314,952 +314,6 @@
  ],
  "postmortems": [
   {
-   "date": "2026-12-06",
-   "n": 100,
-   "dnp": 23,
-   "mae": {
-    "min": 4.2,
-    "pts": 4.31,
-    "reb": 1.58,
-    "ast": 1.4
-   },
-   "share_minutes": 0.389,
-   "reasons": {
-    "Normal variation": 17,
-    "Bigger role": 3,
-    "Did not play": 2,
-    "Hot shooting": 2,
-    "Fewer minutes": 1,
-    "Cold shooting": 1,
-    "Left early or benched": 1
-   },
-   "biggest": [
-    {
-     "player": "Brandon Ingram",
-     "played": true,
-     "p_pts": 15.6,
-     "a_pts": 35.0,
-     "p_min": 32.6,
-     "a_min": 37.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Jaden McDaniels",
-     "played": false,
-     "p_pts": 16.5,
-     "a_pts": 0.0,
-     "p_min": 33.0,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Brook Lopez",
-     "played": true,
-     "p_pts": 15.2,
-     "a_pts": 1.0,
-     "p_min": 25.8,
-     "a_min": 26.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Jamal Murray",
-     "played": true,
-     "p_pts": 27.8,
-     "a_pts": 15.0,
-     "p_min": 35.4,
-     "a_min": 31.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Jalen Brunson",
-     "played": true,
-     "p_pts": 24.7,
-     "a_pts": 37.0,
-     "p_min": 34.2,
-     "a_min": 38.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Anthony Davis",
-     "played": true,
-     "p_pts": 24.7,
-     "a_pts": 37.0,
-     "p_min": 35.6,
-     "a_min": 40.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "DeMar DeRozan",
-     "played": true,
-     "p_pts": 7.2,
-     "a_pts": 19.0,
-     "p_min": 16.8,
-     "a_min": 30.0,
-     "reason": "Bigger role",
-     "detail": "30 min vs 17 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "De'Andre Hunter",
-     "played": true,
-     "p_pts": 14.4,
-     "a_pts": 26.0,
-     "p_min": 35.9,
-     "a_min": 37.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Cameron Johnson",
-     "played": true,
-     "p_pts": 13.3,
-     "a_pts": 3.0,
-     "p_min": 29.6,
-     "a_min": 18.0,
-     "reason": "Fewer minutes",
-     "detail": "18 min vs 30 expected"
-    },
-    {
-     "player": "Ayo Dosunmu",
-     "played": true,
-     "p_pts": 20.2,
-     "a_pts": 10.0,
-     "p_min": 35.3,
-     "a_min": 34.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Franz Wagner",
-     "played": true,
-     "p_pts": 27.5,
-     "a_pts": 37.0,
-     "p_min": 37.8,
-     "a_min": 37.0,
-     "reason": "Hot shooting",
-     "detail": "Shot 14/21: well above normal"
-    },
-    {
-     "player": "Ziaire Williams",
-     "played": true,
-     "p_pts": 7.6,
-     "a_pts": 17.0,
-     "p_min": 20.9,
-     "a_min": 26.0,
-     "reason": "Hot shooting",
-     "detail": "Shot 6/9: well above normal"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "n": 39,
-   "dnp": 8,
-   "mae": {
-    "min": 4.54,
-    "pts": 4.01,
-    "reb": 2.21,
-    "ast": 1.25
-   },
-   "share_minutes": 0.499,
-   "reasons": {
-    "Normal variation": 5,
-    "Cold shooting": 1,
-    "Did not play": 1,
-    "Left early or benched": 1
-   },
-   "biggest": [
-    {
-     "player": "Dylan Harper",
-     "played": true,
-     "p_pts": 21.4,
-     "a_pts": 5.0,
-     "p_min": 33.3,
-     "a_min": 8.0,
-     "reason": "Left early or benched",
-     "detail": "Only 8 min vs 33 expected: possible injury, foul trouble or benching"
-    },
-    {
-     "player": "Paul George",
-     "played": true,
-     "p_pts": 17.7,
-     "a_pts": 9.0,
-     "p_min": 31.3,
-     "a_min": 34.0,
-     "reason": "Cold shooting",
-     "detail": "Shot 3/15: well below normal"
-    },
-    {
-     "player": "Hugo Gonzalez",
-     "played": true,
-     "p_pts": 2.6,
-     "a_pts": 11.0,
-     "p_min": 10.8,
-     "a_min": 12.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Jalen Johnson",
-     "played": true,
-     "p_pts": 22.1,
-     "a_pts": 14.0,
-     "p_min": 34.6,
-     "a_min": 37.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Jalen Wilson",
-     "played": false,
-     "p_pts": 6.0,
-     "a_pts": 0.0,
-     "p_min": 17.8,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Jock Landale",
-     "played": false,
-     "p_pts": 4.9,
-     "a_pts": 0.0,
-     "p_min": 11.5,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Mike Conley",
-     "played": false,
-     "p_pts": 4.0,
-     "a_pts": 0.0,
-     "p_min": 6.8,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Devin Carter",
-     "played": false,
-     "p_pts": 3.4,
-     "a_pts": 0.0,
-     "p_min": 7.2,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "RayJ Dennis",
-     "played": false,
-     "p_pts": 3.3,
-     "a_pts": 0.0,
-     "p_min": 7.8,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Lawson Lovering",
-     "played": false,
-     "p_pts": 2.5,
-     "a_pts": 0.0,
-     "p_min": 9.6,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Luka Garza",
-     "played": false,
-     "p_pts": 2.5,
-     "a_pts": 0.0,
-     "p_min": 6.7,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Dorian Finney-Smith",
-     "played": false,
-     "p_pts": 0.9,
-     "a_pts": 0.0,
-     "p_min": 5.4,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "n": 261,
-   "dnp": 75,
-   "mae": {
-    "min": 3.97,
-    "pts": 4.43,
-    "reb": 1.72,
-    "ast": 1.37
-   },
-   "share_minutes": 0.369,
-   "reasons": {
-    "Normal variation": 38,
-    "Bigger role": 12,
-    "Did not play": 10,
-    "Hot shooting": 8,
-    "Cold shooting": 8,
-    "Blowout": 3,
-    "Fewer minutes": 2
-   },
-   "biggest": [
-    {
-     "player": "Dillon Brooks",
-     "played": true,
-     "p_pts": 16.2,
-     "a_pts": 33.0,
-     "p_min": 30.0,
-     "a_min": 36.0,
-     "reason": "Hot shooting",
-     "detail": "Shot 11/17: well above normal"
-    },
-    {
-     "player": "Kevin Porter Jr.",
-     "played": true,
-     "p_pts": 7.7,
-     "a_pts": 24.0,
-     "p_min": 17.1,
-     "a_min": 22.0,
-     "reason": "Bigger role",
-     "detail": "22 min vs 17 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "Nate Ament",
-     "played": true,
-     "p_pts": 3.2,
-     "a_pts": 19.0,
-     "p_min": 14.1,
-     "a_min": 25.0,
-     "reason": "Bigger role",
-     "detail": "25 min vs 14 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "Mikel Brown Jr.",
-     "played": true,
-     "p_pts": 14.5,
-     "a_pts": 29.0,
-     "p_min": 28.9,
-     "a_min": 34.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Kevin Durant",
-     "played": true,
-     "p_pts": 18.8,
-     "a_pts": 33.0,
-     "p_min": 33.8,
-     "a_min": 34.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Jamison Battle",
-     "played": true,
-     "p_pts": 8.9,
-     "a_pts": 23.0,
-     "p_min": 24.1,
-     "a_min": 22.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Baba Miller",
-     "played": true,
-     "p_pts": 2.0,
-     "a_pts": 16.0,
-     "p_min": 7.0,
-     "a_min": 14.0,
-     "reason": "Bigger role",
-     "detail": "14 min vs 7 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "OG Anunoby",
-     "played": false,
-     "p_pts": 13.8,
-     "a_pts": 0.0,
-     "p_min": 33.2,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Darryn Peterson",
-     "played": true,
-     "p_pts": 18.8,
-     "a_pts": 6.0,
-     "p_min": 33.8,
-     "a_min": 34.0,
-     "reason": "Cold shooting",
-     "detail": "Shot 2/8: well below normal"
-    },
-    {
-     "player": "Karl-Anthony Towns",
-     "played": true,
-     "p_pts": 20.5,
-     "a_pts": 33.0,
-     "p_min": 32.9,
-     "a_min": 38.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Bennett Stirtz",
-     "played": true,
-     "p_pts": 7.6,
-     "a_pts": 20.0,
-     "p_min": 17.2,
-     "a_min": 23.0,
-     "reason": "Bigger role",
-     "detail": "23 min vs 17 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "Trevon Brazile",
-     "played": true,
-     "p_pts": 2.8,
-     "a_pts": 15.0,
-     "p_min": 11.1,
-     "a_min": 20.0,
-     "reason": "Bigger role",
-     "detail": "20 min vs 11 expected: rotation change or teammate missing"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "n": 18,
-   "dnp": 4,
-   "mae": {
-    "min": 4.75,
-    "pts": 4.83,
-    "reb": 1.9,
-    "ast": 1.24
-   },
-   "share_minutes": 0.43,
-   "reasons": {
-    "Normal variation": 2,
-    "Cold shooting": 2,
-    "Fewer minutes": 1,
-    "Bigger role": 1
-   },
-   "biggest": [
-    {
-     "player": "Jayson Tatum",
-     "played": true,
-     "p_pts": 25.2,
-     "a_pts": 14,
-     "p_min": 36.2,
-     "a_min": 41.0,
-     "reason": "Cold shooting",
-     "detail": "Shot 5/21: well below normal"
-    },
-    {
-     "player": "De'Aaron Fox",
-     "played": true,
-     "p_pts": 12.9,
-     "a_pts": 3,
-     "p_min": 31.7,
-     "a_min": 20.0,
-     "reason": "Fewer minutes",
-     "detail": "20 min vs 32 expected"
-    },
-    {
-     "player": "Baylor Scheierman",
-     "played": true,
-     "p_pts": 4.1,
-     "a_pts": 14,
-     "p_min": 15.7,
-     "a_min": 28.0,
-     "reason": "Bigger role",
-     "detail": "28 min vs 16 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "Mike Conley",
-     "played": false,
-     "p_pts": 4.0,
-     "a_pts": 0,
-     "p_min": 7.2,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Hugo Gonzalez",
-     "played": false,
-     "p_pts": 3.8,
-     "a_pts": 0,
-     "p_min": 10.9,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Devin Carter",
-     "played": false,
-     "p_pts": 3.1,
-     "a_pts": 0,
-     "p_min": 7.1,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Luka Garza",
-     "played": false,
-     "p_pts": 2.2,
-     "a_pts": 0,
-     "p_min": 6.0,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "n": 168,
-   "dnp": 40,
-   "mae": {
-    "min": 4.31,
-    "pts": 4.68,
-    "reb": 1.99,
-    "ast": 1.48
-   },
-   "share_minutes": 0.4,
-   "reasons": {
-    "Normal variation": 32,
-    "Bigger role": 9,
-    "Cold shooting": 5,
-    "Hot shooting": 5,
-    "Did not play": 5,
-    "Left early or benched": 3,
-    "Fewer minutes": 1
-   },
-   "biggest": [
-    {
-     "player": "Brice Sensabaugh",
-     "played": true,
-     "p_pts": 13.2,
-     "a_pts": 35.0,
-     "p_min": 24.2,
-     "a_min": 30.0,
-     "reason": "Hot shooting",
-     "detail": "Shot 12/17: well above normal"
-    },
-    {
-     "player": "Jalen Johnson",
-     "played": true,
-     "p_pts": 21.6,
-     "a_pts": 3.0,
-     "p_min": 35.8,
-     "a_min": 9.0,
-     "reason": "Left early or benched",
-     "detail": "Only 9 min vs 36 expected: possible injury, foul trouble or benching"
-    },
-    {
-     "player": "Zyon Pullin",
-     "played": true,
-     "p_pts": 7.1,
-     "a_pts": 25.0,
-     "p_min": 17.3,
-     "a_min": 25.0,
-     "reason": "Bigger role",
-     "detail": "25 min vs 17 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "Terrence Shannon Jr.",
-     "played": false,
-     "p_pts": 16.8,
-     "a_pts": 0.0,
-     "p_min": 29.8,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Jock Landale",
-     "played": true,
-     "p_pts": 4.8,
-     "a_pts": 19.0,
-     "p_min": 11.8,
-     "a_min": 23.0,
-     "reason": "Bigger role",
-     "detail": "23 min vs 12 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "Donovan Mitchell",
-     "played": true,
-     "p_pts": 24.0,
-     "a_pts": 38.0,
-     "p_min": 33.2,
-     "a_min": 37.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Jalen Suggs",
-     "played": true,
-     "p_pts": 8.3,
-     "a_pts": 22.0,
-     "p_min": 27.1,
-     "a_min": 27.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Miles Bridges",
-     "played": true,
-     "p_pts": 12.6,
-     "a_pts": 26.0,
-     "p_min": 28.0,
-     "a_min": 29.0,
-     "reason": "Hot shooting",
-     "detail": "Shot 10/11: well above normal"
-    },
-    {
-     "player": "Anthony Davis",
-     "played": true,
-     "p_pts": 24.1,
-     "a_pts": 12.0,
-     "p_min": 36.4,
-     "a_min": 32.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Evan Mobley",
-     "played": true,
-     "p_pts": 13.4,
-     "a_pts": 25.0,
-     "p_min": 28.7,
-     "a_min": 36.0,
-     "reason": "Bigger role",
-     "detail": "36 min vs 29 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "Naz Reid",
-     "played": true,
-     "p_pts": 19.5,
-     "a_pts": 8.0,
-     "p_min": 33.7,
-     "a_min": 32.0,
-     "reason": "Cold shooting",
-     "detail": "Shot 2/10: well below normal"
-    },
-    {
-     "player": "Lauri Markkanen",
-     "played": true,
-     "p_pts": 19.7,
-     "a_pts": 9.0,
-     "p_min": 32.8,
-     "a_min": 23.0,
-     "reason": "Cold shooting",
-     "detail": "Shot 3/11: well below normal"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "n": 117,
-   "dnp": 38,
-   "mae": {
-    "min": 4.35,
-    "pts": 4.48,
-    "reb": 1.81,
-    "ast": 1.25
-   },
-   "share_minutes": 0.433,
-   "reasons": {
-    "Normal variation": 14,
-    "Did not play": 9,
-    "Bigger role": 5,
-    "Cold shooting": 4,
-    "Fewer minutes": 3,
-    "Left early or benched": 2,
-    "Hot shooting": 2
-   },
-   "biggest": [
-    {
-     "player": "Aaron Nesmith",
-     "played": true,
-     "p_pts": 10.1,
-     "a_pts": 32.0,
-     "p_min": 31.7,
-     "a_min": 34.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Dylan Harper",
-     "played": false,
-     "p_pts": 19.0,
-     "a_pts": 0.0,
-     "p_min": 29.1,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Ivica Zubac",
-     "played": true,
-     "p_pts": 10.6,
-     "a_pts": 28.0,
-     "p_min": 28.1,
-     "a_min": 36.0,
-     "reason": "Bigger role",
-     "detail": "36 min vs 28 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "Tyrese Haliburton",
-     "played": false,
-     "p_pts": 17.1,
-     "a_pts": 0.0,
-     "p_min": 29.2,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Paul George",
-     "played": false,
-     "p_pts": 17.1,
-     "a_pts": 0.0,
-     "p_min": 31.4,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Amen Thompson",
-     "played": true,
-     "p_pts": 16.2,
-     "a_pts": 31.0,
-     "p_min": 30.3,
-     "a_min": 38.0,
-     "reason": "Bigger role",
-     "detail": "38 min vs 30 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "Payton Pritchard",
-     "played": false,
-     "p_pts": 13.9,
-     "a_pts": 0.0,
-     "p_min": 29.0,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Victor Wembanyama",
-     "played": true,
-     "p_pts": 32.6,
-     "a_pts": 46.0,
-     "p_min": 33.5,
-     "a_min": 39.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Jordan Hawkins",
-     "played": true,
-     "p_pts": 6.2,
-     "a_pts": 19.0,
-     "p_min": 18.2,
-     "a_min": 28.0,
-     "reason": "Bigger role",
-     "detail": "28 min vs 18 expected: rotation change or teammate missing"
-    },
-    {
-     "player": "Isaiah Joe",
-     "played": true,
-     "p_pts": 17.5,
-     "a_pts": 5.0,
-     "p_min": 33.2,
-     "a_min": 32.0,
-     "reason": "Cold shooting",
-     "detail": "Shot 2/8: well below normal"
-    },
-    {
-     "player": "Ja'Kobe Walter",
-     "played": true,
-     "p_pts": 8.7,
-     "a_pts": 21.0,
-     "p_min": 29.2,
-     "a_min": 36.0,
-     "reason": "Hot shooting",
-     "detail": "Shot 6/9: well above normal"
-    },
-    {
-     "player": "Brook Lopez",
-     "played": true,
-     "p_pts": 11.9,
-     "a_pts": 0.0,
-     "p_min": 25.6,
-     "a_min": 27.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "n": 222,
-   "dnp": 60,
-   "mae": {
-    "min": 4.35,
-    "pts": 4.58,
-    "reb": 1.82,
-    "ast": 1.31
-   },
-   "share_minutes": 0.378,
-   "reasons": {
-    "Normal variation": 30,
-    "Did not play": 15,
-    "Bigger role": 13,
-    "Hot shooting": 8,
-    "Cold shooting": 6,
-    "Left early or benched": 5,
-    "Fewer minutes": 2,
-    "Blowout": 1
-   },
-   "biggest": [
-    {
-     "player": "Jayson Tatum",
-     "played": false,
-     "p_pts": 27.0,
-     "a_pts": 0.0,
-     "p_min": 37.3,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Cedric Coward",
-     "played": true,
-     "p_pts": 18.9,
-     "a_pts": 44.0,
-     "p_min": 31.3,
-     "a_min": 36.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Alperen Sengun",
-     "played": false,
-     "p_pts": 22.0,
-     "a_pts": 0.0,
-     "p_min": 33.2,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Kawhi Leonard",
-     "played": false,
-     "p_pts": 19.9,
-     "a_pts": 0.0,
-     "p_min": 24.3,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Kyrie Irving",
-     "played": false,
-     "p_pts": 19.2,
-     "a_pts": 0.0,
-     "p_min": 30.9,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "RJ Barrett",
-     "played": false,
-     "p_pts": 18.3,
-     "a_pts": 0.0,
-     "p_min": 33.2,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Trey Murphy III",
-     "played": false,
-     "p_pts": 17.0,
-     "a_pts": 0.0,
-     "p_min": 35.4,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Mikal Bridges",
-     "played": true,
-     "p_pts": 13.5,
-     "a_pts": 30.0,
-     "p_min": 33.2,
-     "a_min": 41.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Jaime Jaquez Jr.",
-     "played": false,
-     "p_pts": 15.5,
-     "a_pts": 0.0,
-     "p_min": 29.3,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Collin Gillespie",
-     "played": true,
-     "p_pts": 9.6,
-     "a_pts": 25.0,
-     "p_min": 27.5,
-     "a_min": 32.0,
-     "reason": "Normal variation",
-     "detail": "Minutes and shooting close to expected"
-    },
-    {
-     "player": "Terrence Shannon Jr.",
-     "played": false,
-     "p_pts": 15.3,
-     "a_pts": 0.0,
-     "p_min": 26.4,
-     "a_min": 0.0,
-     "reason": "Did not play",
-     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
-    },
-    {
-     "player": "Baylor Scheierman",
-     "played": true,
-     "p_pts": 9.8,
-     "a_pts": 25.0,
-     "p_min": 26.4,
-     "a_min": 26.0,
-     "reason": "Hot shooting",
-     "detail": "Shot 9/12: well above normal"
-    }
-   ]
-  },
-  {
    "date": "2026-12-15",
    "n": 39,
    "dnp": 8,
@@ -8761,18 +7815,982 @@
      "detail": "Minutes and shooting close to expected"
     }
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "n": 139,
+   "dnp": 32,
+   "mae": {
+    "min": 4.07,
+    "pts": 4.84,
+    "reb": 1.63,
+    "ast": 1.36
+   },
+   "share_minutes": 0.364,
+   "reasons": {
+    "Normal variation": 22,
+    "Cold shooting": 7,
+    "Bigger role": 5,
+    "Hot shooting": 4,
+    "Left early or benched": 3,
+    "Did not play": 3,
+    "Fewer minutes": 2
+   },
+   "biggest": [
+    {
+     "player": "Zion Williamson",
+     "played": false,
+     "p_pts": 21.7,
+     "a_pts": 0.0,
+     "p_min": 31.8,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Deni Avdija",
+     "played": true,
+     "p_pts": 27.5,
+     "a_pts": 7.0,
+     "p_min": 34.1,
+     "a_min": 15.0,
+     "reason": "Left early or benched",
+     "detail": "Only 15 min vs 34 expected: possible injury, foul trouble or benching"
+    },
+    {
+     "player": "Jaden McDaniels",
+     "played": true,
+     "p_pts": 22.5,
+     "a_pts": 6.0,
+     "p_min": 34.8,
+     "a_min": 29.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 3/13: well below normal"
+    },
+    {
+     "player": "Scottie Barnes",
+     "played": true,
+     "p_pts": 26.8,
+     "a_pts": 41.0,
+     "p_min": 35.2,
+     "a_min": 38.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "De'Andre Hunter",
+     "played": true,
+     "p_pts": 17.5,
+     "a_pts": 4.0,
+     "p_min": 38.0,
+     "a_min": 30.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 1/14: well below normal"
+    },
+    {
+     "player": "Trey Murphy III",
+     "played": true,
+     "p_pts": 16.8,
+     "a_pts": 30.0,
+     "p_min": 33.4,
+     "a_min": 35.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Keegan Murray",
+     "played": true,
+     "p_pts": 14.6,
+     "a_pts": 2.0,
+     "p_min": 37.2,
+     "a_min": 18.0,
+     "reason": "Left early or benched",
+     "detail": "Only 18 min vs 37 expected: possible injury, foul trouble or benching"
+    },
+    {
+     "player": "Keyonte George",
+     "played": true,
+     "p_pts": 20.3,
+     "a_pts": 32.0,
+     "p_min": 34.8,
+     "a_min": 39.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Precious Achiuwa",
+     "played": true,
+     "p_pts": 6.5,
+     "a_pts": 18.0,
+     "p_min": 16.7,
+     "a_min": 20.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Ayo Dosunmu",
+     "played": true,
+     "p_pts": 22.5,
+     "a_pts": 34.0,
+     "p_min": 34.6,
+     "a_min": 38.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 14/20: well above normal"
+    },
+    {
+     "player": "Desmond Bane",
+     "played": true,
+     "p_pts": 15.9,
+     "a_pts": 27.0,
+     "p_min": 34.5,
+     "a_min": 34.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Derik Queen",
+     "played": true,
+     "p_pts": 11.0,
+     "a_pts": 22.0,
+     "p_min": 19.0,
+     "a_min": 31.0,
+     "reason": "Bigger role",
+     "detail": "31 min vs 19 expected: rotation change or teammate missing"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "n": 156,
+   "dnp": 48,
+   "mae": {
+    "min": 3.92,
+    "pts": 4.56,
+    "reb": 1.68,
+    "ast": 1.39
+   },
+   "share_minutes": 0.372,
+   "reasons": {
+    "Normal variation": 19,
+    "Did not play": 8,
+    "Bigger role": 6,
+    "Hot shooting": 6,
+    "Fewer minutes": 5,
+    "Cold shooting": 5
+   },
+   "biggest": [
+    {
+     "player": "James Harden",
+     "played": false,
+     "p_pts": 21.5,
+     "a_pts": 0.0,
+     "p_min": 34.7,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Ayo Dosunmu",
+     "played": true,
+     "p_pts": 23.3,
+     "a_pts": 6.0,
+     "p_min": 36.1,
+     "a_min": 37.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 3/14: well below normal"
+    },
+    {
+     "player": "Pascal Siakam",
+     "played": true,
+     "p_pts": 21.9,
+     "a_pts": 38.0,
+     "p_min": 31.1,
+     "a_min": 33.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 17/23: well above normal"
+    },
+    {
+     "player": "Toumani Camara",
+     "played": true,
+     "p_pts": 11.7,
+     "a_pts": 26.0,
+     "p_min": 32.7,
+     "a_min": 38.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 10/16: well above normal"
+    },
+    {
+     "player": "Sam Merrill",
+     "played": true,
+     "p_pts": 6.3,
+     "a_pts": 20.0,
+     "p_min": 21.7,
+     "a_min": 29.0,
+     "reason": "Bigger role",
+     "detail": "29 min vs 22 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Fred VanVleet",
+     "played": false,
+     "p_pts": 13.3,
+     "a_pts": 0.0,
+     "p_min": 27.9,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Klay Thompson",
+     "played": true,
+     "p_pts": 13.9,
+     "a_pts": 27.0,
+     "p_min": 25.1,
+     "a_min": 28.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Devin Booker",
+     "played": true,
+     "p_pts": 25.0,
+     "a_pts": 13.0,
+     "p_min": 35.0,
+     "a_min": 36.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 5/16: well below normal"
+    },
+    {
+     "player": "Ace Bailey",
+     "played": true,
+     "p_pts": 14.2,
+     "a_pts": 26.0,
+     "p_min": 30.0,
+     "a_min": 34.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Anfernee Simons",
+     "played": true,
+     "p_pts": 11.8,
+     "a_pts": 0.0,
+     "p_min": 21.9,
+     "a_min": 20.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Bam Adebayo",
+     "played": true,
+     "p_pts": 19.7,
+     "a_pts": 8.0,
+     "p_min": 33.9,
+     "a_min": 36.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Jalen Smith",
+     "played": true,
+     "p_pts": 14.3,
+     "a_pts": 26.0,
+     "p_min": 30.2,
+     "a_min": 31.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 10/15: well above normal"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "n": 218,
+   "dnp": 66,
+   "mae": {
+    "min": 4.68,
+    "pts": 4.88,
+    "reb": 2.17,
+    "ast": 1.18
+   },
+   "share_minutes": 0.376,
+   "reasons": {
+    "Normal variation": 26,
+    "Did not play": 19,
+    "Bigger role": 15,
+    "Hot shooting": 9,
+    "Cold shooting": 6,
+    "Fewer minutes": 5,
+    "Left early or benched": 3
+   },
+   "biggest": [
+    {
+     "player": "Scottie Barnes",
+     "played": false,
+     "p_pts": 29.5,
+     "a_pts": 0.0,
+     "p_min": 36.5,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "played": false,
+     "p_pts": 22.9,
+     "a_pts": 0.0,
+     "p_min": 32.0,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Keaton Wagler",
+     "played": true,
+     "p_pts": 8.0,
+     "a_pts": 29.0,
+     "p_min": 17.7,
+     "a_min": 29.0,
+     "reason": "Bigger role",
+     "detail": "29 min vs 18 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Joel Embiid",
+     "played": false,
+     "p_pts": 20.6,
+     "a_pts": 0.0,
+     "p_min": 32.1,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Immanuel Quickley",
+     "played": false,
+     "p_pts": 18.8,
+     "a_pts": 0.0,
+     "p_min": 35.1,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "LeBron James",
+     "played": false,
+     "p_pts": 18.0,
+     "a_pts": 0.0,
+     "p_min": 32.9,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Derrick Jones Jr.",
+     "played": true,
+     "p_pts": 9.5,
+     "a_pts": 27.0,
+     "p_min": 27.2,
+     "a_min": 33.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 9/12: well above normal"
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "played": true,
+     "p_pts": 17.8,
+     "a_pts": 35.0,
+     "p_min": 34.8,
+     "a_min": 41.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Bones Hyland",
+     "played": true,
+     "p_pts": 15.9,
+     "a_pts": 32.0,
+     "p_min": 26.3,
+     "a_min": 25.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 11/17: well above normal"
+    },
+    {
+     "player": "Bryce McGowens",
+     "played": true,
+     "p_pts": 6.0,
+     "a_pts": 22.0,
+     "p_min": 17.0,
+     "a_min": 31.0,
+     "reason": "Bigger role",
+     "detail": "31 min vs 17 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Joan Beringer",
+     "played": true,
+     "p_pts": 5.2,
+     "a_pts": 21.0,
+     "p_min": 22.9,
+     "a_min": 40.0,
+     "reason": "Bigger role",
+     "detail": "40 min vs 23 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Brandon Ingram",
+     "played": false,
+     "p_pts": 15.7,
+     "a_pts": 0.0,
+     "p_min": 31.6,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "n": 62,
+   "dnp": 16,
+   "mae": {
+    "min": 3.79,
+    "pts": 4.38,
+    "reb": 1.69,
+    "ast": 1.5
+   },
+   "share_minutes": 0.369,
+   "reasons": {
+    "Normal variation": 13,
+    "Fewer minutes": 2,
+    "Did not play": 1,
+    "Hot shooting": 1,
+    "Cold shooting": 1,
+    "Bigger role": 1
+   },
+   "biggest": [
+    {
+     "player": "Tre Johnson",
+     "played": true,
+     "p_pts": 5.3,
+     "a_pts": 22.0,
+     "p_min": 14.1,
+     "a_min": 24.0,
+     "reason": "Bigger role",
+     "detail": "24 min vs 14 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Pelle Larsson",
+     "played": true,
+     "p_pts": 12.5,
+     "a_pts": 0.0,
+     "p_min": 27.9,
+     "a_min": 17.0,
+     "reason": "Fewer minutes",
+     "detail": "17 min vs 28 expected"
+    },
+    {
+     "player": "Scoot Henderson",
+     "played": true,
+     "p_pts": 14.3,
+     "a_pts": 26.0,
+     "p_min": 28.6,
+     "a_min": 33.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Jordan Hawkins",
+     "played": true,
+     "p_pts": 10.3,
+     "a_pts": 0.0,
+     "p_min": 22.5,
+     "a_min": 21.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Jarrett Allen",
+     "played": true,
+     "p_pts": 12.2,
+     "a_pts": 22.0,
+     "p_min": 29.5,
+     "a_min": 32.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 7/9: well above normal"
+    },
+    {
+     "player": "Kyshawn George",
+     "played": true,
+     "p_pts": 18.3,
+     "a_pts": 28.0,
+     "p_min": 34.8,
+     "a_min": 30.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Cam Thomas",
+     "played": true,
+     "p_pts": 7.9,
+     "a_pts": 17.0,
+     "p_min": 15.6,
+     "a_min": 19.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Sidy Cissoko",
+     "played": true,
+     "p_pts": 10.9,
+     "a_pts": 2.0,
+     "p_min": 31.4,
+     "a_min": 28.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Mario Hezonja",
+     "played": false,
+     "p_pts": 6.7,
+     "a_pts": 0.0,
+     "p_min": 13.1,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Mo Bamba",
+     "played": false,
+     "p_pts": 5.7,
+     "a_pts": 0.0,
+     "p_min": 17.4,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Jaylin Sellers",
+     "played": false,
+     "p_pts": 5.5,
+     "a_pts": 0.0,
+     "p_min": 9.9,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Isaiah Collier",
+     "played": false,
+     "p_pts": 4.9,
+     "a_pts": 0.0,
+     "p_min": 14.8,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "n": 38,
+   "dnp": 11,
+   "mae": {
+    "min": 5.8,
+    "pts": 5.44,
+    "reb": 2.52,
+    "ast": 1.7
+   },
+   "share_minutes": 0.459,
+   "reasons": {
+    "Normal variation": 5,
+    "Left early or benched": 3,
+    "Hot shooting": 2,
+    "Bigger role": 1,
+    "Cold shooting": 1
+   },
+   "biggest": [
+    {
+     "player": "Daniel Gafford",
+     "played": true,
+     "p_pts": 7.5,
+     "a_pts": 32.0,
+     "p_min": 25.3,
+     "a_min": 33.0,
+     "reason": "Bigger role",
+     "detail": "33 min vs 25 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Cooper Flagg",
+     "played": true,
+     "p_pts": 25.1,
+     "a_pts": 38.0,
+     "p_min": 35.8,
+     "a_min": 41.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Dylan Harper",
+     "played": true,
+     "p_pts": 19.9,
+     "a_pts": 31.0,
+     "p_min": 31.0,
+     "a_min": 36.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Anfernee Simons",
+     "played": true,
+     "p_pts": 11.0,
+     "a_pts": 0.0,
+     "p_min": 22.2,
+     "a_min": 20.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "LeBron James",
+     "played": true,
+     "p_pts": 17.5,
+     "a_pts": 28.0,
+     "p_min": 32.9,
+     "a_min": 36.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 10/16: well above normal"
+    },
+    {
+     "player": "Tyrese Maxey",
+     "played": true,
+     "p_pts": 24.7,
+     "a_pts": 15.0,
+     "p_min": 33.9,
+     "a_min": 40.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 5/21: well below normal"
+    },
+    {
+     "player": "Naji Marshall",
+     "played": true,
+     "p_pts": 9.2,
+     "a_pts": 0.0,
+     "p_min": 22.5,
+     "a_min": 5.0,
+     "reason": "Left early or benched",
+     "detail": "Only 5 min vs 23 expected: possible injury, foul trouble or benching"
+    },
+    {
+     "player": "Luguentz Dort",
+     "played": true,
+     "p_pts": 11.6,
+     "a_pts": 3.0,
+     "p_min": 27.6,
+     "a_min": 4.0,
+     "reason": "Left early or benched",
+     "detail": "Only 4 min vs 28 expected: possible injury, foul trouble or benching"
+    },
+    {
+     "player": "Jalen Wilson",
+     "played": false,
+     "p_pts": 5.9,
+     "a_pts": 0.0,
+     "p_min": 14.8,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Caleb Martin",
+     "played": false,
+     "p_pts": 5.5,
+     "a_pts": 0.0,
+     "p_min": 19.8,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Justin Edwards",
+     "played": false,
+     "p_pts": 5.5,
+     "a_pts": 0.0,
+     "p_min": 14.7,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Rayan Rupert",
+     "played": false,
+     "p_pts": 5.0,
+     "a_pts": 0.0,
+     "p_min": 12.3,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "n": 47,
+   "dnp": 2,
+   "mae": {
+    "min": 4.88,
+    "pts": 4.14,
+    "reb": 1.83,
+    "ast": 1.14
+   },
+   "share_minutes": 0.475,
+   "reasons": {
+    "Normal variation": 5,
+    "Left early or benched": 2,
+    "Bigger role": 1,
+    "Cold shooting": 1,
+    "Fewer minutes": 1
+   },
+   "biggest": [
+    {
+     "player": "Jordan Walsh",
+     "played": true,
+     "p_pts": 3.5,
+     "a_pts": 17.0,
+     "p_min": 11.1,
+     "a_min": 19.0,
+     "reason": "Bigger role",
+     "detail": "19 min vs 11 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Payton Pritchard",
+     "played": true,
+     "p_pts": 11.5,
+     "a_pts": 23.0,
+     "p_min": 27.0,
+     "a_min": 33.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Paul Reed",
+     "played": true,
+     "p_pts": 12.1,
+     "a_pts": 2.0,
+     "p_min": 27.4,
+     "a_min": 12.0,
+     "reason": "Left early or benched",
+     "detail": "Only 12 min vs 27 expected: possible injury, foul trouble or benching"
+    },
+    {
+     "player": "Toumani Camara",
+     "played": true,
+     "p_pts": 14.9,
+     "a_pts": 5.0,
+     "p_min": 34.5,
+     "a_min": 37.0,
+     "reason": "Cold shooting",
+     "detail": "Shot 2/10: well below normal"
+    },
+    {
+     "player": "Cedric Coward",
+     "played": true,
+     "p_pts": 18.7,
+     "a_pts": 9.0,
+     "p_min": 31.2,
+     "a_min": 28.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Cam Spencer",
+     "played": true,
+     "p_pts": 14.6,
+     "a_pts": 24.0,
+     "p_min": 28.8,
+     "a_min": 32.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Sidy Cissoko",
+     "played": true,
+     "p_pts": 10.1,
+     "a_pts": 2.0,
+     "p_min": 31.7,
+     "a_min": 21.0,
+     "reason": "Fewer minutes",
+     "detail": "21 min vs 32 expected"
+    },
+    {
+     "player": "Mike Conley",
+     "played": false,
+     "p_pts": 4.6,
+     "a_pts": 0.0,
+     "p_min": 9.5,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Devin Carter",
+     "played": false,
+     "p_pts": 3.2,
+     "a_pts": 0.0,
+     "p_min": 6.6,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "n": 85,
+   "dnp": 19,
+   "mae": {
+    "min": 4.37,
+    "pts": 4.07,
+    "reb": 1.84,
+    "ast": 1.14
+   },
+   "share_minutes": 0.426,
+   "reasons": {
+    "Normal variation": 9,
+    "Bigger role": 6,
+    "Hot shooting": 3,
+    "Did not play": 2,
+    "Fewer minutes": 2,
+    "Cold shooting": 2
+   },
+   "biggest": [
+    {
+     "player": "Michael Porter Jr.",
+     "played": false,
+     "p_pts": 15.0,
+     "a_pts": 0.0,
+     "p_min": 28.7,
+     "a_min": 0.0,
+     "reason": "Did not play",
+     "detail": "Projected to play but sat out: late scratch, rest or coach's decision"
+    },
+    {
+     "player": "Bennedict Mathurin",
+     "played": true,
+     "p_pts": 5.9,
+     "a_pts": 20.0,
+     "p_min": 14.9,
+     "a_min": 27.0,
+     "reason": "Bigger role",
+     "detail": "27 min vs 15 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Jeremiah Fears",
+     "played": true,
+     "p_pts": 14.4,
+     "a_pts": 27.0,
+     "p_min": 31.2,
+     "a_min": 39.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Zach LaVine",
+     "played": true,
+     "p_pts": 16.9,
+     "a_pts": 29.0,
+     "p_min": 29.7,
+     "a_min": 36.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 11/16: well above normal"
+    },
+    {
+     "player": "Jamaree Bouyea",
+     "played": true,
+     "p_pts": 4.4,
+     "a_pts": 16.0,
+     "p_min": 11.8,
+     "a_min": 20.0,
+     "reason": "Bigger role",
+     "detail": "20 min vs 12 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Isaiah Hartenstein",
+     "played": true,
+     "p_pts": 11.3,
+     "a_pts": 0.0,
+     "p_min": 32.0,
+     "a_min": 26.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Derik Queen",
+     "played": true,
+     "p_pts": 9.2,
+     "a_pts": 20.0,
+     "p_min": 20.0,
+     "a_min": 34.0,
+     "reason": "Bigger role",
+     "detail": "34 min vs 20 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Ryan Conwell",
+     "played": true,
+     "p_pts": 6.5,
+     "a_pts": 17.0,
+     "p_min": 16.2,
+     "a_min": 20.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 6/8: well above normal"
+    },
+    {
+     "player": "Aday Mara",
+     "played": true,
+     "p_pts": 15.8,
+     "a_pts": 6.0,
+     "p_min": 28.6,
+     "a_min": 26.0,
+     "reason": "Normal variation",
+     "detail": "Minutes and shooting close to expected"
+    },
+    {
+     "player": "Oso Ighodaro",
+     "played": true,
+     "p_pts": 4.5,
+     "a_pts": 14.0,
+     "p_min": 21.9,
+     "a_min": 26.0,
+     "reason": "Hot shooting",
+     "detail": "Shot 6/8: well above normal"
+    },
+    {
+     "player": "Pacome Dadiet",
+     "played": true,
+     "p_pts": 3.3,
+     "a_pts": 12.0,
+     "p_min": 11.4,
+     "a_min": 31.0,
+     "reason": "Bigger role",
+     "detail": "31 min vs 11 expected: rotation change or teammate missing"
+    },
+    {
+     "player": "Jalen Green",
+     "played": true,
+     "p_pts": 15.8,
+     "a_pts": 24.0,
+     "p_min": 29.0,
+     "a_min": 39.0,
+     "reason": "Bigger role",
+     "detail": "39 min vs 29 expected: rotation change or teammate missing"
+    }
+   ]
   }
  ],
  "patterns": {
-  "updated": "2027-01-01T02:04+00:00",
+  "updated": "2027-01-01T21:37+00:00",
   "items": [
    {
     "segment": "First 3 games back from injury",
     "stat": "min",
-    "bias": 0.76,
-    "n": 834,
+    "bias": 0.75,
+    "n": 843,
     "t": 3.6,
-    "text": "First 3 games back from injury: the model under-predicts minutes by 0.8 on average (834 cases).",
+    "text": "First 3 games back from injury: the model under-predicts minutes by 0.8 on average (843 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "this season"
@@ -8781,9 +8799,9 @@
     "segment": "First 3 games back from injury",
     "stat": "pts",
     "bias": -0.43,
-    "n": 1913,
+    "n": 1924,
     "t": -4.0,
-    "text": "First 3 games back from injury: the model over-predicts points by 0.4 on average (1,913 cases).",
+    "text": "First 3 games back from injury: the model over-predicts points by 0.4 on average (1,924 cases).",
     "group": "injury_return",
     "fix": "The 'injury return' factor targets this; experiments test whether adding it helps.",
     "source": "test games"
@@ -19320,6 +19338,41 @@
    "at": "2027-01-01T02:02+00:00",
    "kind": "postmortem",
    "text": "Reviewed 97 player projections from 2026-11-28: average miss 4.79 pts, 1.94 reb, 1.43 ast."
+  },
+  {
+   "at": "2027-01-01T21:34+00:00",
+   "kind": "postmortem",
+   "text": "Reviewed 139 player projections from 2026-11-29: average miss 4.84 pts, 1.63 reb, 1.36 ast."
+  },
+  {
+   "at": "2027-01-01T21:34+00:00",
+   "kind": "postmortem",
+   "text": "Reviewed 156 player projections from 2026-12-01: average miss 4.56 pts, 1.68 reb, 1.39 ast."
+  },
+  {
+   "at": "2027-01-01T21:34+00:00",
+   "kind": "postmortem",
+   "text": "Reviewed 218 player projections from 2026-12-02: average miss 4.88 pts, 2.17 reb, 1.18 ast."
+  },
+  {
+   "at": "2027-01-01T21:34+00:00",
+   "kind": "postmortem",
+   "text": "Reviewed 62 player projections from 2026-12-03: average miss 4.38 pts, 1.69 reb, 1.5 ast."
+  },
+  {
+   "at": "2027-01-01T21:34+00:00",
+   "kind": "postmortem",
+   "text": "Reviewed 38 player projections from 2026-12-04: average miss 5.44 pts, 2.52 reb, 1.7 ast."
+  },
+  {
+   "at": "2027-01-01T21:34+00:00",
+   "kind": "postmortem",
+   "text": "Reviewed 47 player projections from 2026-12-05: average miss 4.14 pts, 1.83 reb, 1.14 ast."
+  },
+  {
+   "at": "2027-01-01T21:34+00:00",
+   "kind": "postmortem",
+   "text": "Reviewed 85 player projections from 2026-12-31: average miss 4.07 pts, 1.84 reb, 1.14 ast."
   }
  ]
 }
